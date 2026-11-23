@@ -35,25 +35,25 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "KT-0603R"
+	(symbol "XL-2012UYC-FJ"
 		(pin_numbers (hide yes)) (pin_names (offset 0.254) (hide yes))
 		(exclude_from_sim no) (in_bom yes) (on_board yes)
 		(property "Reference" "D" (at 2.032 0 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "Red" (at 2.032 -1.778 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
-		(property "Footprint" "blinkendog:LED-SMD_L1.6-W0.8-R-RD" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2286.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Description" "Red LED 0603, 615-630 nm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Manufacturer" "Hubei KENTO Elec" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MPN" "KT-0603R" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC" "C2286" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(symbol "KT-0603R_0_1"
+		(property "Value" "Yellow" (at 2.032 -1.778 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "blinkendog:LED-SMD_L2.0-W1.3_XL-2012UYC-FJ" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7371908.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Yellow LED 0805, AlGaInP high brightness, 240-600 mcd at 20 mA, 585-595 nm, Vf 1.9-2.4 V" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "XINGLIGHT" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "XL-2012UYC-FJ" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC" "C7371908" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(symbol "XL-2012UYC-FJ_0_1"
 			(polyline (pts (xy 1.016 -0.762) (xy -1.016 -0.762)) (stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy 1.016 0.762) (xy 0 -0.762) (xy -1.016 0.762) (xy 1.016 0.762)) (stroke (width 0.254) (type default)) (fill (type none)))
 			(polyline (pts (xy 0 1.016) (xy 0 -0.762)) (stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy -0.762 0) (xy -1.27 -0.508) (xy -1.27 -0.254) (xy -1.27 -0.508) (xy -1.016 -0.508)) (stroke (width 0) (type default)) (fill (type none)))
 			(polyline (pts (xy -1.27 0.508) (xy -1.778 0) (xy -1.778 0.254) (xy -1.778 0) (xy -1.524 0)) (stroke (width 0) (type default)) (fill (type none)))
 		)
-		(symbol "KT-0603R_1_1"
+		(symbol "XL-2012UYC-FJ_1_1"
 			(pin passive line (at 0 2.54 270) (length 1.778) (name "A" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
 			(pin passive line (at 0 -2.54 90) (length 1.778) (name "K" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
 		)
