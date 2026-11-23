@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-1 -1 74 82" role="img" aria-label="Pepper: Black-and-white pup with a white blaze and socks, front view" xmlns="http://www.w3.org/2000/svg" width="74mm" height="82mm" xmlns:c2pa="http://c2pa.org/manifest"><defs>
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="0.75"></feGaussianBlur></filter>
+    <linearGradient id="hasl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f5f7"></stop><stop offset=".45" stop-color="#b9bec5"></stop>
+      <stop offset=".7" stop-color="#e4e7ea"></stop><stop offset="1" stop-color="#9da3ab"></stop>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecef"></stop><stop offset="1" stop-color="#9aa1a9"></stop>
+    </linearGradient>
+    <pattern id="hatch" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="1.2" height="1.2" fill="none"></rect><line x1="0" y1="0" x2="0" y2="1.2" stroke="#7fe0ff" stroke-width=".35"></line>
+    </pattern>
+  </defs>
+    <defs><clipPath id="clip-pepper"><rect x="31" y="1" width="10" height="10" rx="3" fill="#000"></rect><ellipse cx="18.5" cy="75.2" rx="5.6" ry="3.6" fill="#000"></ellipse><ellipse cx="53.5" cy="75.2" rx="5.6" ry="3.6" fill="#000"></ellipse><path d="M52 63 C59 62 63.5 56.5 63 49.5 C67 53 67.5 62 61 67.5 C58 70 54 69.5 52.5 67Z" fill="#000"></path><path d="M22.5 49 C18.5 57 17.5 66 19.5 74.5 Q20.5 78.5 25 78.5 L47 78.5 Q51.5 78.5 52.5 74.5 C54.5 66 53.5 57 49.5 49Z" fill="#000"></path><path d="M10.5 31 C10.5 16 21.5 8.5 36 8.5 C50.5 8.5 61.5 16 61.5 31 C61.5 45 50.5 53.5 36 53.5 C21.5 53.5 10.5 45 10.5 31Z" fill="#000"></path><path d="M19 13.5 C11 8.5 3.5 11 2.5 21 C1.5 30 3.5 38 8 40 C11.5 41.5 13.5 37 13 32 C12.6 27 13 20 19 13.5Z" fill="#000"></path><path d="M53 13.5 C61 8.5 68.5 11 69.5 21 C70.5 30 68.5 38 64 40 C60.5 41.5 58.5 37 59 32 C59.4 27 59 20 53 13.5Z" fill="#000"></path></clipPath></defs><rect x="31" y="1" width="10" height="10" rx="3" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></rect><ellipse cx="18.5" cy="75.2" rx="5.6" ry="3.6" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></ellipse><ellipse cx="53.5" cy="75.2" rx="5.6" ry="3.6" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></ellipse><path d="M52 63 C59 62 63.5 56.5 63 49.5 C67 53 67.5 62 61 67.5 C58 70 54 69.5 52.5 67Z" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></path><path d="M22.5 49 C18.5 57 17.5 66 19.5 74.5 Q20.5 78.5 25 78.5 L47 78.5 Q51.5 78.5 52.5 74.5 C54.5 66 53.5 57 49.5 49Z" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></path><path d="M10.5 31 C10.5 16 21.5 8.5 36 8.5 C50.5 8.5 61.5 16 61.5 31 C61.5 45 50.5 53.5 36 53.5 C21.5 53.5 10.5 45 10.5 31Z" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></path><path d="M19 13.5 C11 8.5 3.5 11 2.5 21 C1.5 30 3.5 38 8 40 C11.5 41.5 13.5 37 13 32 C12.6 27 13 20 19 13.5Z" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></path><path d="M53 13.5 C61 8.5 68.5 11 69.5 21 C70.5 30 68.5 38 64 40 C60.5 41.5 58.5 37 59 32 C59.4 27 59 20 53 13.5Z" fill="#d8c894" stroke="#d8c894" stroke-width="1.1" stroke-linejoin="round"></path><rect x="31" y="1" width="10" height="10" rx="3" fill="#1c1d21"></rect><ellipse cx="18.5" cy="75.2" rx="5.6" ry="3.6" fill="#1c1d21"></ellipse><ellipse cx="53.5" cy="75.2" rx="5.6" ry="3.6" fill="#1c1d21"></ellipse><path d="M52 63 C59 62 63.5 56.5 63 49.5 C67 53 67.5 62 61 67.5 C58 70 54 69.5 52.5 67Z" fill="#1c1d21"></path><path d="M22.5 49 C18.5 57 17.5 66 19.5 74.5 Q20.5 78.5 25 78.5 L47 78.5 Q51.5 78.5 52.5 74.5 C54.5 66 53.5 57 49.5 49Z" fill="#1c1d21"></path><path d="M10.5 31 C10.5 16 21.5 8.5 36 8.5 C50.5 8.5 61.5 16 61.5 31 C61.5 45 50.5 53.5 36 53.5 C21.5 53.5 10.5 45 10.5 31Z" fill="#1c1d21"></path><path d="M19 13.5 C11 8.5 3.5 11 2.5 21 C1.5 30 3.5 38 8 40 C11.5 41.5 13.5 37 13 32 C12.6 27 13 20 19 13.5Z" fill="#1c1d21"></path><path d="M53 13.5 C61 8.5 68.5 11 69.5 21 C70.5 30 68.5 38 64 40 C60.5 41.5 58.5 37 59 32 C59.4 27 59 20 53 13.5Z" fill="#1c1d21"></path>
+      <ellipse cx="18.5" cy="75.2" rx="5.6" ry="3.6" fill="#f6f5f0"></ellipse><ellipse cx="53.5" cy="75.2" rx="5.6" ry="3.6" fill="#f6f5f0"></ellipse>
+      <path d="M52 63 C59 62 63.5 56.5 63 49.5 C67 53 67.5 62 61 67.5 C58 70 54 69.5 52.5 67Z" fill="#24262b"></path><path d="M62.2 51.2 C63.2 50.6 63.1 50 63 49.5 C66.2 52.4 67.2 57.4 65.8 61.6 C64 60 62.5 56 62.2 51.2Z" fill="#f6f5f0"></path>
+      <path d="M22.5 49 C18.5 57 17.5 66 19.5 74.5 Q20.5 78.5 25 78.5 L47 78.5 Q51.5 78.5 52.5 74.5 C54.5 66 53.5 57 49.5 49Z" fill="#24262b"></path><path d="M27.5 53.5 C25.5 62 26 71 27.5 78.5 L44.5 78.5 C46 71 46.5 62 44.5 53.5 Q36 58 27.5 53.5Z" fill="#f6f5f0"></path>
+      <path d="M30 61.5 C29.4 66 29.4 72 30 78.4 M42 61.5 C42.6 66 42.6 72 42 78.4" fill="none" stroke="#1c1d21" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M24.5 78.4 V76.8 M27.2 78.4 V76.8 M44.8 78.4 V76.8 M47.5 78.4 V76.8 M16.6 77.4 V75.6 M19.2 77.6 V75.8 M52.8 77.6 V75.8 M55.4 77.4 V75.6" fill="none" stroke="#1c1d21" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M21.8 51.6 Q36 57.6 50.2 51.6 L50.9 54.8 Q36 61 21.1 54.8" fill="none" stroke="#f6f5f0" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M10.5 31 C10.5 16 21.5 8.5 36 8.5 C50.5 8.5 61.5 16 61.5 31 C61.5 45 50.5 53.5 36 53.5 C21.5 53.5 10.5 45 10.5 31Z" fill="#24262b"></path><path d="M33.2 8.6 C33.4 15 31.4 21 31.6 27.5 L40.4 27.5 C40.6 21 38.6 15 38.8 8.6Z" fill="#f6f5f0"></path><path d="M11.2 36 C16 40 22 41.6 27 41 L36 37.4 L45 41 C50 41.6 56 40 60.8 36 C58.4 47 48.4 53.5 36 53.5 C23.6 53.5 13.6 47 11.2 36Z" fill="#f6f5f0"></path>
+      <path d="M19 13.5 C11 8.5 3.5 11 2.5 21 C1.5 30 3.5 38 8 40 C11.5 41.5 13.5 37 13 32 C12.6 27 13 20 19 13.5Z" fill="#1c1d21" stroke="#f6f5f0" stroke-width=".5"></path><path d="M53 13.5 C61 8.5 68.5 11 69.5 21 C70.5 30 68.5 38 64 40 C60.5 41.5 58.5 37 59 32 C59.4 27 59 20 53 13.5Z" fill="#1c1d21" stroke="#f6f5f0" stroke-width=".5"></path>
+      <path d="M15.5 17 C10 15.5 6.5 19 6.2 25 C6 30 7.2 34.5 9.4 36.4 C10.6 32 10.4 25 15.5 17Z" fill="#f6f5f0"></path><path d="M56.5 17 C62 15.5 65.5 19 65.8 25 C66 30 64.8 34.5 62.6 36.4 C61.4 32 61.6 25 56.5 17Z" fill="#f6f5f0"></path>
+      <circle cx="25.5" cy="31" r="9" fill="#1c1d21" stroke="#f6f5f0" stroke-width=".6"></circle>
+     <circle cx="20.2" cy="25.7" r="1.75" fill="#f6f5f0"></circle><circle cx="31.1" cy="36.6" r=".85" fill="#f6f5f0"></circle><circle cx="46.5" cy="31" r="9" fill="#1c1d21" stroke="#f6f5f0" stroke-width=".6"></circle>
+     <circle cx="41.2" cy="25.7" r="1.75" fill="#f6f5f0"></circle><circle cx="52.1" cy="36.6" r=".85" fill="#f6f5f0"></circle>
+      <path d="M32 41.2 Q36 39.6 40 41.2 Q41.1 42.8 38.6 45.1 Q36 46.9 33.4 45.1 Q30.9 42.8 32 41.2Z" fill="#1c1d21"></path><ellipse cx="34.4" cy="41.9" rx="1.1" ry=".55" fill="#f6f5f0"></ellipse>
+      <path d="M36 46.4 V47.6 M30.6 46.9 Q33.3 50 36 47.6 Q38.7 50 41.4 46.9" fill="none" stroke="#1c1d21" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M32.6 48.7 Q36 54.2 39.4 48.7 Q36 50.6 32.6 48.7Z" fill="#1c1d21"></path><path d="M34.1 50.4 Q36 49.4 37.9 50.4 Q37.6 52.7 36 52.8 Q34.4 52.7 34.1 50.4Z" fill="#f6f5f0" stroke="#1c1d21" stroke-width=".35"></path>
+
+      <circle cx="36" cy="59.8" r="3.1" fill="url(#hasl)"></circle>
+      <circle cx="36" cy="5" r="1.9" fill="url(#hasl)"></circle><circle cx="36" cy="5" r="1.1" fill="rgb(44, 49, 64)"></circle><g data-eye="0"><g data-i="0" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="18" cy="45.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 18 45.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="16.95" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="18.63" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="17.2" y="45" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g><g data-i="1" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="22.9" cy="25.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 22.9 25.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="21.849999999999998" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="23.529999999999998" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="22.099999999999998" y="25.400000000000002" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="2" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="25.5" cy="25.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 25.5 25.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="24.45" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="26.13" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="24.7" y="25.400000000000002" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="3" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="28.1" cy="25.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 28.1 25.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="27.05" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="28.73" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="27.3" y="25.400000000000002" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="4" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="20.8" cy="45.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 20.8 45.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="19.75" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="21.43" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="20" y="45" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g><g data-i="5" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="20.3" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 20.3 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="19.25" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="20.93" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="19.5" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="6" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="22.9" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 22.9 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="21.849999999999998" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="23.529999999999998" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="22.099999999999998" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="7" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="25.5" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 25.5 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="24.45" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="26.13" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="24.7" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="8" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="28.1" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 28.1 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="27.05" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="28.73" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="27.3" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="9" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="30.7" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 30.7 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="29.65" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="31.33" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="29.9" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="10" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="20.3" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 20.3 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="19.25" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="20.93" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="19.5" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="11" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="22.9" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 22.9 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="21.849999999999998" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="23.529999999999998" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="22.099999999999998" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="12" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="25.5" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 25.5 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="24.45" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="26.13" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="24.7" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="13" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="28.1" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 28.1 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="27.05" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="28.73" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="27.3" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="14" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="30.7" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 30.7 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="29.65" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="31.33" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="29.9" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="15" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="20.3" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 20.3 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="19.25" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="20.93" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="19.5" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="16" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="22.9" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 22.9 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="21.849999999999998" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="23.529999999999998" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="22.099999999999998" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="17" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="25.5" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 25.5 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="24.45" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="26.13" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="24.7" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="18" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="28.1" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 28.1 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="27.05" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="28.73" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="27.3" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="19" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="30.7" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 30.7 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="29.65" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="31.33" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="29.9" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="20" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="19.4" cy="44" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 19.4 44)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="18.349999999999998" y="43.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="20.029999999999998" y="43.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="18.599999999999998" y="43.6" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g><g data-i="21" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="22.9" cy="36.2" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 22.9 36.2)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="21.849999999999998" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="23.529999999999998" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="22.099999999999998" y="35.800000000000004" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="22" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="25.5" cy="36.2" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 25.5 36.2)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="24.45" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="26.13" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="24.7" y="35.800000000000004" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="23" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="28.1" cy="36.2" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 28.1 36.2)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="27.05" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="28.73" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="27.3" y="35.800000000000004" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="24" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="19.4" cy="46.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 19.4 46.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="18.349999999999998" y="46.379999999999995" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="20.029999999999998" y="46.379999999999995" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="18.599999999999998" y="46.4" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g></g><g data-eye="1"><g data-i="0" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="51.2" cy="45.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 51.2 45.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="50.150000000000006" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="51.830000000000005" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="50.400000000000006" y="45" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g><g data-i="1" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="43.9" cy="25.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 43.9 25.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="42.85" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="44.53" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="43.1" y="25.400000000000002" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="2" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="46.5" cy="25.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 46.5 25.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="45.45" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="47.13" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="45.7" y="25.400000000000002" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="3" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="49.1" cy="25.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 49.1 25.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="48.050000000000004" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="49.730000000000004" y="25.38" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="48.300000000000004" y="25.400000000000002" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="4" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="54" cy="45.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 54 45.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="52.95" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="54.63" y="44.98" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="53.2" y="45" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g><g data-i="5" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="41.3" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 41.3 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="40.25" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="41.93" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="40.5" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="6" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="43.9" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 43.9 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="42.85" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="44.53" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="43.1" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="7" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="46.5" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 46.5 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="45.45" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="47.13" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="45.7" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="8" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="49.1" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 49.1 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="48.050000000000004" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="49.730000000000004" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="48.300000000000004" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="9" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="51.7" cy="28.4" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 51.7 28.4)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="50.650000000000006" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="52.330000000000005" y="27.979999999999997" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="50.900000000000006" y="28" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="10" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="41.3" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 41.3 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="40.25" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="41.93" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="40.5" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="11" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="43.9" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 43.9 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="42.85" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="44.53" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="43.1" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="12" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="46.5" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 46.5 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="45.45" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="47.13" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="45.7" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="13" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="49.1" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 49.1 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="48.050000000000004" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="49.730000000000004" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="48.300000000000004" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="14" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="51.7" cy="31" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 51.7 31)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="50.650000000000006" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="52.330000000000005" y="30.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="50.900000000000006" y="30.6" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="15" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="41.3" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 41.3 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="40.25" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="41.93" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="40.5" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="16" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="43.9" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 43.9 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="42.85" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="44.53" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="43.1" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="17" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="46.5" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 46.5 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="45.45" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="47.13" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="45.7" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="18" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="49.1" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 49.1 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="48.050000000000004" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="49.730000000000004" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="48.300000000000004" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="19" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="51.7" cy="33.6" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 51.7 33.6)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="50.650000000000006" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="52.330000000000005" y="33.18" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="50.900000000000006" y="33.2" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="20" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="52.6" cy="44" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 52.6 44)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="51.550000000000004" y="43.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="53.230000000000004" y="43.58" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="51.800000000000004" y="43.6" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g><g data-i="21" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="43.9" cy="36.2" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 43.9 36.2)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="42.85" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="44.53" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="43.1" y="35.800000000000004" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="22" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="46.5" cy="36.2" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 46.5 36.2)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="45.45" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="47.13" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="45.7" y="35.800000000000004" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="23" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="49.1" cy="36.2" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0.95"></circle>
+        <g transform="rotate(45 49.1 36.2)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="48.050000000000004" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="49.730000000000004" y="35.78" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="48.300000000000004" y="35.800000000000004" width="1.6" height=".8" rx=".12" fill="rgb(255, 247, 209)" opacity="1"></rect></g></g><g data-i="24" fill="rgb(0, 0, 0)" opacity="1">
+        <circle cx="52.6" cy="46.8" r="1.7" filter="url(#glow)" fill="rgb(255, 212, 58)" opacity="0"></circle>
+        <g transform="rotate(45 52.6 46.8)" fill="rgb(0, 0, 0)" opacity="1">
+          <rect x="51.550000000000004" y="46.379999999999995" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect><rect x="53.230000000000004" y="46.379999999999995" width=".42" height=".84" fill="url(&quot;#hasl&quot;)" opacity="1"></rect>
+          <rect x="51.800000000000004" y="46.4" width="1.6" height=".8" rx=".12" fill="rgb(236, 229, 207)" opacity="1"></rect></g></g></g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNzJlZjE1NC1iMGZhLTRjODQtOTMxNy04ZjUxZDY2NmZmMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLarMNZ9EC6j/2YRXOG+v58AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3YTIyNzliMS1mODAzLTQ0OGYtYTBhMy05YzU4YTJiMTQ4YjhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoICvBx8W0tie6jInS385C4AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcaTrP2+MON+e669N7W9AWi1uVW44n1DEZUfiVxllapSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAbLPnGHJvvdxhWzicvsuZwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEnUPmttljmPkntNg2meqkh8JsQBs4CQYR3/n53m6t64ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZJRZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE3MmVmMTU0LWIwZmEtNGM4NC05MzE3LThmNTFkNjY2ZmYwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmYzYTA4ZjQyLTJlZjctNDIzYi05Zjc0LTQ4MmFhMmNmYzZmN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBxpOs/b4w4357rr03tb0BaLW5VbjifUMRlR+JXGWVqlKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggcyeAwKiuj/zWIozo5Lmb5sAHZF27PxzWd5BweKhvZuCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6UsaMhsT/qw5Fn0+IkuYNTBn3iv4JmtkvuuLsK033Ml0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIFG3KAXhUCcTChhzAzeZtOG+qd5c0rw2n5FqrBBbTosvyOxnjHZLDaXbtAC3NehXWEyPjWpgjMU8zdNKQdmyHg=</c2pa:manifest></metadata></svg>

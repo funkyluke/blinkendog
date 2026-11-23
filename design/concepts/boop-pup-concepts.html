@@ -1,0 +1,558 @@
+<title>Boop Pup Concepts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a soft gallery. Each puppy board sits on a felt "display mat"; notes underneath. */
+:root{
+  --bg:#f1eef6; --surface:#ffffff; --ink:#2a2433; --muted:#6c6478; --line:#e0dae8;
+  --accent:#d9467a; --mat:#2c3140; --mat-ink:#c3c9d6;
+  --display:"Baloo 2", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --body:"Nunito Sans", system-ui, -apple-system, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#16141b; --surface:#1f1c26; --ink:#ece8f2; --muted:#a59db2; --line:#322d3c;
+  --accent:#f0679a; --mat:#0f1117; --mat-ink:#9aa2b2; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16141b; --surface:#1f1c26; --ink:#ece8f2; --muted:#a59db2; --line:#322d3c;
+  --accent:#f0679a; --mat:#0f1117; --mat-ink:#9aa2b2; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1240px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:10px;max-width:68ch;margin-bottom:28px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,60px);line-height:1;margin:0;text-wrap:balance}
+header p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.mat{background:var(--mat);padding:20px 16px 12px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.mat svg.board{width:100%;max-width:340px;height:auto;display:block;overflow:visible}
+.matbar{display:flex;gap:10px;align-items:center;justify-content:space-between;width:100%;flex-wrap:wrap}
+.boop{font:700 14px var(--body);background:var(--accent);color:#fff;border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+.boop:focus-visible,.nose-hit:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ledpick{display:flex;gap:6px;align-items:center;font:12px var(--mono);color:var(--mat-ink)}
+.ledpick button{width:22px;height:22px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.ledpick button[aria-pressed="true"]{border-color:#fff}
+.ledpick button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.scale{font:11px var(--mono);color:var(--mat-ink)}
+.info{padding:18px 20px 20px;display:grid;gap:12px;min-width:0}
+.info h2{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;margin:0}
+.info .breed{color:var(--muted);margin:-6px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:12px var(--mono);border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 4px}
+.chip i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(128,128,128,.45)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0}
+dt{font:500 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+dd{margin:0;min-width:0}
+.nose-hit{cursor:pointer;fill:transparent;stroke:transparent;stroke-width:.5;stroke-dasharray:.9 .6;transition:stroke .2s}
+.nose-hit:hover,.nose-hit:focus-visible{stroke:#7fe0ff}
+.led .glow{opacity:0;transition:opacity .06s}
+.led .lens{fill:#ece5cf;transition:fill .06s}
+.led.on .glow{opacity:.95}
+.led.on .lens{fill:var(--core)}
+.led.blush .glow{fill:var(--blush)}
+.led.blush.on .lens{fill:#ffd9e4}
+section.notes{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;align-items:start}
+.notes h3{font-family:var(--display);font-weight:800;font-size:26px;margin:0 0 8px}
+.notes ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.notes figure{margin:0;background:var(--mat);border-radius:16px;padding:16px;display:grid;gap:8px;justify-items:center}
+.notes figure svg{width:100%;max-width:520px;height:auto}
+.notes figcaption{font:12px var(--mono);color:var(--mat-ink);text-align:center}
+@media (prefers-reduced-motion: reduce){.led .glow,.led .lens{transition:none}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="0.75"/></filter>
+    <linearGradient id="hasl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f5f7"/><stop offset=".45" stop-color="#b9bec5"/>
+      <stop offset=".7" stop-color="#e4e7ea"/><stop offset="1" stop-color="#9da3ab"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9ecef"/><stop offset="1" stop-color="#9aa1a9"/>
+    </linearGradient>
+    <pattern id="hatch" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="1.2" height="1.2" fill="none"/><line x1="0" y1="0" x2="0" y2="1.2" stroke="#7fe0ff" stroke-width=".35"/>
+    </pattern>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Christmas giveaway · round 3 · about 70–75 × 80 mm</span>
+    <h1>Boop Pup concepts</h1>
+    <p>Six puppies drawn to scale in millimetres. The first three sit side-on and turn their heads to you: Scout, a shiba (Doge) and a corgi. They also use the board itself as decoration: copper traces showing through the mask, plated vias as freckles and thin silver contour lines. The last three are the front-facing set from round 2. Each eye is a round disc of 21 LEDs turned 45°, and the four spare LEDs per eye become rosy cheeks that light up when the puppy is happy. Tap a nose to boop it.</p>
+  </header>
+  <div class="grid" id="concepts"></div>
+
+  <section class="notes">
+    <div>
+      <h3>What changed</h3>
+      <ul>
+        <li><b>Rounder and softer.</b> A big head, huge eyes set low, a tiny nose and an open smile with a tongue, on a sitting body with paws and a wagging tail.</li>
+        <li><b>Round eyes that still animate.</b> Each eye keeps the 5×5 wiring, but the four corner LEDs are moved down to the cheek. That leaves a 3-5-5-5-3 disc, so blinking, looking around, hearts and happy arcs all still work. The cheeks glow pink-ish in the colour you pick.</li>
+        <li><b>LEDs at 45°.</b> Each 0603 is rotated 45° on a 2.6 mm grid, which breaks up the striped look. That pitch clears the stock KiCad footprint.</li>
+        <li><b>Front is LEDs and art only.</b> The MCU, resistors and caps move to the back next to the coin cell, and the touch pad sits under the nose.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Back side</h3>
+      <ul>
+        <li><b>It costs almost nothing extra.</b> The CR2032 holder is already on the back, so the board is already a two-sided assembly. Adding the MCU and passives there adds no new setup or stencil, only those parts' normal placement cost.</li>
+        <li>The cell sits in the belly, well over 3 mm away from the nose pad. The MCU and pogo pads sit above it, behind the eyes.</li>
+      </ul>
+      <figure>
+        <svg id="backview" viewBox="-2 -2 76 84" role="img" aria-label="Back side layout: coin cell in the body, MCU and passives behind the eyes, keep-out behind the nose"></svg>
+        <figcaption>Back side, seen from behind (mirrored). Dashed area: no solid ground behind the nose pad.</figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+
+<script>
+const EDGE = "#d8c894", HASL = "url(#hasl)";
+const P = 2.6;                         // LED pitch, mm
+const EYES = [[25.5,31],[46.5,31]];    // eye centres
+const EYE_R = 9;
+const CORNERS = [0,4,20,24];
+const CHEEKS = [[[18,45.4],[20.8,45.4],[19.4,44],[19.4,46.8]], [[51.2,45.4],[54,45.4],[52.6,44],[52.6,46.8]]];
+const LEDS = {
+  red:{led:"#ff3d2e",core:"#ffd6cc",label:"Red"},
+  orange:{led:"#ff8a1a",core:"#ffe3bd",label:"Orange"},
+  yellow:{led:"#ffd43a",core:"#fff7d1",label:"Yellow"}
+};
+
+/* Shared pose, mm. Ears and the right half are mirrored at x = 36. */
+const S = {
+  head:"M10.5 31 C10.5 16 21.5 8.5 36 8.5 C50.5 8.5 61.5 16 61.5 31 C61.5 45 50.5 53.5 36 53.5 C21.5 53.5 10.5 45 10.5 31Z",
+  earL:"M19 13.5 C11 8.5 3.5 11 2.5 21 C1.5 30 3.5 38 8 40 C11.5 41.5 13.5 37 13 32 C12.6 27 13 20 19 13.5Z",
+  earR:"M53 13.5 C61 8.5 68.5 11 69.5 21 C70.5 30 68.5 38 64 40 C60.5 41.5 58.5 37 59 32 C59.4 27 59 20 53 13.5Z",
+  innerL:"M15.5 17 C10 15.5 6.5 19 6.2 25 C6 30 7.2 34.5 9.4 36.4 C10.6 32 10.4 25 15.5 17Z",
+  innerR:"M56.5 17 C62 15.5 65.5 19 65.8 25 C66 30 64.8 34.5 62.6 36.4 C61.4 32 61.6 25 56.5 17Z",
+  body:"M22.5 49 C18.5 57 17.5 66 19.5 74.5 Q20.5 78.5 25 78.5 L47 78.5 Q51.5 78.5 52.5 74.5 C54.5 66 53.5 57 49.5 49Z",
+  footL:{e:[18.5,75.2,5.6,3.6]}, footR:{e:[53.5,75.2,5.6,3.6]},
+  tail:"M52 63 C59 62 63.5 56.5 63 49.5 C67 53 67.5 62 61 67.5 C58 70 54 69.5 52.5 67Z",
+  tailTip:"M62.2 51.2 C63.2 50.6 63.1 50 63 49.5 C66.2 52.4 67.2 57.4 65.8 61.6 C64 60 62.5 56 62.2 51.2Z",
+  tab:{r:[31,1,10,10,3]},
+  legs:"M30 61 C29.4 66 29.4 72 30 78.4 M42 61 C42.6 66 42.6 72 42 78.4",
+  toes:"M24.5 78.4 V76.6 M27.2 78.4 V76.6 M44.8 78.4 V76.6 M47.5 78.4 V76.6 M16.6 77.4 V75.4 M19.2 77.6 V75.6 M52.8 77.6 V75.6 M55.4 77.4 V75.4",
+  chest:"M27.5 53.5 C25.5 62 26 71 27.5 78.5 L44.5 78.5 C46 71 46.5 62 44.5 53.5 Q36 58 27.5 53.5Z",
+  collar:"M21.8 51.6 Q36 57.6 50.2 51.6 L50.9 54.8 Q36 61 21.1 54.8Z",
+  muzzle:"M25 45.5 C25 40 30 37.8 36 37.8 C42 37.8 47 40 47 45.5 C47 50.6 42 53 36 53 C30 53 25 50.6 25 45.5Z",
+  blaze:"M33.2 8.6 C33.4 15 31.4 21 31.6 27.5 L40.4 27.5 C40.6 21 38.6 15 38.8 8.6Z",
+  lowerFace:"M11.2 36 C16 40 22 41.6 27 41 L36 37.4 L45 41 C50 41.6 56 40 60.8 36 C58.4 47 48.4 53.5 36 53.5 C23.6 53.5 13.6 47 11.2 36Z",
+  nose:"M32 41.2 Q36 39.6 40 41.2 Q41.1 42.8 38.6 45.1 Q36 46.9 33.4 45.1 Q30.9 42.8 32 41.2Z",
+  mouthLine:"M36 46.4 V47.6 M30.6 46.9 Q33.3 50 36 47.6 Q38.7 50 41.4 46.9",
+  mouthOpen:"M32.6 48.7 Q36 54.2 39.4 48.7 Q36 50.6 32.6 48.7Z",
+  tongue:"M34.1 50.4 Q36 49.4 37.9 50.4 Q37.6 52.7 36 52.8 Q34.4 52.7 34.1 50.4Z",
+  brows:"M21.5 19.6 Q24 18.3 26.5 19.4 M45.5 19.4 Q48 18.3 50.5 19.6",
+  eyePatch:"M39.2 22 C43 17.6 53.4 18.4 56.6 24.6 C59.8 31 57 39.4 50.6 41.4 C44.6 43 38.8 38.6 38.2 32.4 C37.8 28.4 37.4 24.6 39.2 22Z",
+  spot:"M21.4 60.4 C24 57.4 28.4 58.8 28.2 62.8 C28 66.8 23 67.6 21.2 64.8 C20.4 63.4 20.6 61.6 21.4 60.4Z",
+  hatCone:"M17.5 15.5 C19 7 27 2.6 36 2.6 C44 2.6 51 6 54.5 15.5Z",
+  hatFlop:"M38 2.8 C47 .8 56 2 61 6.6 L58.2 9.4 C54 6 47 5.2 40.5 6.8Z",
+  brim:{r:[14.5,13.6,43,6.2,3.1]},
+  pompom:{c:[62,8.6,4.2]}
+};
+
+function el(sh, fill, extra=""){
+  if(sh && sh.s) return el(sh.s, fill, `${extra} transform="${sh.t}"`);
+  const f = `fill="${fill}" ${extra}`;
+  if(typeof sh === "string") return `<path d="${sh}" ${f}/>`;
+  if(sh.e) return `<ellipse cx="${sh.e[0]}" cy="${sh.e[1]}" rx="${sh.e[2]}" ry="${sh.e[3]}" ${f}/>`;
+  if(sh.c) return `<circle cx="${sh.c[0]}" cy="${sh.c[1]}" r="${sh.c[2]}" ${f}/>`;
+  if(sh.r) return `<rect x="${sh.r[0]}" y="${sh.r[1]}" width="${sh.r[2]}" height="${sh.r[3]}" rx="${sh.r[4]}" ${f}/>`;
+}
+const line = (d, color, w=.6) => `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+function hole(x,y){ return `<circle cx="${x}" cy="${y}" r="1.9" fill="${HASL}"/><circle cx="${x}" cy="${y}" r="1.1" fill="var(--mat)"/>`; }
+const blush = (c) => [[15.2,44.4],[18.8,44.4],[53.2,44.4],[56.8,44.4]].map(([x,y])=>line(`M${x-1.3} ${y+.9} L${x-.5} ${y-.9}`, c, .45)).join("");
+
+/* eye discs with highlights; ring colour optional */
+function eyes(fill, ring, hl){
+  return EYES.map(([x,y])=>
+    `<circle cx="${x}" cy="${y}" r="${EYE_R}" fill="${fill}" ${ring?`stroke="${ring}" stroke-width=".6"`:""}/>
+     <circle cx="${x-5.3}" cy="${y-5.3}" r="1.75" fill="${hl}"/><circle cx="${x+5.6}" cy="${y+5.6}" r=".85" fill="${hl}"/>`).join("");
+}
+function nose(fill, hl){ return el(S.nose, fill) + `<ellipse cx="34.4" cy="41.9" rx="1.1" ry=".55" fill="${hl}"/>`; }
+function mouth(lineC, openC, tongueC, tongueLine){
+  return line(S.mouthLine, lineC, .6) + el(S.mouthOpen, openC) + el(S.tongue, tongueC, tongueLine?`stroke="${tongueLine}" stroke-width=".35"`:"") ;
+}
+
+const CONCEPTS = [
+{
+  id:"patch", name:"Patch", breed:"Floppy-eared pup with an eye patch, drawn like a sticker",
+  mask:{name:"White", base:"#f4f3ee", cu:"#f4f3ee"}, silk:{name:"black silk", c:"#18181b"}, led:"orange",
+  board:[S.tab,S.footL,S.footR,S.tail,S.body,S.head,S.earL,S.earR], hole:[36,5],
+  art(m,k){
+    const outline = (sh, fill) => el(sh, fill, `stroke="${k}" stroke-width="1.5" stroke-linejoin="round"`);
+    return `<g clip-path="url(#clip-patch)">
+      ${outline(S.tab, m.base)}${outline(S.footL,m.base)}${outline(S.footR,m.base)}
+      ${outline(S.tail,m.base)}${el(S.tailTip,k)}
+      ${outline(S.body,m.base)}${el(S.spot,k)}
+      ${line(S.legs,k,.6)}${line(S.toes,k,.5)}
+      ${el(S.collar,k)}
+      ${outline(S.head,m.base)}${el(S.eyePatch,k)}
+      ${outline(S.earL,k)}${outline(S.earR,k)}
+    </g>
+    ${line(S.brows,k,.6)}
+    ${eyes(k, m.base, m.base)}
+    ${nose(k, m.base)}
+    ${mouth(k, k, m.base, k)}
+
+    <circle cx="36" cy="59.8" r="3.1" fill="${HASL}"/>
+    ${hole(36,5)}`;
+  },
+  specs:[
+    ["Look","Black linework on white, like a sticker or the drawing style you sent. The eye patch and floppy ears are solid black silk."],
+    ["Eyes","Black silk discs with white sparkles left as gaps in the silk. Unlit LEDs read as tiny glints."],
+    ["Nose","Black silk over the touch pad, with a white shine."],
+    ["Shiny bit","Silver HASL name tag on the black collar."],
+    ["Hang","Loop on top of the head."]
+  ]
+},
+{
+  id:"pepper", name:"Pepper", breed:"Black-and-white pup with a white blaze and socks",
+  mask:{name:"Black", base:"#1c1d21", cu:"#24262b"}, silk:{name:"white silk", c:"#f6f5f0"}, led:"yellow",
+  board:[S.tab,S.footL,S.footR,S.tail,S.body,S.head,S.earL,S.earR], hole:[36,5],
+  art(m,k){
+    return `
+      ${el(S.footL,k)}${el(S.footR,k)}
+      ${el(S.tail,m.cu)}${el(S.tailTip,k)}
+      ${el(S.body,m.cu)}${el(S.chest,k)}
+      ${line("M30 61.5 C29.4 66 29.4 72 30 78.4 M42 61.5 C42.6 66 42.6 72 42 78.4", m.base, .6)}
+      ${line("M24.5 78.4 V76.8 M27.2 78.4 V76.8 M44.8 78.4 V76.8 M47.5 78.4 V76.8 M16.6 77.4 V75.6 M19.2 77.6 V75.8 M52.8 77.6 V75.8 M55.4 77.4 V75.6", m.base, .45)}
+      ${line(S.collar.replace(/Z$/,""), k, .5)}
+      ${el(S.head,m.cu)}${el(S.blaze,k)}${el(S.lowerFace,k)}
+      ${el(S.earL,m.base, `stroke="${k}" stroke-width=".5"`)}${el(S.earR,m.base, `stroke="${k}" stroke-width=".5"`)}
+      ${el(S.innerL,k)}${el(S.innerR,k)}
+      ${eyes(m.base, k, k)}
+      ${nose(m.base, k)}
+      ${mouth(m.base, m.base, k, m.base)}
+
+      <circle cx="36" cy="59.8" r="3.1" fill="${HASL}"/>
+      ${hole(36,5)}`;
+  },
+  specs:[
+    ["Look","Black board with white silk for the blaze, lower face, chest, socks and tail tip. It is close to the grey-and-cream puppy you sent."],
+    ["Eyes","Black discs with a thin white rim and white sparkles. The glowing LEDs pop most on this one."],
+    ["Nose","A black nose left open in the white muzzle, with a white shine."],
+    ["Shiny bit","Silver HASL tag on a white-outlined collar."],
+    ["Hang","Loop on top of the head."]
+  ]
+},
+{
+  id:"holly", name:"Holly", breed:"Christmas pup in a Santa hat with a jingle bell",
+  mask:{name:"Red", base:"#8f1823", cu:"#c42837"}, silk:{name:"white silk", c:"#f6f5f0"}, led:"yellow",
+  board:[S.footL,S.footR,S.tail,S.body,S.head,S.earL,S.earR,S.hatCone,S.hatFlop,S.brim,S.pompom], hole:[62,8.6],
+  art(m,k){
+    return `
+      ${el(S.footL,k)}${el(S.footR,k)}
+      ${el(S.tail,m.base)}${el(S.tailTip,k)}
+      ${el(S.body,m.cu)}${el(S.chest,k)}
+      ${line("M30 61.5 C29.4 66 29.4 72 30 78.4 M42 61.5 C42.6 66 42.6 72 42 78.4", m.cu, .6)}
+      ${line("M24.5 78.4 V76.8 M27.2 78.4 V76.8 M44.8 78.4 V76.8 M47.5 78.4 V76.8 M16.6 77.4 V75.6 M19.2 77.6 V75.8 M52.8 77.6 V75.8 M55.4 77.4 V75.6", m.cu, .45)}
+      ${el(S.collar,m.base)}
+      ${el(S.head,m.cu)}${el(S.muzzle,k)}
+      ${el(S.earL,m.base)}${el(S.earR,m.base)}
+      ${el(S.hatCone,m.cu)}${el(S.hatFlop,m.cu)}${el(S.brim,k)}${el(S.pompom,k)}
+      <g fill="${k}"><circle cx="30" cy="8" r=".6"/><circle cx="41" cy="6.4" r=".6"/><circle cx="24" cy="12" r=".5"/><circle cx="47.5" cy="11.2" r=".5"/></g>
+      ${eyes(m.base, k, k)}
+      ${nose(m.cu, k)}
+      ${mouth(m.cu, m.base, m.cu)}
+  
+      <circle cx="36" cy="59.8" r="3.1" fill="${HASL}"/>
+      ${line("M33.8 60.4 H38.2", m.base, .5)}
+      ${hole(62,8.6)}`;
+  },
+  specs:[
+    ["Look","Red board with a white Santa hat brim and pompom, muzzle, chest and socks. The head and body have copper under the mask (brighter red), and the ears, collar and eyes don't (deeper red)."],
+    ["Eyes","Deep red discs with white rims and sparkles. Yellow or orange LEDs work best on red."],
+    ["Nose","A red nose left open in the white muzzle, with a white shine."],
+    ["Shiny bit","A silver HASL jingle bell on the collar."],
+    ["Hang","Through the pompom, which is ready for a ribbon."]
+  ]
+}
+];
+
+/* Side-on poses: body turned to the right, head turned to the viewer and tilted 14°. */
+const HT = "translate(40 31) rotate(-14) translate(-36 -31)";
+const H = (s) => ({t:HT, s});
+const EARS = {
+  pointyL:"M17 17.5 C13 10.5 11 3.6 13 1.6 C15.5 -.2 22.5 4 27.5 10.8Z",
+  pointyR:"M55 17.5 C59 10.5 61 3.6 59 1.6 C56.5 -.2 49.5 4 44.5 10.8Z",
+  pInL:"M18.6 14.4 C16.2 10 15.2 5.8 15.9 4.5 C17.2 3.9 21 6.8 24 10.6Z",
+  pInR:"M53.4 14.4 C55.8 10 56.8 5.8 56.1 4.5 C54.8 3.9 51 6.8 48 10.6Z",
+  bigL:"M15.5 19 C10.5 10 8.5 .5 11 -1.8 C13.8 -3.6 22.5 2 28.5 10.2Z",
+  bigR:"M56.5 19 C61.5 10 63.5 .5 61 -1.8 C58.2 -3.6 49.5 2 43.5 10.2Z",
+  bInL:"M17.2 15.6 C14 9.6 12.8 3.4 13.8 1.6 C15.2 .8 20.6 4.4 24.6 9.8Z",
+  bInR:"M54.8 15.6 C58 9.6 59.2 3.4 58.2 1.6 C56.8 .8 51.4 4.4 47.4 9.8Z"
+};
+const SD = {
+  body:"M28 46.5 C20 51.5 12 59.5 10.5 68.5 C9.5 75 12 79.6 18 79.6 L60.5 79.6 Q64 79.6 63.6 77.2 Q63.2 75.4 59.4 75.4 L57.6 75.4 C57.1 68 57.6 60 55.2 53 C53.4 48.8 50.2 47 46 47Z",
+  tail:"M12 66 C5.5 62.5 2.5 55 4.5 48.5 C5.8 45.2 9.4 45.8 8.8 49.2 C7.8 55 9.6 59.8 14.5 62Z",
+  tailTip:"M4.5 48.5 C5.8 45.2 9.4 45.8 8.8 49.2 C8.4 51 8.3 52.6 8.4 54.2 C6.4 53.4 4.6 52.4 4.1 51.2 C4 50.2 4.2 49.4 4.5 48.5Z",
+  curl:"M15.5 61 C7.5 59.5 4.2 51.5 8.2 46 C12.2 41 21 43 20 50 C19.4 54 15 54.6 14.4 51.6 C14 49.2 11.6 49.4 11.2 51.8 C10.8 55 12.8 57.6 17 58Z",
+  hindPaw:{e:[31,77.5,7,2.6]}, farPaw:{e:[51.5,77.7,4.6,2.3]},
+  legLine:"M50 58.5 C50.4 65 50.4 70.5 49.8 75.6",
+  toes:"M60.6 76.3 V78.7 M62.4 76.7 V78.4",
+  /* exposed-copper (HASL) contour lines */
+  contour:"M16 74.4 C14.6 65.6 21.4 59.4 29.6 61.2 M27.4 50.2 C22.4 53.6 17.8 57.6 15.2 62.4 M48.6 52.6 C46.4 57.4 46.6 62.8 48.2 66.8",
+  chestFluff:"M44.6 52 l1.1 1.7 l1.1 -1.4 l1.1 1.7 l1.1 -1.4 l1.1 1.7 l1.1 -1.4 l1.5 1.2 C57.2 60 57.1 68 57.6 75.4 L45.5 75.4 C42.6 69 41.6 60 44.6 52Z",
+  beans:{pad:[33.6,77.6,1,.75], toes:[[36.4,76.3],[37.5,77.6],[36.4,78.8]]},
+  collar:"M28.5 47.6 Q39 54 53.4 50 L54.2 53.2 Q39 57.6 27.6 51.2Z",
+  bow:"M45.5 55.4 L40.2 52.4 Q38.9 55.6 40.4 58.6Z M45.5 55.4 L50.8 52.4 Q52.1 55.6 50.6 58.6Z",
+  bodyTrace:"M33.5 53.8 L36.6 56.9 V64 L39 66.4 H42 M20.4 63.8 L23 61.2 H26.4 M24.8 70.6 L27.4 68 H30.6",
+  // corgi: lower, longer, fluffy rump, no tail
+  cBody:"M26 50 C16 52 8 58 6.5 66 C5.5 73 8.5 79.6 15 79.6 L62 79.6 Q65.5 79.6 65 77.4 Q64.6 75.8 61 75.8 L59.6 75.8 C59.4 72 59.8 66 58.2 59.5 C56.8 53.5 52 49.5 46 49.5Z",
+  cRump:"M8.2 61.6 C5.8 67 5.8 74 9 78.2 C11.8 79.8 15 79.6 17 78.2 l-1 -1.6 l1.4 -1 l-1.3 -1.6 l1.4 -1.1 l-1.3 -1.6 l1.3 -1.2 l-1.1 -1.7 l1.3 -1.3 l-.8 -1.7 l1.2 -1.4 l-.4 -1.6 C14 59.2 10.6 59.8 8.2 61.6Z",
+  cChest:"M45 52 l1.1 1.6 l1.1 -1.3 l1.1 1.6 l1.1 -1.3 l1.1 1.6 l1.1 -1.3 l1.4 1.2 C59.8 66 59.4 72 59.6 75.8 L46 75.8 C42 68 41 59 45 52Z",
+  cContour:"M12.5 75.5 C11.5 67 17.5 61.5 26 63 M25.6 51.6 C20.4 54 15.4 58 12.8 62.6 M49.2 54.4 C47.4 59 47.6 64 49.2 68",
+  cLeg:"M52 61 C52.3 66.5 52.3 71.5 51.8 75.9",
+  cHind:{e:[27.5,77.6,6.2,2.4]}, cFar:{e:[53.6,77.8,4.2,2]},
+  cBeans:{pad:[30.4,77.7,.95,.7], toes:[[32.9,76.5],[33.9,77.7],[32.9,78.9]]},
+  cToes:"M62 76.6 V78.7 M63.6 76.9 V78.4"
+};
+/* head-relative details (pre-rotation coordinates) */
+const HD = {
+  earGlossL:"M6.6 19.6 C7.4 15.6 10.2 13.2 13.8 13",
+  earGlossR:"M65.4 19.6 C64.6 15.6 61.8 13.2 58.2 13",
+  headGloss:"M26.6 12.4 C30.8 10.7 41.2 10.7 45.4 12.4",
+  brows:"M20.2 18.8 Q23.8 16.2 27.6 18 M44.4 18 Q48.2 16.2 51.8 18.8",
+  faceTrace:"M31.4 21.2 L33.2 19.4 V14.6 L34.6 13.2 M40.6 21.2 L38.8 19.4 V15.8 L37.4 14.4 M16.4 35 H13.8 L12.4 36.4 M55.6 35 H58.2 L59.6 36.4",
+  traceVias:[[34.6,13.2],[37.4,14.4],[12.4,36.4],[59.6,36.4]],
+  whiskers:[[28.4,45.6],[27,47.5],[29.5,47.9],[43.6,45.6],[45,47.5],[42.5,47.9]],
+  cheekFur:"M11.6 37.6 l-1.9 .5 M12.3 39.8 l-1.9 1 M60.4 37.6 l1.9 .5 M59.7 39.8 l1.9 1",
+  tongueLine:"M36 50.2 V51.8"
+};
+const via = (x,y) => `<circle cx="${x}" cy="${y}" r=".6" fill="${HASL}"/><circle cx="${x}" cy="${y}" r=".26" fill="#0c0c0e"/>`;
+const vias = (list) => list.map(([x,y])=>via(x,y)).join("");
+const beans = (b, c) => `<ellipse cx="${b.pad[0]}" cy="${b.pad[1]}" rx="${b.pad[2]}" ry="${b.pad[3]}" fill="${c}"/>` + b.toes.map(([x,y])=>`<circle cx="${x}" cy="${y}" r=".48" fill="${c}"/>`).join("");
+const bow = (knot) => `${el(SD.bow, HASL)}<circle cx="45.5" cy="55.5" r="1.5" fill="${knot}" stroke="url(#hasl)" stroke-width=".5"/>
+  ${[[41.6,54.4],[41.6,56.6],[49.4,54.4],[49.4,56.6]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r=".3" fill="#0c0c0e"/>`).join("")}`;
+const tag = () => `<circle cx="45.5" cy="57.8" r="2.8" fill="${HASL}"/><circle cx="45.5" cy="57.8" r="1.7" fill="none" stroke="#8d939b" stroke-width=".2"/>`;
+
+const SIDE = [
+{
+  id:"scout", name:"Scout", breed:"Tuxedo pup, sitting side-on with a head tilt",
+  mask:{name:"Black", base:"#1c1d21", cu:"#24262b"}, silk:{name:"white silk", c:"#f6f5f0"}, led:"orange",
+  headT:HT, vb:"-2 -4 80 87", size:"74 × 82",
+  board:[SD.tail, SD.farPaw, SD.body, SD.hindPaw, H(S.tab), H(S.head), H(S.earL), H(S.earR)],
+  art(m,k){ const tr = "#40444d";
+    return `
+      ${el(SD.tail,m.cu)}${el(SD.tailTip,k)}
+      ${el(SD.farPaw,k)}
+      ${el(SD.body,m.cu)}${line(SD.bodyTrace,tr,.45)}${vias([[42,66.4],[20.4,63.8],[24.8,70.6],[33.5,53.8]])}
+      ${el(SD.chestFluff,k)}${line(SD.legLine,m.base,.6)}${line(SD.toes,m.base,.45)}
+      ${line(SD.contour,HASL,.45)}
+      ${el(SD.hindPaw,k)}${beans(SD.beans,m.base)}
+      ${el(SD.collar,m.base,`stroke="${k}" stroke-width=".4"`)}${tag()}
+      <g transform="${HT}">
+        ${el(S.tab,m.cu)}
+        ${el(S.earL,m.base,`stroke="${k}" stroke-width=".45"`)}${el(S.earR,m.base,`stroke="${k}" stroke-width=".45"`)}
+        ${line(HD.earGlossL,k,1)}${line(HD.earGlossR,k,1)}
+        ${el(S.head,m.cu)}${line(HD.faceTrace,tr,.45)}${vias(HD.traceVias)}
+        ${el(S.blaze,k)}${el(S.lowerFace,k)}
+        ${line(HD.headGloss,k,.8)}<circle cx="49.4" cy="13.6" r=".55" fill="${k}"/>
+        ${line(HD.brows,k,.75)}
+        ${eyes(m.base,k,k)}${nose(m.base,k)}${mouth(m.base,m.base,"#e9e2e0",m.base)}${line(HD.tongueLine,m.base,.3)}
+        ${vias(HD.whiskers)}
+        ${hole(36,5)}
+      </g>`; },
+  specs:[
+    ["Pose","Body sideways and sitting, head turned to you and tilted 14°. The eye LEDs and nose pad turn with the head."],
+    ["Mask & silk","Black board with a white blaze, muzzle, chest fluff, sock and tail tip. Glossy white highlights sit on the ears and head, and the eyebrows are raised."],
+    ["Copper art","Decorative traces under the mask show as faint lines running off the eyes and down the body, ending in plated vias. Six more vias around the muzzle are the whisker freckles."],
+    ["Silver","Thin exposed-copper contour lines trace the haunch, back and shoulder, and there's a silver tag on the collar."],
+    ["Paws","Toe beans on the hind paw."]
+  ]
+},
+{
+  id:"doge", name:"Doge", breed:"Shiba inu with the famous side-eye and a silver bow tie",
+  mask:{name:"Yellow", base:"#b98b0a", cu:"#e6b51a"}, silk:{name:"white silk", c:"#f6f5f0"}, led:"orange",
+  headT:HT, vb:"-2 -4 80 87", size:"74 × 82",
+  board:[SD.curl, SD.farPaw, SD.body, SD.hindPaw, H(S.tab), H(S.head), H(EARS.pointyL), H(EARS.pointyR)],
+  art(m,k){
+    return `
+      ${el(SD.curl,m.cu)}${line("M9.6 47.2 C12.6 45 17.4 46 17.8 49.6", k, .8)}${line("M8.4 55.6 C9.6 58 11.6 59.4 14 59.8", HASL, .4)}
+      ${el(SD.farPaw,k)}
+      ${el(SD.body,m.cu)}${line(SD.bodyTrace,m.base,.45)}${vias([[42,66.4],[20.4,63.8],[24.8,70.6],[33.5,53.8]])}
+      ${el(SD.chestFluff,k)}${line(SD.legLine,m.base,.6)}${line(SD.toes,m.base,.45)}
+      ${line(SD.contour,HASL,.45)}
+      ${el(SD.hindPaw,k)}${beans(SD.beans,m.cu)}
+      <text x="21" y="70.4" font-size="3.4" fill="${k}" font-family="Comic Sans MS, Chalkboard SE, Comic Neue, cursive" transform="rotate(-8 21 70)">wow</text>
+      <text x="45.6" y="70.6" font-size="2" fill="${m.base}" font-family="Comic Sans MS, Chalkboard SE, Comic Neue, cursive" transform="rotate(5 49 70)">such boop</text>
+      <g transform="${HT}">
+        ${el(S.tab,m.cu)}${el(EARS.pointyL,m.cu)}${el(EARS.pointyR,m.cu)}${el(EARS.pInL,k)}${el(EARS.pInR,k)}
+        ${el(S.head,m.cu)}${line(HD.faceTrace,m.base,.45)}${vias(HD.traceVias)}
+        ${el(S.lowerFace,k)}${line(HD.cheekFur,m.cu,.5)}
+        ${line(HD.headGloss,k,.8)}
+        <ellipse cx="22.6" cy="18.6" rx="2" ry="1.2" fill="${k}" transform="rotate(-12 22.6 18.6)"/><ellipse cx="49.4" cy="18.6" rx="2" ry="1.2" fill="${k}" transform="rotate(12 49.4 18.6)"/>
+        ${eyes(m.base,k,k)}${nose(m.base,k)}${mouth(m.base,m.base,m.cu)}${line(HD.tongueLine,m.base,.3)}
+        ${vias(HD.whiskers)}
+        ${hole(36,5)}
+      </g>
+      ${bow(m.base)}`; },
+  specs:[
+    ["Look","Yellow board for the tan coat, with white silk cheeks, chest fluff and paws and the shiba's two white eyebrow dots. Copper under the mask makes the coat bright gold, and gaps in the copper show as deeper gold fur lines and traces."],
+    ["Silver","Exposed-copper contour lines on the haunch, back and tail, plus a HASL bow tie with four vias as its pattern."],
+    ["Animation","Its idle loop holds a long side-eye before blinking."],
+    ["Extra","\"wow\" and \"such boop\" in silk. That could also be a name or the year."]
+  ]
+},
+{
+  id:"corgi", name:"Corgi", breed:"Big ears, fluffy bum, silver bow tie",
+  mask:{name:"Red", base:"#8f1823", cu:"#c42837"}, silk:{name:"white silk", c:"#f6f5f0"}, led:"yellow",
+  headT:HT, vb:"-2 -6 80 89", size:"74 × 84",
+  board:[SD.cFar, SD.cBody, SD.cHind, H(S.tab), H(S.head), H(EARS.bigL), H(EARS.bigR)],
+  art(m,k){
+    return `
+      ${el(SD.cFar,k)}
+      ${el(SD.cBody,m.cu)}${line(SD.bodyTrace,m.base,.45)}${vias([[42,66.4],[20.4,63.8],[24.8,70.6],[33.5,53.8]])}
+      ${el(SD.cRump,k)}${el(SD.cChest,k)}${line(SD.cLeg,m.base,.6)}${line(SD.cToes,m.base,.45)}
+      ${line(SD.cContour,HASL,.45)}
+      ${el(SD.cHind,k)}${beans(SD.cBeans,m.cu)}
+      <g transform="${HT}">
+        ${el(S.tab,m.cu)}${el(EARS.bigL,m.cu)}${el(EARS.bigR,m.cu)}${el(EARS.bInL,m.base)}${el(EARS.bInR,m.base)}
+        ${line("M12.4 12.6 C12.6 8 13.2 4.4 14.4 2.6", k, .8)}${line("M59.6 12.6 C59.4 8 58.8 4.4 57.6 2.6", k, .8)}
+        ${el(S.head,m.cu)}${line(HD.faceTrace,m.base,.45)}${vias(HD.traceVias)}
+        ${el(S.blaze,k)}${el(S.lowerFace,k)}${line(HD.cheekFur,m.cu,.5)}
+        ${line(HD.brows,k,.75)}
+        ${eyes(m.base,k,k)}${nose(m.base,k)}${mouth(m.base,m.base,m.cu)}${line(HD.tongueLine,m.base,.3)}
+        ${vias(HD.whiskers)}
+        ${hole(36,5)}
+      </g>
+      ${bow(m.base)}`; },
+  specs:[
+    ["Look","Red board, the closest JLC colour to a red Pembroke. White silk covers the blaze, lower face, chest fluff, paws and the jagged fluffy rump. The ears get glossy white highlights."],
+    ["Silver","A HASL bow tie for Christmas, plus thin exposed contour lines on the haunch, back and shoulder."],
+    ["Copper art","Traces and vias as on the others, with whisker-freckle vias round the muzzle."],
+    ["Hang","Loop between the ears."]
+  ]
+}
+];
+
+CONCEPTS.unshift(...SIDE);
+
+function eyesLEDs(){
+  let s = "";
+  EYES.forEach(([ex,ey],e)=>{
+    s += `<g class="eye" data-eye="${e}">`;
+    for(let r=0;r<5;r++) for(let c=0;c<5;c++){
+      const i = r*5+c, ci = CORNERS.indexOf(i);
+      const [x,y] = ci<0 ? [ex+(c-2)*P, ey+(r-2)*P] : CHEEKS[e][ci];
+      s += `<g class="led${ci<0?"":" blush"}" data-i="${i}">
+        <circle class="glow" cx="${x}" cy="${y}" r="1.7" style="fill:var(--led)" filter="url(#glow)"/>
+        <g transform="rotate(45 ${x} ${y})">
+          <rect x="${x-1.05}" y="${y-.42}" width=".42" height=".84" fill="${HASL}"/><rect x="${x+.63}" y="${y-.42}" width=".42" height=".84" fill="${HASL}"/>
+          <rect class="lens" x="${x-.8}" y="${y-.4}" width="1.6" height=".8" rx=".12"/></g></g>`;
+    }
+    s += `</g>`;
+  });
+  return s;
+}
+function boardSVG(c){
+  let s = `<svg class="board" viewBox="${c.vb||"-1 -1 74 82"}" role="img" aria-label="${c.name}: ${c.breed}, front view">
+    <defs><clipPath id="clip-${c.id}">${c.board.map(b=>el(b,"#000")).join("")}</clipPath></defs>`;
+  s += c.board.map(b=>el(b, EDGE, `stroke="${EDGE}" stroke-width="1.1" stroke-linejoin="round"`)).join("");
+  s += c.board.map(b=>el(b, c.mask.base)).join("");
+  s += c.art(c.mask, c.silk.c) + (c.headT ? `<g transform="${c.headT}">${eyesLEDs()}</g>` : eyesLEDs());
+  if(c.headT) s += `<g transform="${c.headT}">`;
+  s += `<path class="nose-hit" d="M30 38.6 Q36 36.4 42 38.6 Q43.6 42.6 39.6 46.6 Q36 48.4 32.4 46.6 Q28.4 42.6 30 38.6Z" tabindex="0" role="button" aria-label="Boop ${c.name}'s nose"/>`;
+  if(c.headT) s += `</g>`;
+  return s + `</svg>`;
+}
+function chip(color, label){ return `<span class="chip"><i style="background:${color}"></i>${label}</span>`; }
+
+/* 5×5 frames (row-major). Corner cells drive the cheek LEDs. */
+const F = {
+  idle: ".###."+"#####"+"#####"+"#####"+".###.",
+  half: "....."+".###."+"#####"+".###."+".....",
+  shut: "....."+"....."+"#####"+"....."+".....",
+  happy:"#...#"+"..#.."+".#.#."+"#...#"+"#...#",
+  heart:"##.##"+"#####"+"#####"+".###."+"#.#.#",
+  small:"#...#"+".#.#."+".###."+"..#.."+"#...#",
+  lookL:".###."+"..###"+"..###"+"#####"+".###.",
+  lookR:".###."+"###.."+"###.."+"#####"+".###."
+};
+const BLINK = [["half",70],["shut",90],["half",70],["idle",0]];
+const BOOP = [["half",60],["shut",80],["half",60],["happy",450],["idle",120],["happy",450],
+  ["small",220],["heart",280],["small",220],["heart",450],["lookL",380],["lookR",380],["half",60],["shut",80],["half",60],["idle",0]];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function setFrame(svg, name){
+  const f = F[name];
+  svg.querySelectorAll(".led").forEach(l=>l.classList.toggle("on", f[+l.dataset.i]==="#"));
+}
+function play(state, seq){
+  clearTimeout(state.t); let i = 0; state.busy = true;
+  const step = () => { const [n,d] = seq[i++]; setFrame(state.svg,n); if(i<seq.length) state.t = setTimeout(step,d); else state.busy=false; };
+  step();
+}
+
+const root = document.getElementById("concepts");
+CONCEPTS.forEach(c=>{
+  const card = document.createElement("article");
+  card.className = "card";
+  card.innerHTML = `
+    <div class="mat">
+      ${boardSVG(c)}
+      <div class="matbar">
+        <button class="boop" type="button" id="boop-${c.id}">Boop</button>
+        <div class="ledpick" role="group" aria-label="LED colour">LEDs
+          ${Object.entries(LEDS).map(([k,v])=>`<button type="button" data-led="${k}" aria-label="${v.label} LEDs" aria-pressed="${k===c.led}" style="background:${v.led}"></button>`).join("")}
+        </div>
+        <span class="scale">≈ ${c.size||("70 × "+(c.id==="holly"?79:80))} mm</span>
+      </div>
+    </div>
+    <div class="info">
+      <h2>${c.name}</h2>
+      <p class="breed">${c.breed}</p>
+      <div class="chips">${chip(c.mask.base,c.mask.name+" mask")}${c.mask.cu!==c.mask.base?chip(c.mask.cu,"mask over copper"):""}${chip(c.silk.c,c.silk.name)}${chip("linear-gradient(135deg,#f3f5f7,#9da3ab)","HASL")}</div>
+      <dl>${c.specs.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+    </div>`;
+  root.appendChild(card);
+  const svg = card.querySelector("svg.board");
+  const state = {svg, busy:false, t:0};
+  const applyLed = k => { svg.style.setProperty("--led", LEDS[k].led); svg.style.setProperty("--core", LEDS[k].core); svg.style.setProperty("--blush", LEDS[k].led);
+    card.querySelectorAll(".ledpick button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.led===k)); };
+  applyLed(c.led);
+  setFrame(svg,"idle");
+  const boop = () => play(state, BOOP);
+  card.querySelector(".boop").addEventListener("click", boop);
+  const nose = svg.querySelector(".nose-hit");
+  nose.addEventListener("click", boop);
+  nose.addEventListener("keydown", e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); boop(); }});
+  card.querySelectorAll(".ledpick button").forEach(b=>b.addEventListener("click",()=>applyLed(b.dataset.led)));
+  if(!reduce){
+    const idle = () => {
+      if(!state.busy){ const r = Math.random(); play(state, c.id==="doge" && r<.5 ? [["lookR",2200],["half",70],["shut",90],["half",70],["idle",0]] : r<.7 ? BLINK : [[r<.85?"lookL":"lookR",700],["idle",0]]); }
+      state.idle = setTimeout(idle, 2600 + Math.random()*3400);
+    };
+    state.idle = setTimeout(idle, 1000 + Math.random()*2500);
+  }
+});
+
+/* Back view (mirrored outline of Pepper's shape) */
+(function(){
+  const b = document.getElementById("backview");
+  const shapes = [S.tab,S.footL,S.footR,S.tail,S.body,S.head,S.earL,S.earR];
+  let s = `<g transform="translate(72 0) scale(-1 1)">`;
+  s += shapes.map(x=>el(x, EDGE, `stroke="${EDGE}" stroke-width="1.1"`)).join("");
+  s += shapes.map(x=>el(x, "#24262b")).join("");
+  s += `<path d="M30 38.6 Q36 36.4 42 38.6 Q43.6 42.6 39.6 46.6 Q36 48.4 32.4 46.6 Q28.4 42.6 30 38.6Z" fill="url(#hatch)" stroke="#7fe0ff" stroke-width=".4" stroke-dasharray="1 .7"/>`;
+  s += hole(36,5) + `</g>`;
+  // coin cell holder in the body
+  s += `<rect x="21.5" y="62" width="29" height="6" rx="1" fill="url(#metal)"/><circle cx="36" cy="65" r="11" fill="url(#metal)" stroke="#6f767e" stroke-width=".4"/>
+        <circle cx="36" cy="65" r="8.5" fill="none" stroke="#6f767e" stroke-width=".3"/>
+        <text x="36" y="66.2" text-anchor="middle" font-size="3.2" font-weight="700" fill="#3a3f45" font-family="IBM Plex Mono, monospace">CR2032</text>`;
+  // MCU behind the eyes
+  const mx=36, my=24;
+  for(let i=0;i<8;i++){ const x = mx-4.445+i*1.27-.21; s += `<rect x="${x}" y="${my-3}" width=".42" height="1.05" fill="${HASL}"/><rect x="${x}" y="${my+1.95}" width=".42" height="1.05" fill="${HASL}"/>`; }
+  s += `<rect x="${mx-4.95}" y="${my-1.95}" width="9.9" height="3.9" rx=".3" fill="#111214"/><text x="${mx}" y="${my+.8}" text-anchor="middle" font-size="2" fill="#9aa1a9" font-family="IBM Plex Mono, monospace">PY32</text>`;
+  for(let i=0;i<6;i++){ s += `<rect x="${24.5+i*1.3}" y="30" width=".5" height="1" fill="#2b2b2b"/><rect x="${40.5+i*1.3}" y="30" width=".5" height="1" fill="#2b2b2b"/>`; }
+  s += `<rect x="34.6" y="29.8" width="1" height=".5" fill="#b49a6c"/><rect x="36.4" y="29.4" width="1.6" height=".8" fill="#b49a6c"/>`;
+  // pogo pads
+  [16,19.5,23,26.5,30].forEach((y,i)=>{ s += `<circle cx="14" cy="${y+4}" r=".75" fill="${HASL}"/>`; });
+  s += `<g font-family="IBM Plex Mono, monospace" font-size="2.4" fill="#c3c9d6">
+     <text x="47" y="22">MCU + R/C</text><text x="4" y="47">SWD pads</text><text x="44" y="44.5">nose keep-out</text></g>`;
+  b.innerHTML = s;
+})();
+</script>

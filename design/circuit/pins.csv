@@ -1,0 +1,17 @@
+Pin,Name,IO type,Net,Function,Touch ch
+1,PB2,COM_C,COL1,LED column (source),TK_IN9
+2,PA8,COM_C,COL2,LED column (source),TK_IN8
+3,PA11,COM_L (80mA sink),ROW1,LED row (sink),TK_IN5
+4,PA13,COM_L (80mA sink),ROW2,LED row (sink),TK_IN3
+5,PA15,COM_L (80mA sink),ROW3,LED row (sink),TK_IN1
+6,PA14,COM_L (80mA sink),ROW4,LED row (sink),TK_IN2
+7,VSS,power,GND,ground,
+8,VCC,power,VBAT,supply,
+9,PF2-NRST,COM_F,NRST,reset (pogo pad),TK_IN22
+10,PA0,COM_C,COL3,LED column (source),TK_IN19
+11,PA1,COM_C,COL4,LED column (source),TK_IN18
+12,PA2,COM_P,COL5,LED column (source),TK_IN17
+13,PA3,COM,ROW5,LED row (sink),TK_IN16
+14,PF4-SWDIO,COM_F,SWDIO,SWD (default option bytes),TK_IN20
+15,PA4,COM,TOUCH_MCU,touch input via R11 1k,TK_IN15
+16,PF3-SWCLK,COM_F,SWCLK,SWD (default option bytes),TK_IN21
