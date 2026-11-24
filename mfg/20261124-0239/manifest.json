@@ -1,0 +1,45 @@
+{
+  "spec": 1,
+  "title": "Blinkendog, a dog-shaped LED Christmas giveaway board",
+  "ship_to": "DE",
+  "parts": [
+    {
+      "name": "Blinkendog",
+      "kind": "pcb",
+      "qty": 5,
+      "options": {
+        "layers": 2,
+        "thickness_mm": 1.6,
+        "color": "black",
+        "finish": "hasl_lead_free",
+        "copper_oz": 1
+      },
+      "features": {
+        "width_mm": 81.0,
+        "height_mm": 96.67,
+        "min_drill_mm": 0.3
+      },
+      "files": {
+        "gerbers": "blinkendog/gerbers",
+        "bom": "blinkendog/bom.csv",
+        "positions": "blinkendog/positions.csv"
+      },
+      "assemble": 5
+    }
+  ],
+  "files": {
+    "blinkendog/bom.csv": "fc89aec979faf084bc773607e76bae8aee85fced2da51e8a3c1559e17cf595d7",
+    "blinkendog/gerbers/blinkendog-B_Cu.gbl": "1bd8f96c3529356a48408551ef51486a867ae9d8350e897e3b3fff39da50e9e1",
+    "blinkendog/gerbers/blinkendog-B_Mask.gbs": "732832ce936e31fe21a4bf57c962a3ed09843d3dcd215f050f3d3d0966cef69a",
+    "blinkendog/gerbers/blinkendog-B_Paste.gbp": "82404a8270e9136d5eced2d1bc78a20da08dd577c341a867549d54016176fe13",
+    "blinkendog/gerbers/blinkendog-B_Silkscreen.gbo": "366600133251160f18b4f0e3a0a675096ee17435a835ab88a2b34a1c1c6dca4b",
+    "blinkendog/gerbers/blinkendog-Edge_Cuts.gm1": "ba2867612f4e1beaabc5049b47a7613785b54115f6354fe1039f84584f2ec8d4",
+    "blinkendog/gerbers/blinkendog-F_Cu.gtl": "609895934e19bbdcc7420cd6a7b7db625eff9f47c363487e7c77c9e5f0ac1a55",
+    "blinkendog/gerbers/blinkendog-F_Mask.gts": "ba461a63fe0daa177b8e4f7c54a944766848de89644d3044ce44c0239ed2d819",
+    "blinkendog/gerbers/blinkendog-F_Paste.gtp": "2a7039aba7ca28efb3feaabacf3832019e4a50725c1a670fe743af3e6a781980",
+    "blinkendog/gerbers/blinkendog-F_Silkscreen.gto": "5877cb0119b442be68b7b5e337c19865cad1b8278f73a3772bae8dd138413a8a",
+    "blinkendog/gerbers/blinkendog-NPTH.drl": "1864a9412e7023e71118ab3fc3aa8a3858daa79e6a63e58d5dce789d175bb408",
+    "blinkendog/gerbers/blinkendog-PTH.drl": "8cb9be2dac9e22addb09e5d9fc77c56fab4bf00987267b8ece109966d12fbcdd",
+    "blinkendog/positions.csv": "d880e68fe6c72d77636e33feb882f315dc40f51f726c9ad6a3dd178f455f915e"
+  }
+}
