@@ -1,6 +1,6 @@
 Reference,Qty,Value,Description,Footprint (KiCad),LCSC,MPN,Manufacturer,JLC library,DNP
 U1,1,PY32C682W14S7TU,"Cortex-M0+ MCU, 16KB flash, 2KB RAM, touch, 1.8-5.5V",Package_SO:SOIC-16_3.9x9.9mm_P1.27mm (verify vs LCSC footprint),C52711776,PY32C682W14S7TU,PUYA,Extended,
-D1-D50,50,Yellow,"LED yellow 0805, high-brightness AlGaInP, 240-600mcd@20mA, 585-595nm, Vf 1.9-2.4V (D1-D25 left eye, D26-D50 right eye, front side). Pin 1 = anode.",blinkendog:LED-SMD_L2.0-W1.3_XL-2012UYC-FJ (LCSC footprint),C7371908,XL-2012UYC-FJ,XINGLIGHT,Extended,
+D1-D50,50,Yellow,"LED yellow 0805, 175mcd, 584-594nm, Vf 1.8-2.4V (D1-D25 left eye, D26-D50 right eye, front side). Pin 1 = anode.",blinkendog:LED0805-R-RD (LCSC footprint),C2296,KT-0805Y,Hubei KENTO,Basic,
 "R1-R11",11,1k,"Resistor 1k 1% 0402 (R1-R5 left eye cols, R6-R10 right eye cols, R11 nose touch series)",Resistor_SMD:R_0402_1005Metric,C11702,0402WGF1001TCE,UNI-ROYAL,Basic,
 C1,1,100nF,"MLCC 100nF 16V X7R 0402",Capacitor_SMD:C_0402_1005Metric,C1525,CL05B104KO5NNNC,Samsung,Basic,
 C2,1,10uF,"MLCC 10uF 10V X5R 0603",Capacitor_SMD:C_0603_1608Metric,C19702,CL10A106KP8NNNC,Samsung,Basic,
