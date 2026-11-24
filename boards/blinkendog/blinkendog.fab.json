@@ -6,7 +6,7 @@
   "options": {
     "layers": 2,
     "thickness_mm": 1.6,
-    "color": "green",
+    "color": "black",
     "finish": "hasl_lead_free",
     "copper_oz": 1
   },
