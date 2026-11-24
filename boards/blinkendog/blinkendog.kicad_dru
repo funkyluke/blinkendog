@@ -35,3 +35,8 @@
 	(condition "A.Layer == 'F.SilkS' || A.Layer == 'B.SilkS'")
 	(constraint text_thickness (min 0.15mm))
 )
+
+(rule "fab: copper to copper spacing"
+	(condition "A.Type != 'Zone' || B.Type != 'Zone'")
+	(constraint clearance (min 0.1mm))
+)

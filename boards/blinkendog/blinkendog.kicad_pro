@@ -355,7 +355,7 @@
       "mpn": "",
       "net_names": "",
       "ref_des": "",
-      "sch_revision": "0.1",
+      "sch_revision": "",
       "sections": ""
     },
     "layer_pairs": [],
@@ -811,7 +811,7 @@
       {
         "filename": "blinkendog.kicad_sch",
         "name": "blinkendog",
-        "uuid": "c257393c-b9cd-5775-9650-066e26e293ab"
+        "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
     "used_designators": "",
