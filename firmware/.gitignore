@@ -1,0 +1,5 @@
+build/
+tools/preview/out/
+tools/preview/*.exe
+tools/preview/*.pdb
+tools/preview/frames.txt
