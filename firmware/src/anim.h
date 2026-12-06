@@ -11,11 +11,14 @@ enum {
     ANIM_LOOK,
     ANIM_HEART,
     ANIM_DIZZY,
+    ANIM_SPARKLE,                    /* also power-on, after the LED sweep */
+    ANIM_GLANCE,
+    ANIM_GLANCE_DARK,                /* dark pupil; ends with ANIM_SLEEPY_PUPIL */
     ANIM_POOL_SIZE,
     /* Special purpose */
-    ANIM_SPARKLE = ANIM_POOL_SIZE,   /* power-on (after the LED sweep) */
-    ANIM_SWEEP,                      /* power-on LED test, one LED at a time */
+    ANIM_SWEEP = ANIM_POOL_SIZE,     /* power-on LED test, one LED at a time */
     ANIM_SLEEPY,                     /* outro before sleep */
+    ANIM_SLEEPY_PUPIL,               /* outro after ANIM_GLANCE_DARK */
     ANIM_COUNT
 };
 

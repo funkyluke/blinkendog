@@ -33,6 +33,19 @@ ifdef TOUCH_THR_DIV
 DEFS += -DTOUCH_THR_DIV=$(TOUCH_THR_DIV)
 endif
 
+# Rebuild everything when the options above change. build/flags holds the
+# last DEFS; a change forces every step (timestamps alone miss a switch made
+# within the same second, and an empty rewrite keeps the old mtime on Windows).
+FLAGS     := $(BUILD)/flags
+FLAGS_TXT := defs: $(strip $(DEFS))
+REBUILD   :=
+ifneq ($(file <$(FLAGS)),$(FLAGS_TXT))
+REBUILD   := force
+ifneq ($(wildcard $(BUILD)),)
+$(file >$(FLAGS),$(FLAGS_TXT))
+endif
+endif
+
 CFLAGS := -mcpu=cortex-m0plus -mthumb -Os -g3 -std=c11 \
           -Wall -Wextra -Wno-unused-parameter \
           -ffunction-sections -fdata-sections -ffreestanding \
@@ -43,23 +56,28 @@ LDFLAGS := -mcpu=cortex-m0plus -mthumb -nostartfiles -nostdlib \
 
 all: $(BUILD)/$(NAME).hex $(BUILD)/$(NAME).bin
 
-$(BUILD)/%.o: src/%.c src/*.h Makefile | $(BUILD)
+$(BUILD)/%.o: src/%.c src/*.h Makefile $(REBUILD) | $(FLAGS)
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(BUILD)/$(NAME).elf: $(OBJS) py32c682.ld
+$(BUILD)/$(NAME).elf: $(OBJS) py32c682.ld $(REBUILD)
 	$(CC) $(LDFLAGS) $(OBJS) -lgcc -o $@
 	$(SIZE) $@
 
-$(BUILD)/$(NAME).hex: $(BUILD)/$(NAME).elf
+$(BUILD)/$(NAME).hex: $(BUILD)/$(NAME).elf $(REBUILD)
 	$(OBJCOPY) -O ihex $< $@
 
-$(BUILD)/$(NAME).bin: $(BUILD)/$(NAME).elf
+$(BUILD)/$(NAME).bin: $(BUILD)/$(NAME).elf $(REBUILD)
 	$(OBJCOPY) -O binary $< $@
 
 $(BUILD):
 	mkdir -p $(BUILD)
 
+$(FLAGS): | $(BUILD)
+	$(file >$@,$(FLAGS_TXT))
+
+force:
+
 clean:
 	rm -rf $(BUILD)
 
-.PHONY: all clean
+.PHONY: all clean force

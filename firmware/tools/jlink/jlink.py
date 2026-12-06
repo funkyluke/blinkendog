@@ -132,11 +132,14 @@ def cmd_dbg(args):
     jlink = find_jlink(args.jlink)
     while True:
         rc, out = run_commander(jlink, args.speed, [f"mem8 0x{addr:08X} 20"])
-        m = re.search(rf"{addr:08X} = ((?:[0-9A-F]{{2}} ?){{20}})", out)
-        if not m:
+        # Commander prints 16 bytes per line: gather the lines from addr on.
+        hexs = "".join(h.replace(" ", "") for h in
+                       re.findall(r"^[0-9A-F]{8} = ((?:[0-9A-F]{2} ?)+)", out, re.M))
+        i = out.find(f"{addr:08X} = ")
+        if i < 0 or len(hexs) < 40:
             print(out)
             sys.exit("Could not read g_dbg (is the dog asleep? use a TOUCH_DEBUG build).")
-        b = bytes.fromhex(m.group(1).replace(" ", ""))
+        b = bytes.fromhex(hexs[:40])
         # dbg_t in src/hw.h: u32 hclk, i8 irqn, u8 method, u16 raw, base, thr, u32 wakes, boops
         hclk, irqn, meth, raw, base, thr, wakes, boops = struct.unpack_from("<IbBHHHII", b, 0)
         print(f"hclk={hclk/1e6:.2f} MHz  rtc_irq={irqn}  touch_method={meth}  "

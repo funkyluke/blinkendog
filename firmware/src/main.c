@@ -66,7 +66,7 @@ static void session(uint8_t id)
             play(ANIM_HEART);
         }
         boop_again = 0;
-        play(ANIM_SLEEPY);
+        play(id == ANIM_GLANCE_DARK ? ANIM_SLEEPY_PUPIL : ANIM_SLEEPY);
         if (!boop_again) break;    /* booped while dozing off: hearts again */
         id = ANIM_SLEEPY;
     }

@@ -58,19 +58,32 @@ A dog-shaped PCB for a Christmas giveaway. Boop the nose and the dog's two LED e
 
 See [`firmware/README.md`](firmware/README.md). In short:
 
-- **Boop:** one of 6 random animations plays (Blink, Surprised, Happy squint, Look around, Heart eyes, Dizzy spiral), never the same twice in a row, then always Sleepy.
+- **Boop:** one of 9 random animations plays (Blink, Surprised, Happy squint, Look around, Heart eyes, Dizzy, Sparkle, Glance, Dark glance), never the same twice in a row, then always Sleepy.
 - **Easter egg:** a second boop during an animation brings up Heart eyes.
 - **Power-on:** an LED sweep (also an orientation and soldering test), then Sparkle.
-- **Sleep:** the chip sits in Stop mode and checks the nose 10 times a second, for an expected ~5 µA.
+- **Sleep:** the chip sits in Stop mode and checks the nose 10 times a second; measured 3.54 µA.
 - **Touch is done in software** (pad charge time) instead of Puya's closed touch library.
 - **Flashing:** J-Link with Puya's official PY32C682 flash loader (`python firmware/tools/jlink/jlink.py setup`).
 
+## Bring-up (first board, 2026-12-06)
+
+| Check | Result |
+| --- | --- |
+| Flashing (J-Flash Lite / J-Link Commander, PY32C682 device) | works |
+| LED sweep orientation, every LED lit | OK |
+| Boop animations, second-boop hearts | OK |
+| Core clock / RTC interrupt / touch method | 24 MHz / IRQ 2 / TIM1 capture, as the firmware guessed |
+| Standby current | 3.54 µA (estimate was ~5 µA) |
+| Operating current | 1.5–4 mA during animations |
+| Touch | idle noise up to +14, firm touch +60 to +175, threshold 32 |
+
+At ~0.005 mAh per boop against 0.085 mAh a day in standby, a CR2032 lasts about 4 years at 10 boops a day, 1.5 years at 50 and 6 months at 200.
+
 ## Still open
 
-1. **Standby current:** measure on the first board (target ~5 µA).
-2. **Brightness:** change R1–R10 to 1.5 kΩ, or lower `BRIGHTNESS` in the firmware, if the eyes are too bright or draw too much from the cell.
-3. **Touch sensitivity:** tune with the `make TOUCH_DEBUG=1` build on real boards.
-4. **C3:** fit it only if the cell voltage sags during animations.
+1. **Brightness:** lower `BRIGHTNESS` in the firmware (or change R1–R10 to 1.5 kΩ) if the eyes are too bright or the battery life too short.
+2. **Light touches:** a steady +24 was not counted as a touch. Lower `TOUCH_THR_DIV` only if light boops feel unreliable.
+3. **C3:** fit it only if the cell voltage sags during animations near the end of the cell's life.
 
 ## Planning inputs (`design/`)
 

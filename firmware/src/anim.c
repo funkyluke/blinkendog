@@ -10,12 +10,6 @@
 
 #define FULL 255
 
-/* Outer ring (12) and inner ring (8) of the disc, clockwise from the top. */
-static const uint8_t RING_OUT[12][2] = {
-    {0,1},{0,2},{0,3},{1,4},{2,4},{3,4},{4,3},{4,2},{4,1},{3,0},{2,0},{1,0} };
-static const uint8_t RING_IN[8][2] = {
-    {1,1},{1,2},{1,3},{2,3},{3,3},{3,2},{3,1},{2,1} };
-
 static const uint8_t HEART_BIG[5]   = { 0x0A, 0x1F, 0x1F, 0x0E, 0x04 };
 static const uint8_t HEART_SMALL[5] = { 0x00, 0x0A, 0x0E, 0x04, 0x00 };
 
@@ -45,6 +39,16 @@ static void fade(uint8_t keep)          /* fb = fb * keep / 256 */
 {
     for (int y = 0; y < 5; y++)
         for (int x = 0; x < 5; x++) fb[y][x] = (uint8_t)((fb[y][x] * keep) >> 8);
+}
+
+/* Dimmed eye with a bright 2x2 pupil, top-left LED at (y0, x0). */
+#define EYE_DIM 40
+static void pupil2(int y0, int x0)
+{
+    fill(EYE_DIM);
+    for (int y = y0; y < y0 + 2; y++)
+        for (int x = x0; x < x0 + 2; x++)
+            if (HAS_LED(y, x)) fb[y][x] = FULL;
 }
 
 static uint8_t ramp(uint16_t t, uint16_t len)   /* 0 -> FULL over len steps */
@@ -155,25 +159,63 @@ static int heart(uint16_t t)
     return 0;
 }
 
-/* A dot with a tail spirals in from the outer ring to the centre. */
+/* A 2x2 pupil with a fading tail spins around the eye, two laps outside,
+ * then inside, slowing down until it stops. */
 static int dizzy(uint16_t t)
 {
+    /* Top-left corner of the pupil, clockwise from the top. */
+    static const uint8_t OUT2[8][2] = {
+        {0,1},{0,2},{1,3},{2,3},{3,2},{3,1},{2,0},{1,0} };
+    static const uint8_t IN2[4][2] = { {1,1},{1,2},{2,2},{2,1} };
+    static const uint8_t SLOW[] = { 4, 5, 6, 8, 10, 13 };   /* wind-down */
     static uint8_t ccw;
-    if (t == 0) { ccw = hw_rand() & 1; fill(0); }
-    fade(150);
+    if (t == 0) { ccw = hw_rand() & 1; fill(EYE_DIM); }
     const uint8_t *p;
-    if (t < 48) {                                    /* two laps outside */
-        int i = (t / 2) % 12;
-        p = RING_OUT[ccw ? (12 - i) % 12 : i];
-    } else if (t < 64) {                             /* one lap inside */
-        int i = ((t - 48) / 2) % 8;
-        p = RING_IN[ccw ? (8 - i) % 8 : i];
-    } else if (t < 100) {
-        static const uint8_t c[2] = { 2, 2 };
-        p = c;
-    } else return 0;
-    fb[p[0]][p[1]] = FULL;
+    if (t < 48) {                                    /* 2 laps outside */
+        int i = (t / 3) % 8;
+        p = OUT2[ccw ? (8 - i) % 8 : i];
+    } else if (t < 72) {                             /* 2 laps inside */
+        int i = ((t - 48) / 3) % 4;
+        p = IN2[ccw ? (4 - i) % 4 : i];
+    } else {                                         /* slowing down, then stop */
+        uint16_t k = t - 72;
+        unsigned n = 0;
+        while (n < sizeof SLOW && k >= SLOW[n]) k -= SLOW[n++];
+        if (n == sizeof SLOW && k >= 25) return 0;   /* hold 0.5 s */
+        p = IN2[ccw ? (4 - n % 4) % 4 : n % 4];
+    }
+    fade(150);
+    for (int y = 0; y < 5; y++)
+        for (int x = 0; x < 5; x++)
+            if (HAS_LED(y, x) && fb[y][x] < EYE_DIM) fb[y][x] = EYE_DIM;
+    for (int y = p[0]; y < p[0] + 2; y++)
+        for (int x = p[1]; x < p[1] + 2; x++) fb[y][x] = FULL;
     return 1;
+}
+
+/* A 2x2 pupil looks left and right twice, then the eyes go ^^ (Happy).
+ * dark = 0: bright pupil on a dimmed eye; dark = 1: dark pupil on a bright eye. */
+static int happy(uint16_t t);
+static void dark_pupil(int x0)          /* rows 1-2, like the bright pupil */
+{
+    for (int y = 1; y < 3; y++)
+        for (int x = x0; x < x0 + 2; x++) fb[y][x] = 0;
+}
+static int glance(uint16_t t, int dark)
+{
+    static const struct { uint8_t x, steps; } seq[] = {
+        {1,12}, {0,18}, {1,4}, {2,4}, {3,18}, {2,4}, {1,4},
+        {0,15}, {1,4}, {2,4}, {3,15}, {2,6}, {1,10} };
+    uint16_t k = t;
+    for (unsigned i = 0; i < sizeof seq / sizeof seq[0]; i++) {
+        if (k < seq[i].steps) {
+            if (dark) { fill(FULL); dark_pupil(seq[i].x); }
+            else pupil2(1, seq[i].x);
+            return 1;
+        }
+        k -= seq[i].steps;
+    }
+    return happy(k);
 }
 
 /* Random twinkles, then the eyes settle to full. */
@@ -231,6 +273,14 @@ static int sleepy(uint16_t t)
     return 0;
 }
 
+/* Sleepy that keeps the dark pupil: lids dark, eye bright, pupil dark. */
+static int sleepy_pupil(uint16_t t)
+{
+    int more = sleepy(t);
+    dark_pupil(1);
+    return more;
+}
+
 int anim_draw(uint8_t id, uint16_t t)
 {
     switch (id) {
@@ -241,6 +291,9 @@ int anim_draw(uint8_t id, uint16_t t)
     case ANIM_HEART:     return heart(t);
     case ANIM_DIZZY:     return dizzy(t);
     case ANIM_SPARKLE:   return sparkle(t);
+    case ANIM_GLANCE:    return glance(t, 0);
+    case ANIM_GLANCE_DARK: return glance(t, 1);
+    case ANIM_SLEEPY_PUPIL: return sleepy_pupil(t);
     case ANIM_SWEEP:     return sweep(t);
     case ANIM_SLEEPY:    return sleepy(t);
     default:             return 0;

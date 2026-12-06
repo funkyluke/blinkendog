@@ -7,7 +7,7 @@ Bare-metal C for the PY32C682 (Cortex-M0+, 16 KB flash, 2 KB RAM). No vendor HAL
 | When | What the eyes do |
 | --- | --- |
 | Battery inserted | LED sweep (every LED once, from the top-left) → Sparkle → Sleepy → sleep |
-| Boop | One of 6 random animations, never the same one twice in a row: Blink, Surprised, Happy squint, Look around, Heart eyes, Dizzy spiral. Then always Sleepy → sleep. |
+| Boop | One of 9 random animations, never the same one twice in a row: Blink, Surprised, Happy squint, Look around, Heart eyes, Dizzy (a 2×2 pupil spinning in and winding down), Sparkle, Glance (a 2×2 pupil looks left and right twice, then ^^), Dark glance (the same with a dark pupil on a bright eye; its Sleepy keeps the dark pupil). Then always Sleepy → sleep. |
 | Boop again during the animation | Heart eyes play next (easter egg). A boop during Sleepy also brings the hearts back. |
 | Finger held on the nose | Nothing more happens until the finger is lifted. After 20 s the touch is treated as normal (for example, the dog lying on metal). |
 

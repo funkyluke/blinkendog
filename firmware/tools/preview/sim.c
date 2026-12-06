@@ -12,8 +12,9 @@ uint32_t hw_rand(void) { rs ^= rs << 13; rs ^= rs >> 17; rs ^= rs << 5; return r
 uint8_t fb[5][5];
 const uint8_t EYE_MASK[5] = { 0x0E, 0x1F, 0x1F, 0x1F, 0x0E };
 static uint8_t prev[5][5];
+
 static const char *NAMES[ANIM_COUNT] = { "blink", "surprised", "happy", "look",
-    "heart", "dizzy", "sparkle", "sweep", "sleepy" };
+    "heart", "dizzy", "sparkle", "glance", "glance-dark", "sweep", "sleepy", "sleepy-pupil" };
 
 static void play(uint8_t id, const char *label)   /* same cross-fade as main.c */
 {
@@ -40,7 +41,7 @@ int main(int argc, char **argv)
     for (int i = 0; i < ANIM_POOL_SIZE; i++) {
         memset(prev, 0, sizeof prev);
         play(i, NAMES[i]);
-        play(ANIM_SLEEPY, NAMES[i]);
+        play(i == ANIM_GLANCE_DARK ? ANIM_SLEEPY_PUPIL : ANIM_SLEEPY, NAMES[i]);
     }
     return 0;
 }
