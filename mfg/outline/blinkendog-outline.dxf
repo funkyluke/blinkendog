@@ -1,0 +1,21358 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1018
+  9
+$HANDSEED
+  5
+FFFFFFFF
+  9
+$ANGBASE
+  50
+0.0
+  9
+$ANGDIR
+  70
+1
+  9
+$MEASUREMENT
+  70
+1
+  9
+$INSUNITS
+  70
+4
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+APPID
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+APPID
+  5
+2
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+7
+  0
+LTYPE
+  5
+4
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+5
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+6
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CONTINUOUS
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+7
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT
+ 70
+0
+  3
+Dash Dot ____ _ ____ _
+ 72
+65
+ 73
+4
+ 40
+2
+ 49
+1.25
+ 74
+0
+ 49
+-0.25
+ 74
+0
+ 49
+0.25
+ 74
+0
+ 49
+-0.25
+ 74
+0
+  0
+LTYPE
+  5
+8
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __ __ __
+ 72
+65
+ 73
+2
+ 40
+0.75
+ 49
+0.50
+ 74
+0
+ 49
+-0.25
+ 74
+0
+  0
+LTYPE
+  5
+9
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOTTED
+ 70
+0
+  3
+Dotted .  .  .  .
+ 72
+65
+ 73
+2
+ 40
+0.2
+ 49
+0.00
+ 74
+0
+ 49
+-0.20
+ 74
+0
+  0
+LTYPE
+  5
+A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE
+ 70
+0
+  3
+Divide ____ _ _ ____
+ 72
+65
+ 73
+6
+ 40
+2.5
+ 49
+1.25
+ 74
+0
+ 49
+-0.25
+ 74
+0
+ 49
+0.25
+ 74
+0
+ 49
+-0.25
+ 74
+0
+ 49
+0.25
+ 74
+0
+ 49
+-0.25
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+B
+330
+0
+100
+AcDbSymbolTable
+ 70
+4
+  0
+STYLE
+  5
+C
+330
+B
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+KICAD
+ 70
+0
+ 40
+0
+ 41
+1
+ 42
+1
+ 50
+0
+ 71
+0
+  3
+isocp.shx
+  0
+STYLE
+  5
+D
+330
+B
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+KICADB
+ 70
+0
+ 40
+0
+ 41
+1
+ 42
+1
+ 50
+0
+ 71
+0
+  3
+isocp.shx
+  0
+STYLE
+  5
+E
+330
+B
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+KICADI
+ 70
+0
+ 40
+0
+ 41
+1
+ 42
+1
+ 50
+15
+ 71
+0
+  3
+isocp.shx
+  0
+STYLE
+  5
+F
+330
+B
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+KICADBI
+ 70
+0
+ 40
+0
+ 41
+1
+ 42
+1
+ 50
+15
+ 71
+0
+  3
+isocp.shx
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+10
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+  0
+LAYER
+  5
+13
+330
+10
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+390
+11
+  0
+LAYER
+  5
+14
+330
+10
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Edge.Cuts
+ 70
+0
+ 62
+254
+420
+13685453
+  6
+CONTINUOUS
+390
+11
+  0
+ENDTAB
+  0
+TABLE
+  2
+VPORT
+  5
+15
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+16
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+17
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+18
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+100
+AcDbDimStyleTable
+ 71
+0
+  0
+DIMSTYLE
+105
+19
+330
+18
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+1A
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+BLOCK_RECORD
+  5
+1B
+330
+1A
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1C
+330
+1A
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1F
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1D
+330
+1A
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space0
+340
+20
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+24
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+23
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+26
+330
+1C
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+25
+330
+1C
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+28
+330
+1D
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space0
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space0
+  1
+
+  0
+ENDBLK
+  5
+27
+330
+1D
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  5
+29
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.053138
+ 20
+96.673877
+ 30
+0
+ 11
+64.264307
+ 21
+96.663224
+ 31
+0
+  0
+LINE
+  5
+2A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.264307
+ 20
+96.663224
+ 30
+0
+ 11
+64.468740
+ 21
+96.641986
+ 31
+0
+  0
+LINE
+  5
+2B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.468740
+ 20
+96.641986
+ 30
+0
+ 11
+64.666924
+ 21
+96.609969
+ 31
+0
+  0
+LINE
+  5
+2C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.666924
+ 20
+96.609969
+ 30
+0
+ 11
+64.859345
+ 21
+96.566981
+ 31
+0
+  0
+LINE
+  5
+2D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.859345
+ 20
+96.566981
+ 30
+0
+ 11
+65.046489
+ 21
+96.512829
+ 31
+0
+  0
+LINE
+  5
+2E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.046489
+ 20
+96.512829
+ 30
+0
+ 11
+65.228844
+ 21
+96.447322
+ 31
+0
+  0
+LINE
+  5
+2F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.228844
+ 20
+96.447322
+ 30
+0
+ 11
+65.406896
+ 21
+96.370266
+ 31
+0
+  0
+LINE
+  5
+30
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.406896
+ 20
+96.370266
+ 30
+0
+ 11
+65.581131
+ 21
+96.281470
+ 31
+0
+  0
+LINE
+  5
+31
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.581131
+ 20
+96.281470
+ 30
+0
+ 11
+65.752036
+ 21
+96.180740
+ 31
+0
+  0
+LINE
+  5
+32
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.752036
+ 20
+96.180740
+ 30
+0
+ 11
+65.920097
+ 21
+96.067884
+ 31
+0
+  0
+LINE
+  5
+33
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.920097
+ 20
+96.067884
+ 30
+0
+ 11
+66.085802
+ 21
+95.942711
+ 31
+0
+  0
+LINE
+  5
+34
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.085802
+ 20
+95.942711
+ 30
+0
+ 11
+66.249637
+ 21
+95.805027
+ 31
+0
+  0
+LINE
+  5
+35
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.249637
+ 20
+95.805027
+ 30
+0
+ 11
+66.412088
+ 21
+95.654639
+ 31
+0
+  0
+LINE
+  5
+36
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.412088
+ 20
+95.654639
+ 30
+0
+ 11
+66.573641
+ 21
+95.491357
+ 31
+0
+  0
+LINE
+  5
+37
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.573641
+ 20
+95.491357
+ 30
+0
+ 11
+66.682038
+ 21
+95.374835
+ 31
+0
+  0
+LINE
+  5
+38
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.682038
+ 20
+95.374835
+ 30
+0
+ 11
+66.783497
+ 21
+95.260238
+ 31
+0
+  0
+LINE
+  5
+39
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.783497
+ 20
+95.260238
+ 30
+0
+ 11
+66.879187
+ 21
+95.145449
+ 31
+0
+  0
+LINE
+  5
+3A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.879187
+ 20
+95.145449
+ 30
+0
+ 11
+66.970278
+ 21
+95.028350
+ 31
+0
+  0
+LINE
+  5
+3B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.970278
+ 20
+95.028350
+ 30
+0
+ 11
+67.057938
+ 21
+94.906822
+ 31
+0
+  0
+LINE
+  5
+3C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.057938
+ 20
+94.906822
+ 30
+0
+ 11
+67.143337
+ 21
+94.778750
+ 31
+0
+  0
+LINE
+  5
+3D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.143337
+ 20
+94.778750
+ 30
+0
+ 11
+67.227644
+ 21
+94.642014
+ 31
+0
+  0
+LINE
+  5
+3E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.227644
+ 20
+94.642014
+ 30
+0
+ 11
+67.312027
+ 21
+94.494497
+ 31
+0
+  0
+LINE
+  5
+3F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.312027
+ 20
+94.494497
+ 30
+0
+ 11
+67.397657
+ 21
+94.334082
+ 31
+0
+  0
+LINE
+  5
+40
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.397657
+ 20
+94.334082
+ 30
+0
+ 11
+67.485701
+ 21
+94.158651
+ 31
+0
+  0
+LINE
+  5
+41
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.485701
+ 20
+94.158651
+ 30
+0
+ 11
+67.577329
+ 21
+93.966086
+ 31
+0
+  0
+LINE
+  5
+42
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.577329
+ 20
+93.966086
+ 30
+0
+ 11
+67.673710
+ 21
+93.754269
+ 31
+0
+  0
+LINE
+  5
+43
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.673710
+ 20
+93.754269
+ 30
+0
+ 11
+67.776013
+ 21
+93.521084
+ 31
+0
+  0
+LINE
+  5
+44
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.776013
+ 20
+93.521084
+ 30
+0
+ 11
+67.885407
+ 21
+93.264411
+ 31
+0
+  0
+LINE
+  5
+45
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.885407
+ 20
+93.264411
+ 30
+0
+ 11
+68.130144
+ 21
+92.672135
+ 31
+0
+  0
+LINE
+  5
+46
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+68.130144
+ 20
+92.672135
+ 30
+0
+ 11
+68.530197
+ 21
+91.664826
+ 31
+0
+  0
+LINE
+  5
+47
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+68.530197
+ 20
+91.664826
+ 30
+0
+ 11
+68.892923
+ 21
+90.698865
+ 31
+0
+  0
+LINE
+  5
+48
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+68.892923
+ 20
+90.698865
+ 30
+0
+ 11
+69.218808
+ 21
+89.772704
+ 31
+0
+  0
+LINE
+  5
+49
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.218808
+ 20
+89.772704
+ 30
+0
+ 11
+69.508335
+ 21
+88.884792
+ 31
+0
+  0
+LINE
+  5
+4A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.508335
+ 20
+88.884792
+ 30
+0
+ 11
+69.761989
+ 21
+88.033580
+ 31
+0
+  0
+LINE
+  5
+4B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.761989
+ 20
+88.033580
+ 30
+0
+ 11
+69.980253
+ 21
+87.217517
+ 31
+0
+  0
+LINE
+  5
+4C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.980253
+ 20
+87.217517
+ 30
+0
+ 11
+70.163611
+ 21
+86.435053
+ 31
+0
+  0
+LINE
+  5
+4D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.163611
+ 20
+86.435053
+ 30
+0
+ 11
+70.312548
+ 21
+85.684640
+ 31
+0
+  0
+LINE
+  5
+4E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.312548
+ 20
+85.684640
+ 30
+0
+ 11
+70.353223
+ 21
+85.430313
+ 31
+0
+  0
+LINE
+  5
+4F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.353223
+ 20
+85.430313
+ 30
+0
+ 11
+70.390111
+ 21
+85.143298
+ 31
+0
+  0
+LINE
+  5
+50
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.390111
+ 20
+85.143298
+ 30
+0
+ 11
+70.452210
+ 21
+84.483943
+ 31
+0
+  0
+LINE
+  5
+51
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.452210
+ 20
+84.483943
+ 30
+0
+ 11
+70.498222
+ 21
+83.732064
+ 31
+0
+  0
+LINE
+  5
+52
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.498222
+ 20
+83.732064
+ 30
+0
+ 11
+70.527523
+ 21
+82.913149
+ 31
+0
+  0
+LINE
+  5
+53
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.527523
+ 20
+82.913149
+ 30
+0
+ 11
+70.539490
+ 21
+82.052686
+ 31
+0
+  0
+LINE
+  5
+54
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.539490
+ 20
+82.052686
+ 30
+0
+ 11
+70.533500
+ 21
+81.176165
+ 31
+0
+  0
+LINE
+  5
+55
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.533500
+ 20
+81.176165
+ 30
+0
+ 11
+70.508928
+ 21
+80.309073
+ 31
+0
+  0
+LINE
+  5
+56
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.508928
+ 20
+80.309073
+ 30
+0
+ 11
+70.465151
+ 21
+79.476899
+ 31
+0
+  0
+LINE
+  5
+57
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.465151
+ 20
+79.476899
+ 30
+0
+ 11
+70.433979
+ 21
+78.985792
+ 31
+0
+  0
+LINE
+  5
+58
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.433979
+ 20
+78.985792
+ 30
+0
+ 11
+70.411713
+ 21
+78.579141
+ 31
+0
+  0
+LINE
+  5
+59
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.411713
+ 20
+78.579141
+ 30
+0
+ 11
+70.398353
+ 21
+78.248376
+ 31
+0
+  0
+LINE
+  5
+5A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.398353
+ 20
+78.248376
+ 30
+0
+ 11
+70.393900
+ 21
+77.984932
+ 31
+0
+  0
+LINE
+  5
+5B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.393900
+ 20
+77.984932
+ 30
+0
+ 11
+70.398353
+ 21
+77.780240
+ 31
+0
+  0
+LINE
+  5
+5C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.398353
+ 20
+77.780240
+ 30
+0
+ 11
+70.411713
+ 21
+77.625732
+ 31
+0
+  0
+LINE
+  5
+5D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.411713
+ 20
+77.625732
+ 30
+0
+ 11
+70.421733
+ 21
+77.564620
+ 31
+0
+  0
+LINE
+  5
+5E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.421733
+ 20
+77.564620
+ 30
+0
+ 11
+70.433979
+ 21
+77.512841
+ 31
+0
+  0
+LINE
+  5
+5F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.433979
+ 20
+77.512841
+ 30
+0
+ 11
+70.448452
+ 21
+77.469325
+ 31
+0
+  0
+LINE
+  5
+60
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.448452
+ 20
+77.469325
+ 30
+0
+ 11
+70.465151
+ 21
+77.433000
+ 31
+0
+  0
+LINE
+  5
+61
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.465151
+ 20
+77.433000
+ 30
+0
+ 11
+70.481590
+ 21
+77.404927
+ 31
+0
+  0
+LINE
+  5
+62
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.481590
+ 20
+77.404927
+ 30
+0
+ 11
+70.505841
+ 21
+77.367438
+ 31
+0
+  0
+LINE
+  5
+63
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.505841
+ 20
+77.367438
+ 30
+0
+ 11
+70.575863
+ 21
+77.266732
+ 31
+0
+  0
+LINE
+  5
+64
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.575863
+ 20
+77.266732
+ 30
+0
+ 11
+70.671388
+ 21
+77.135913
+ 31
+0
+  0
+LINE
+  5
+65
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.671388
+ 20
+77.135913
+ 30
+0
+ 11
+70.788588
+ 21
+76.980012
+ 31
+0
+  0
+LINE
+  5
+66
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.788588
+ 20
+76.980012
+ 30
+0
+ 11
+70.923633
+ 21
+76.804061
+ 31
+0
+  0
+LINE
+  5
+67
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.923633
+ 20
+76.804061
+ 30
+0
+ 11
+71.072695
+ 21
+76.613091
+ 31
+0
+  0
+LINE
+  5
+68
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.072695
+ 20
+76.613091
+ 30
+0
+ 11
+71.231945
+ 21
+76.412135
+ 31
+0
+  0
+LINE
+  5
+69
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.231945
+ 20
+76.412135
+ 30
+0
+ 11
+71.397555
+ 21
+76.206223
+ 31
+0
+  0
+LINE
+  5
+6A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.397555
+ 20
+76.206223
+ 30
+0
+ 11
+71.826781
+ 21
+75.659904
+ 31
+0
+  0
+LINE
+  5
+6B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.826781
+ 20
+75.659904
+ 30
+0
+ 11
+72.254466
+ 21
+75.083371
+ 31
+0
+  0
+LINE
+  5
+6C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.254466
+ 20
+75.083371
+ 30
+0
+ 11
+72.674577
+ 21
+74.485905
+ 31
+0
+  0
+LINE
+  5
+6D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.674577
+ 20
+74.485905
+ 30
+0
+ 11
+73.081080
+ 21
+73.876784
+ 31
+0
+  0
+LINE
+  5
+6E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.081080
+ 20
+73.876784
+ 30
+0
+ 11
+73.467942
+ 21
+73.265290
+ 31
+0
+  0
+LINE
+  5
+6F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.467942
+ 20
+73.265290
+ 30
+0
+ 11
+73.829130
+ 21
+72.660701
+ 31
+0
+  0
+LINE
+  5
+70
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.829130
+ 20
+72.660701
+ 30
+0
+ 11
+74.158610
+ 21
+72.072299
+ 31
+0
+  0
+LINE
+  5
+71
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.158610
+ 20
+72.072299
+ 30
+0
+ 11
+74.450350
+ 21
+71.509362
+ 31
+0
+  0
+LINE
+  5
+72
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.450350
+ 20
+71.509362
+ 30
+0
+ 11
+74.990403
+ 21
+70.316857
+ 31
+0
+  0
+LINE
+  5
+73
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.990403
+ 20
+70.316857
+ 30
+0
+ 11
+75.447311
+ 21
+69.092912
+ 31
+0
+  0
+LINE
+  5
+74
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.447311
+ 20
+69.092912
+ 30
+0
+ 11
+75.821407
+ 21
+67.843238
+ 31
+0
+  0
+LINE
+  5
+75
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.821407
+ 20
+67.843238
+ 30
+0
+ 11
+76.113024
+ 21
+66.573545
+ 31
+0
+  0
+LINE
+  5
+76
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.113024
+ 20
+66.573545
+ 30
+0
+ 11
+76.322497
+ 21
+65.289543
+ 31
+0
+  0
+LINE
+  5
+77
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.322497
+ 20
+65.289543
+ 30
+0
+ 11
+76.450159
+ 21
+63.996942
+ 31
+0
+  0
+LINE
+  5
+78
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.450159
+ 20
+63.996942
+ 30
+0
+ 11
+76.496345
+ 21
+62.701452
+ 31
+0
+  0
+LINE
+  5
+79
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.496345
+ 20
+62.701452
+ 30
+0
+ 11
+76.461388
+ 21
+61.408784
+ 31
+0
+  0
+LINE
+  5
+7A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.461388
+ 20
+61.408784
+ 30
+0
+ 11
+76.345622
+ 21
+60.124647
+ 31
+0
+  0
+LINE
+  5
+7B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.345622
+ 20
+60.124647
+ 30
+0
+ 11
+76.149380
+ 21
+58.854752
+ 31
+0
+  0
+LINE
+  5
+7C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.149380
+ 20
+58.854752
+ 30
+0
+ 11
+75.872998
+ 21
+57.604809
+ 31
+0
+  0
+LINE
+  5
+7D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.872998
+ 20
+57.604809
+ 30
+0
+ 11
+75.516807
+ 21
+56.380527
+ 31
+0
+  0
+LINE
+  5
+7E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.516807
+ 20
+56.380527
+ 30
+0
+ 11
+75.081143
+ 21
+55.187618
+ 31
+0
+  0
+LINE
+  5
+7F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.081143
+ 20
+55.187618
+ 30
+0
+ 11
+74.566339
+ 21
+54.031792
+ 31
+0
+  0
+LINE
+  5
+80
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.566339
+ 20
+54.031792
+ 30
+0
+ 11
+73.972729
+ 21
+52.918758
+ 31
+0
+  0
+LINE
+  5
+81
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.972729
+ 20
+52.918758
+ 30
+0
+ 11
+73.300646
+ 21
+51.854226
+ 31
+0
+  0
+LINE
+  5
+82
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.300646
+ 20
+51.854226
+ 30
+0
+ 11
+73.164065
+ 21
+51.662289
+ 31
+0
+  0
+LINE
+  5
+83
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.164065
+ 20
+51.662289
+ 30
+0
+ 11
+73.005798
+ 21
+51.452947
+ 31
+0
+  0
+LINE
+  5
+84
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.005798
+ 20
+51.452947
+ 30
+0
+ 11
+72.635011
+ 21
+50.993692
+ 31
+0
+  0
+LINE
+  5
+85
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.635011
+ 20
+50.993692
+ 30
+0
+ 11
+72.209891
+ 21
+50.499747
+ 31
+0
+  0
+LINE
+  5
+86
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.209891
+ 20
+50.499747
+ 30
+0
+ 11
+71.752045
+ 21
+49.994398
+ 31
+0
+  0
+LINE
+  5
+87
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.752045
+ 20
+49.994398
+ 30
+0
+ 11
+71.283081
+ 21
+49.500931
+ 31
+0
+  0
+LINE
+  5
+88
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.283081
+ 20
+49.500931
+ 30
+0
+ 11
+70.824605
+ 21
+49.042633
+ 31
+0
+  0
+LINE
+  5
+89
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.824605
+ 20
+49.042633
+ 30
+0
+ 11
+70.398224
+ 21
+48.642789
+ 31
+0
+  0
+LINE
+  5
+8A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.398224
+ 20
+48.642789
+ 30
+0
+ 11
+70.203821
+ 21
+48.472064
+ 31
+0
+  0
+LINE
+  5
+8B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.203821
+ 20
+48.472064
+ 30
+0
+ 11
+70.025545
+ 21
+48.324685
+ 31
+0
+  0
+LINE
+  5
+8C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.025545
+ 20
+48.324685
+ 30
+0
+ 11
+69.919845
+ 21
+48.239599
+ 31
+0
+  0
+LINE
+  5
+8D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.919845
+ 20
+48.239599
+ 30
+0
+ 11
+69.825981
+ 21
+48.161073
+ 31
+0
+  0
+LINE
+  5
+8E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.825981
+ 20
+48.161073
+ 30
+0
+ 11
+69.742935
+ 21
+48.086950
+ 31
+0
+  0
+LINE
+  5
+8F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.742935
+ 20
+48.086950
+ 30
+0
+ 11
+69.705152
+ 21
+48.050866
+ 31
+0
+  0
+LINE
+  5
+90
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.705152
+ 20
+48.050866
+ 30
+0
+ 11
+69.669691
+ 21
+48.015073
+ 31
+0
+  0
+LINE
+  5
+91
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.669691
+ 20
+48.015073
+ 30
+0
+ 11
+69.636427
+ 21
+47.979303
+ 31
+0
+  0
+LINE
+  5
+92
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.636427
+ 20
+47.979303
+ 30
+0
+ 11
+69.605231
+ 21
+47.943285
+ 31
+0
+  0
+LINE
+  5
+93
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.605231
+ 20
+47.943285
+ 30
+0
+ 11
+69.575977
+ 21
+47.906750
+ 31
+0
+  0
+LINE
+  5
+94
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.575977
+ 20
+47.906750
+ 30
+0
+ 11
+69.548537
+ 21
+47.869428
+ 31
+0
+  0
+LINE
+  5
+95
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.548537
+ 20
+47.869428
+ 30
+0
+ 11
+69.522785
+ 21
+47.831049
+ 31
+0
+  0
+LINE
+  5
+96
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.522785
+ 20
+47.831049
+ 30
+0
+ 11
+69.498593
+ 21
+47.791345
+ 31
+0
+  0
+LINE
+  5
+97
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.498593
+ 20
+47.791345
+ 30
+0
+ 11
+69.475834
+ 21
+47.750044
+ 31
+0
+  0
+LINE
+  5
+98
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.475834
+ 20
+47.750044
+ 30
+0
+ 11
+69.454380
+ 21
+47.706879
+ 31
+0
+  0
+LINE
+  5
+99
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.454380
+ 20
+47.706879
+ 30
+0
+ 11
+69.434106
+ 21
+47.661578
+ 31
+0
+  0
+LINE
+  5
+9A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.434106
+ 20
+47.661578
+ 30
+0
+ 11
+69.414882
+ 21
+47.613872
+ 31
+0
+  0
+LINE
+  5
+9B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.414882
+ 20
+47.613872
+ 30
+0
+ 11
+69.396583
+ 21
+47.563492
+ 31
+0
+  0
+LINE
+  5
+9C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.396583
+ 20
+47.563492
+ 30
+0
+ 11
+69.379081
+ 21
+47.510169
+ 31
+0
+  0
+LINE
+  5
+9D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.379081
+ 20
+47.510169
+ 30
+0
+ 11
+69.362249
+ 21
+47.453631
+ 31
+0
+  0
+LINE
+  5
+9E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.362249
+ 20
+47.453631
+ 30
+0
+ 11
+69.345960
+ 21
+47.393610
+ 31
+0
+  0
+LINE
+  5
+9F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.345960
+ 20
+47.393610
+ 30
+0
+ 11
+69.314500
+ 21
+47.262040
+ 31
+0
+  0
+LINE
+  5
+A0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.314500
+ 20
+47.262040
+ 30
+0
+ 11
+69.283686
+ 21
+47.113301
+ 31
+0
+  0
+LINE
+  5
+A1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.283686
+ 20
+47.113301
+ 30
+0
+ 11
+69.252499
+ 21
+46.945235
+ 31
+0
+  0
+LINE
+  5
+A2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.252499
+ 20
+46.945235
+ 30
+0
+ 11
+69.219923
+ 21
+46.755686
+ 31
+0
+  0
+LINE
+  5
+A3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.219923
+ 20
+46.755686
+ 30
+0
+ 11
+69.184939
+ 21
+46.542497
+ 31
+0
+  0
+LINE
+  5
+A4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.184939
+ 20
+46.542497
+ 30
+0
+ 11
+69.157890
+ 21
+46.357694
+ 31
+0
+  0
+LINE
+  5
+A5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.157890
+ 20
+46.357694
+ 30
+0
+ 11
+69.147754
+ 21
+46.271485
+ 31
+0
+  0
+LINE
+  5
+A6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.147754
+ 20
+46.271485
+ 30
+0
+ 11
+69.139922
+ 21
+46.188264
+ 31
+0
+  0
+LINE
+  5
+A7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.139922
+ 20
+46.188264
+ 30
+0
+ 11
+69.134429
+ 21
+46.107175
+ 31
+0
+  0
+LINE
+  5
+A8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.134429
+ 20
+46.107175
+ 30
+0
+ 11
+69.131306
+ 21
+46.027363
+ 31
+0
+  0
+LINE
+  5
+A9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.131306
+ 20
+46.027363
+ 30
+0
+ 11
+69.130589
+ 21
+45.947972
+ 31
+0
+  0
+LINE
+  5
+AA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.130589
+ 20
+45.947972
+ 30
+0
+ 11
+69.132311
+ 21
+45.868148
+ 31
+0
+  0
+LINE
+  5
+AB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.132311
+ 20
+45.868148
+ 30
+0
+ 11
+69.136506
+ 21
+45.787034
+ 31
+0
+  0
+LINE
+  5
+AC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.136506
+ 20
+45.787034
+ 30
+0
+ 11
+69.143207
+ 21
+45.703775
+ 31
+0
+  0
+LINE
+  5
+AD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.143207
+ 20
+45.703775
+ 30
+0
+ 11
+69.152447
+ 21
+45.617516
+ 31
+0
+  0
+LINE
+  5
+AE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.152447
+ 20
+45.617516
+ 30
+0
+ 11
+69.164262
+ 21
+45.527401
+ 31
+0
+  0
+LINE
+  5
+AF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.164262
+ 20
+45.527401
+ 30
+0
+ 11
+69.178684
+ 21
+45.432575
+ 31
+0
+  0
+LINE
+  5
+B0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.178684
+ 20
+45.432575
+ 30
+0
+ 11
+69.195748
+ 21
+45.332182
+ 31
+0
+  0
+LINE
+  5
+B1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.195748
+ 20
+45.332182
+ 30
+0
+ 11
+69.237933
+ 21
+45.111276
+ 31
+0
+  0
+LINE
+  5
+B2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.237933
+ 20
+45.111276
+ 30
+0
+ 11
+69.271736
+ 21
+44.924680
+ 31
+0
+  0
+LINE
+  5
+B3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.271736
+ 20
+44.924680
+ 30
+0
+ 11
+69.301538
+ 21
+44.722847
+ 31
+0
+  0
+LINE
+  5
+B4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.301538
+ 20
+44.722847
+ 30
+0
+ 11
+69.349011
+ 21
+44.283566
+ 31
+0
+  0
+LINE
+  5
+B5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.349011
+ 20
+44.283566
+ 30
+0
+ 11
+69.380097
+ 21
+43.813639
+ 31
+0
+  0
+LINE
+  5
+B6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.380097
+ 20
+43.813639
+ 30
+0
+ 11
+69.394547
+ 21
+43.333269
+ 31
+0
+  0
+LINE
+  5
+B7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.394547
+ 20
+43.333269
+ 30
+0
+ 11
+69.392107
+ 21
+42.862659
+ 31
+0
+  0
+LINE
+  5
+B8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.392107
+ 20
+42.862659
+ 30
+0
+ 11
+69.372526
+ 21
+42.422015
+ 31
+0
+  0
+LINE
+  5
+B9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.372526
+ 20
+42.422015
+ 30
+0
+ 11
+69.356228
+ 21
+42.219242
+ 31
+0
+  0
+LINE
+  5
+BA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.356228
+ 20
+42.219242
+ 30
+0
+ 11
+69.335551
+ 21
+42.031538
+ 31
+0
+  0
+LINE
+  5
+BB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.335551
+ 20
+42.031538
+ 30
+0
+ 11
+69.310463
+ 21
+41.861427
+ 31
+0
+  0
+LINE
+  5
+BC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.310463
+ 20
+41.861427
+ 30
+0
+ 11
+69.280932
+ 21
+41.711434
+ 31
+0
+  0
+LINE
+  5
+BD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.280932
+ 20
+41.711434
+ 30
+0
+ 11
+69.260362
+ 21
+41.618543
+ 31
+0
+  0
+LINE
+  5
+BE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.260362
+ 20
+41.618543
+ 30
+0
+ 11
+69.243327
+ 21
+41.532164
+ 31
+0
+  0
+LINE
+  5
+BF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.243327
+ 20
+41.532164
+ 30
+0
+ 11
+69.230236
+ 21
+41.449238
+ 31
+0
+  0
+LINE
+  5
+C0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.230236
+ 20
+41.449238
+ 30
+0
+ 11
+69.221503
+ 21
+41.366704
+ 31
+0
+  0
+LINE
+  5
+C1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.221503
+ 20
+41.366704
+ 30
+0
+ 11
+69.218899
+ 21
+41.324629
+ 31
+0
+  0
+LINE
+  5
+C2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.218899
+ 20
+41.324629
+ 30
+0
+ 11
+69.217539
+ 21
+41.281504
+ 31
+0
+  0
+LINE
+  5
+C3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.217539
+ 20
+41.281504
+ 30
+0
+ 11
+69.217474
+ 21
+41.236947
+ 31
+0
+  0
+LINE
+  5
+C4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.217474
+ 20
+41.236947
+ 30
+0
+ 11
+69.218756
+ 21
+41.190576
+ 31
+0
+  0
+LINE
+  5
+C5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.218756
+ 20
+41.190576
+ 30
+0
+ 11
+69.221436
+ 21
+41.142009
+ 31
+0
+  0
+LINE
+  5
+C6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.221436
+ 20
+41.142009
+ 30
+0
+ 11
+69.225567
+ 21
+41.090862
+ 31
+0
+  0
+LINE
+  5
+C7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.225567
+ 20
+41.090862
+ 30
+0
+ 11
+69.238383
+ 21
+40.979301
+ 31
+0
+  0
+LINE
+  5
+C8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.238383
+ 20
+40.979301
+ 30
+0
+ 11
+69.257616
+ 21
+40.852834
+ 31
+0
+  0
+LINE
+  5
+C9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.257616
+ 20
+40.852834
+ 30
+0
+ 11
+69.283678
+ 21
+40.708401
+ 31
+0
+  0
+LINE
+  5
+CA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.283678
+ 20
+40.708401
+ 30
+0
+ 11
+69.316982
+ 21
+40.542942
+ 31
+0
+  0
+LINE
+  5
+CB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.316982
+ 20
+40.542942
+ 30
+0
+ 11
+69.357939
+ 21
+40.353396
+ 31
+0
+  0
+LINE
+  5
+CC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.357939
+ 20
+40.353396
+ 30
+0
+ 11
+69.406961
+ 21
+40.136706
+ 31
+0
+  0
+LINE
+  5
+CD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.406961
+ 20
+40.136706
+ 30
+0
+ 11
+69.464461
+ 21
+39.889809
+ 31
+0
+  0
+LINE
+  5
+CE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.464461
+ 20
+39.889809
+ 30
+0
+ 11
+69.606539
+ 21
+39.293160
+ 31
+0
+  0
+LINE
+  5
+CF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.606539
+ 20
+39.293160
+ 30
+0
+ 11
+70.267129
+ 21
+36.442770
+ 31
+0
+  0
+LINE
+  5
+D0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.267129
+ 20
+36.442770
+ 30
+0
+ 11
+70.803743
+ 21
+33.891773
+ 31
+0
+  0
+LINE
+  5
+D1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.803743
+ 20
+33.891773
+ 30
+0
+ 11
+71.227447
+ 21
+31.552177
+ 31
+0
+  0
+LINE
+  5
+D2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.227447
+ 20
+31.552177
+ 30
+0
+ 11
+71.549303
+ 21
+29.335992
+ 31
+0
+  0
+LINE
+  5
+D3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.549303
+ 20
+29.335992
+ 30
+0
+ 11
+71.780377
+ 21
+27.155226
+ 31
+0
+  0
+LINE
+  5
+D4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.780377
+ 20
+27.155226
+ 30
+0
+ 11
+71.931731
+ 21
+24.921889
+ 31
+0
+  0
+LINE
+  5
+D5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.931731
+ 20
+24.921889
+ 30
+0
+ 11
+72.014430
+ 21
+22.547989
+ 31
+0
+  0
+LINE
+  5
+D6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.014430
+ 20
+22.547989
+ 30
+0
+ 11
+72.039538
+ 21
+19.945535
+ 31
+0
+  0
+LINE
+  5
+D7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.039538
+ 20
+19.945535
+ 30
+0
+ 11
+72.039538
+ 21
+16.659432
+ 31
+0
+  0
+LINE
+  5
+D8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.039538
+ 20
+16.659432
+ 30
+0
+ 11
+74.371233
+ 21
+14.354958
+ 31
+0
+  0
+LINE
+  5
+D9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.371233
+ 20
+14.354958
+ 30
+0
+ 11
+75.288789
+ 21
+13.435112
+ 31
+0
+  0
+LINE
+  5
+DA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.288789
+ 20
+13.435112
+ 30
+0
+ 11
+76.201047
+ 21
+12.496407
+ 31
+0
+  0
+LINE
+  5
+DB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.201047
+ 20
+12.496407
+ 30
+0
+ 11
+77.081824
+ 21
+11.567557
+ 31
+0
+  0
+LINE
+  5
+DC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+77.081824
+ 20
+11.567557
+ 30
+0
+ 11
+77.904934
+ 21
+10.677278
+ 31
+0
+  0
+LINE
+  5
+DD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+77.904934
+ 20
+10.677278
+ 30
+0
+ 11
+78.644195
+ 21
+9.854284
+ 31
+0
+  0
+LINE
+  5
+DE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+78.644195
+ 20
+9.854284
+ 30
+0
+ 11
+79.273421
+ 21
+9.127290
+ 31
+0
+  0
+LINE
+  5
+DF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.273421
+ 20
+9.127290
+ 30
+0
+ 11
+79.766428
+ 21
+8.525012
+ 31
+0
+  0
+LINE
+  5
+E0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.766428
+ 20
+8.525012
+ 30
+0
+ 11
+80.097033
+ 21
+8.076165
+ 31
+0
+  0
+LINE
+  5
+E1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.097033
+ 20
+8.076165
+ 30
+0
+ 11
+80.241773
+ 21
+7.848561
+ 31
+0
+  0
+LINE
+  5
+E2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.241773
+ 20
+7.848561
+ 30
+0
+ 11
+80.373729
+ 21
+7.621260
+ 31
+0
+  0
+LINE
+  5
+E3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.373729
+ 20
+7.621260
+ 30
+0
+ 11
+80.492931
+ 21
+7.394394
+ 31
+0
+  0
+LINE
+  5
+E4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.492931
+ 20
+7.394394
+ 30
+0
+ 11
+80.599411
+ 21
+7.168096
+ 31
+0
+  0
+LINE
+  5
+E5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.599411
+ 20
+7.168096
+ 30
+0
+ 11
+80.693202
+ 21
+6.942498
+ 31
+0
+  0
+LINE
+  5
+E6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.693202
+ 20
+6.942498
+ 30
+0
+ 11
+80.774334
+ 21
+6.717733
+ 31
+0
+  0
+LINE
+  5
+E7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.774334
+ 20
+6.717733
+ 30
+0
+ 11
+80.842840
+ 21
+6.493933
+ 31
+0
+  0
+LINE
+  5
+E8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.842840
+ 20
+6.493933
+ 30
+0
+ 11
+80.898751
+ 21
+6.271231
+ 31
+0
+  0
+LINE
+  5
+E9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.898751
+ 20
+6.271231
+ 30
+0
+ 11
+80.942099
+ 21
+6.049759
+ 31
+0
+  0
+LINE
+  5
+EA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.942099
+ 20
+6.049759
+ 30
+0
+ 11
+80.972916
+ 21
+5.829649
+ 31
+0
+  0
+LINE
+  5
+EB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.972916
+ 20
+5.829649
+ 30
+0
+ 11
+80.991233
+ 21
+5.611034
+ 31
+0
+  0
+LINE
+  5
+EC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.991233
+ 20
+5.611034
+ 30
+0
+ 11
+80.997082
+ 21
+5.394047
+ 31
+0
+  0
+LINE
+  5
+ED
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.997082
+ 20
+5.394047
+ 30
+0
+ 11
+80.990495
+ 21
+5.178819
+ 31
+0
+  0
+LINE
+  5
+EE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.990495
+ 20
+5.178819
+ 30
+0
+ 11
+80.971503
+ 21
+4.965483
+ 31
+0
+  0
+LINE
+  5
+EF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.971503
+ 20
+4.965483
+ 30
+0
+ 11
+80.940139
+ 21
+4.754172
+ 31
+0
+  0
+LINE
+  5
+F0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.940139
+ 20
+4.754172
+ 30
+0
+ 11
+80.896433
+ 21
+4.545018
+ 31
+0
+  0
+LINE
+  5
+F1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.896433
+ 20
+4.545018
+ 30
+0
+ 11
+80.840418
+ 21
+4.338153
+ 31
+0
+  0
+LINE
+  5
+F2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.840418
+ 20
+4.338153
+ 30
+0
+ 11
+80.772126
+ 21
+4.133711
+ 31
+0
+  0
+LINE
+  5
+F3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.772126
+ 20
+4.133711
+ 30
+0
+ 11
+80.691587
+ 21
+3.931822
+ 31
+0
+  0
+LINE
+  5
+F4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.691587
+ 20
+3.931822
+ 30
+0
+ 11
+80.598835
+ 21
+3.732621
+ 31
+0
+  0
+LINE
+  5
+F5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.598835
+ 20
+3.732621
+ 30
+0
+ 11
+80.493899
+ 21
+3.536238
+ 31
+0
+  0
+LINE
+  5
+F6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.493899
+ 20
+3.536238
+ 30
+0
+ 11
+80.376813
+ 21
+3.342807
+ 31
+0
+  0
+LINE
+  5
+F7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.376813
+ 20
+3.342807
+ 30
+0
+ 11
+80.247608
+ 21
+3.152460
+ 31
+0
+  0
+LINE
+  5
+F8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.247608
+ 20
+3.152460
+ 30
+0
+ 11
+80.106315
+ 21
+2.965330
+ 31
+0
+  0
+LINE
+  5
+F9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+80.106315
+ 20
+2.965330
+ 30
+0
+ 11
+79.952967
+ 21
+2.781548
+ 31
+0
+  0
+LINE
+  5
+FA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.952967
+ 20
+2.781548
+ 30
+0
+ 11
+79.787595
+ 21
+2.601248
+ 31
+0
+  0
+LINE
+  5
+FB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.787595
+ 20
+2.601248
+ 30
+0
+ 11
+79.610231
+ 21
+2.424561
+ 31
+0
+  0
+LINE
+  5
+FC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.610231
+ 20
+2.424561
+ 30
+0
+ 11
+79.420906
+ 21
+2.251621
+ 31
+0
+  0
+LINE
+  5
+FD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.420906
+ 20
+2.251621
+ 30
+0
+ 11
+79.219652
+ 21
+2.082559
+ 31
+0
+  0
+LINE
+  5
+FE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.219652
+ 20
+2.082559
+ 30
+0
+ 11
+79.006501
+ 21
+1.917508
+ 31
+0
+  0
+LINE
+  5
+FF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+79.006501
+ 20
+1.917508
+ 30
+0
+ 11
+78.781484
+ 21
+1.756600
+ 31
+0
+  0
+LINE
+  5
+100
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+78.781484
+ 20
+1.756600
+ 30
+0
+ 11
+78.544634
+ 21
+1.599969
+ 31
+0
+  0
+LINE
+  5
+101
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+78.544634
+ 20
+1.599969
+ 30
+0
+ 11
+78.397430
+ 21
+1.512418
+ 31
+0
+  0
+LINE
+  5
+102
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+78.397430
+ 20
+1.512418
+ 30
+0
+ 11
+78.233563
+ 21
+1.426134
+ 31
+0
+  0
+LINE
+  5
+103
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+78.233563
+ 20
+1.426134
+ 30
+0
+ 11
+78.054526
+ 21
+1.341545
+ 31
+0
+  0
+LINE
+  5
+104
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+78.054526
+ 20
+1.341545
+ 30
+0
+ 11
+77.861812
+ 21
+1.259080
+ 31
+0
+  0
+LINE
+  5
+105
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+77.861812
+ 20
+1.259080
+ 30
+0
+ 11
+77.656912
+ 21
+1.179165
+ 31
+0
+  0
+LINE
+  5
+106
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+77.656912
+ 20
+1.179165
+ 30
+0
+ 11
+77.441319
+ 21
+1.102231
+ 31
+0
+  0
+LINE
+  5
+107
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+77.441319
+ 20
+1.102231
+ 30
+0
+ 11
+77.216524
+ 21
+1.028703
+ 31
+0
+  0
+LINE
+  5
+108
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+77.216524
+ 20
+1.028703
+ 30
+0
+ 11
+76.984021
+ 21
+0.959010
+ 31
+0
+  0
+LINE
+  5
+109
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.984021
+ 20
+0.959010
+ 30
+0
+ 11
+76.745300
+ 21
+0.893580
+ 31
+0
+  0
+LINE
+  5
+10A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.745300
+ 20
+0.893580
+ 30
+0
+ 11
+76.501855
+ 21
+0.832842
+ 31
+0
+  0
+LINE
+  5
+10B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.501855
+ 20
+0.832842
+ 30
+0
+ 11
+76.255178
+ 21
+0.777223
+ 31
+0
+  0
+LINE
+  5
+10C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.255178
+ 20
+0.777223
+ 30
+0
+ 11
+76.006760
+ 21
+0.727150
+ 31
+0
+  0
+LINE
+  5
+10D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+76.006760
+ 20
+0.727150
+ 30
+0
+ 11
+75.758094
+ 21
+0.683053
+ 31
+0
+  0
+LINE
+  5
+10E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.758094
+ 20
+0.683053
+ 30
+0
+ 11
+75.510673
+ 21
+0.645358
+ 31
+0
+  0
+LINE
+  5
+10F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.510673
+ 20
+0.645358
+ 30
+0
+ 11
+75.265987
+ 21
+0.614495
+ 31
+0
+  0
+LINE
+  5
+110
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.265987
+ 20
+0.614495
+ 30
+0
+ 11
+75.025530
+ 21
+0.590890
+ 31
+0
+  0
+LINE
+  5
+111
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+75.025530
+ 20
+0.590890
+ 30
+0
+ 11
+74.651275
+ 21
+0.571411
+ 31
+0
+  0
+LINE
+  5
+112
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.651275
+ 20
+0.571411
+ 30
+0
+ 11
+74.247511
+ 21
+0.572848
+ 31
+0
+  0
+LINE
+  5
+113
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+74.247511
+ 20
+0.572848
+ 30
+0
+ 11
+73.814653
+ 21
+0.595106
+ 31
+0
+  0
+LINE
+  5
+114
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.814653
+ 20
+0.595106
+ 30
+0
+ 11
+73.353118
+ 21
+0.638089
+ 31
+0
+  0
+LINE
+  5
+115
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+73.353118
+ 20
+0.638089
+ 30
+0
+ 11
+72.863321
+ 21
+0.701700
+ 31
+0
+  0
+LINE
+  5
+116
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.863321
+ 20
+0.701700
+ 30
+0
+ 11
+72.345679
+ 21
+0.785844
+ 31
+0
+  0
+LINE
+  5
+117
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+72.345679
+ 20
+0.785844
+ 30
+0
+ 11
+71.800606
+ 21
+0.890424
+ 31
+0
+  0
+LINE
+  5
+118
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.800606
+ 20
+0.890424
+ 30
+0
+ 11
+71.228520
+ 21
+1.015345
+ 31
+0
+  0
+LINE
+  5
+119
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+71.228520
+ 20
+1.015345
+ 30
+0
+ 11
+70.629835
+ 21
+1.160511
+ 31
+0
+  0
+LINE
+  5
+11A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.629835
+ 20
+1.160511
+ 30
+0
+ 11
+70.004969
+ 21
+1.325826
+ 31
+0
+  0
+LINE
+  5
+11B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+70.004969
+ 20
+1.325826
+ 30
+0
+ 11
+69.354336
+ 21
+1.511194
+ 31
+0
+  0
+LINE
+  5
+11C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+69.354336
+ 20
+1.511194
+ 30
+0
+ 11
+68.678353
+ 21
+1.716519
+ 31
+0
+  0
+LINE
+  5
+11D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+68.678353
+ 20
+1.716519
+ 30
+0
+ 11
+67.977435
+ 21
+1.941704
+ 31
+0
+  0
+LINE
+  5
+11E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.977435
+ 20
+1.941704
+ 30
+0
+ 11
+67.251999
+ 21
+2.186655
+ 31
+0
+  0
+LINE
+  5
+11F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+67.251999
+ 20
+2.186655
+ 30
+0
+ 11
+66.502461
+ 21
+2.451274
+ 31
+0
+  0
+LINE
+  5
+120
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+66.502461
+ 20
+2.451274
+ 30
+0
+ 11
+65.729235
+ 21
+2.735467
+ 31
+0
+  0
+LINE
+  5
+121
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.729235
+ 20
+2.735467
+ 30
+0
+ 11
+65.380562
+ 21
+2.862947
+ 31
+0
+  0
+LINE
+  5
+122
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.380562
+ 20
+2.862947
+ 30
+0
+ 11
+65.234741
+ 21
+2.913088
+ 31
+0
+  0
+LINE
+  5
+123
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.234741
+ 20
+2.913088
+ 30
+0
+ 11
+65.106476
+ 21
+2.954173
+ 31
+0
+  0
+LINE
+  5
+124
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+65.106476
+ 20
+2.954173
+ 30
+0
+ 11
+64.994675
+ 21
+2.986209
+ 31
+0
+  0
+LINE
+  5
+125
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.994675
+ 20
+2.986209
+ 30
+0
+ 11
+64.898246
+ 21
+3.009203
+ 31
+0
+  0
+LINE
+  5
+126
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.898246
+ 20
+3.009203
+ 30
+0
+ 11
+64.816100
+ 21
+3.023163
+ 31
+0
+  0
+LINE
+  5
+127
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.816100
+ 20
+3.023163
+ 30
+0
+ 11
+64.747145
+ 21
+3.028096
+ 31
+0
+  0
+LINE
+  5
+128
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.747145
+ 20
+3.028096
+ 30
+0
+ 11
+64.717273
+ 21
+3.027180
+ 31
+0
+  0
+LINE
+  5
+129
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.717273
+ 20
+3.027180
+ 30
+0
+ 11
+64.690289
+ 21
+3.024009
+ 31
+0
+  0
+LINE
+  5
+12A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.690289
+ 20
+3.024009
+ 30
+0
+ 11
+64.666058
+ 21
+3.018586
+ 31
+0
+  0
+LINE
+  5
+12B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.666058
+ 20
+3.018586
+ 30
+0
+ 11
+64.644442
+ 21
+3.010910
+ 31
+0
+  0
+LINE
+  5
+12C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.644442
+ 20
+3.010910
+ 30
+0
+ 11
+64.625306
+ 21
+3.000983
+ 31
+0
+  0
+LINE
+  5
+12D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.625306
+ 20
+3.000983
+ 30
+0
+ 11
+64.608512
+ 21
+2.988806
+ 31
+0
+  0
+LINE
+  5
+12E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.608512
+ 20
+2.988806
+ 30
+0
+ 11
+64.593925
+ 21
+2.974379
+ 31
+0
+  0
+LINE
+  5
+12F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.593925
+ 20
+2.974379
+ 30
+0
+ 11
+64.581408
+ 21
+2.957704
+ 31
+0
+  0
+LINE
+  5
+130
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.581408
+ 20
+2.957704
+ 30
+0
+ 11
+64.570825
+ 21
+2.938781
+ 31
+0
+  0
+LINE
+  5
+131
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.570825
+ 20
+2.938781
+ 30
+0
+ 11
+64.562040
+ 21
+2.917611
+ 31
+0
+  0
+LINE
+  5
+132
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.562040
+ 20
+2.917611
+ 30
+0
+ 11
+64.549314
+ 21
+2.868535
+ 31
+0
+  0
+LINE
+  5
+133
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.549314
+ 20
+2.868535
+ 30
+0
+ 11
+64.542142
+ 21
+2.810483
+ 31
+0
+  0
+LINE
+  5
+134
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.542142
+ 20
+2.810483
+ 30
+0
+ 11
+64.539431
+ 21
+2.743462
+ 31
+0
+  0
+LINE
+  5
+135
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.539431
+ 20
+2.743462
+ 30
+0
+ 11
+64.535280
+ 21
+2.706448
+ 31
+0
+  0
+LINE
+  5
+136
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.535280
+ 20
+2.706448
+ 30
+0
+ 11
+64.523280
+ 21
+2.657993
+ 31
+0
+  0
+LINE
+  5
+137
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.523280
+ 20
+2.657993
+ 30
+0
+ 11
+64.504107
+ 21
+2.599408
+ 31
+0
+  0
+LINE
+  5
+138
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.504107
+ 20
+2.599408
+ 30
+0
+ 11
+64.478439
+ 21
+2.532000
+ 31
+0
+  0
+LINE
+  5
+139
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.478439
+ 20
+2.532000
+ 30
+0
+ 11
+64.446951
+ 21
+2.457079
+ 31
+0
+  0
+LINE
+  5
+13A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.446951
+ 20
+2.457079
+ 30
+0
+ 11
+64.410321
+ 21
+2.375952
+ 31
+0
+  0
+LINE
+  5
+13B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.410321
+ 20
+2.375952
+ 30
+0
+ 11
+64.369226
+ 21
+2.289928
+ 31
+0
+  0
+LINE
+  5
+13C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.369226
+ 20
+2.289928
+ 30
+0
+ 11
+64.324343
+ 21
+2.200316
+ 31
+0
+  0
+LINE
+  5
+13D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.324343
+ 20
+2.200316
+ 30
+0
+ 11
+64.225919
+ 21
+2.015562
+ 31
+0
+  0
+LINE
+  5
+13E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.225919
+ 20
+2.015562
+ 30
+0
+ 11
+64.173733
+ 21
+1.923037
+ 31
+0
+  0
+LINE
+  5
+13F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.173733
+ 20
+1.923037
+ 30
+0
+ 11
+64.120466
+ 21
+1.832157
+ 31
+0
+  0
+LINE
+  5
+140
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.120466
+ 20
+1.832157
+ 30
+0
+ 11
+64.066795
+ 21
+1.744232
+ 31
+0
+  0
+LINE
+  5
+141
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.066795
+ 20
+1.744232
+ 30
+0
+ 11
+64.013397
+ 21
+1.660570
+ 31
+0
+  0
+LINE
+  5
+142
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+64.013397
+ 20
+1.660570
+ 30
+0
+ 11
+63.960949
+ 21
+1.582480
+ 31
+0
+  0
+LINE
+  5
+143
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.960949
+ 20
+1.582480
+ 30
+0
+ 11
+63.910128
+ 21
+1.511270
+ 31
+0
+  0
+LINE
+  5
+144
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.910128
+ 20
+1.511270
+ 30
+0
+ 11
+63.852131
+ 21
+1.439400
+ 31
+0
+  0
+LINE
+  5
+145
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.852131
+ 20
+1.439400
+ 30
+0
+ 11
+63.782768
+ 21
+1.364797
+ 31
+0
+  0
+LINE
+  5
+146
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.782768
+ 20
+1.364797
+ 30
+0
+ 11
+63.703110
+ 21
+1.288152
+ 31
+0
+  0
+LINE
+  5
+147
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.703110
+ 20
+1.288152
+ 30
+0
+ 11
+63.614228
+ 21
+1.210155
+ 31
+0
+  0
+LINE
+  5
+148
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.614228
+ 20
+1.210155
+ 30
+0
+ 11
+63.517195
+ 21
+1.131498
+ 31
+0
+  0
+LINE
+  5
+149
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.517195
+ 20
+1.131498
+ 30
+0
+ 11
+63.413082
+ 21
+1.052871
+ 31
+0
+  0
+LINE
+  5
+14A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.413082
+ 20
+1.052871
+ 30
+0
+ 11
+63.302961
+ 21
+0.974965
+ 31
+0
+  0
+LINE
+  5
+14B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.302961
+ 20
+0.974965
+ 30
+0
+ 11
+63.187903
+ 21
+0.898471
+ 31
+0
+  0
+LINE
+  5
+14C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.187903
+ 20
+0.898471
+ 30
+0
+ 11
+63.068980
+ 21
+0.824080
+ 31
+0
+  0
+LINE
+  5
+14D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.068980
+ 20
+0.824080
+ 30
+0
+ 11
+62.947264
+ 21
+0.752483
+ 31
+0
+  0
+LINE
+  5
+14E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.947264
+ 20
+0.752483
+ 30
+0
+ 11
+62.823827
+ 21
+0.684371
+ 31
+0
+  0
+LINE
+  5
+14F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.823827
+ 20
+0.684371
+ 30
+0
+ 11
+62.699739
+ 21
+0.620435
+ 31
+0
+  0
+LINE
+  5
+150
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.699739
+ 20
+0.620435
+ 30
+0
+ 11
+62.576074
+ 21
+0.561365
+ 31
+0
+  0
+LINE
+  5
+151
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.576074
+ 20
+0.561365
+ 30
+0
+ 11
+62.453902
+ 21
+0.507853
+ 31
+0
+  0
+LINE
+  5
+152
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.453902
+ 20
+0.507853
+ 30
+0
+ 11
+62.334295
+ 21
+0.460590
+ 31
+0
+  0
+LINE
+  5
+153
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.334295
+ 20
+0.460590
+ 30
+0
+ 11
+62.218325
+ 21
+0.420266
+ 31
+0
+  0
+LINE
+  5
+154
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.218325
+ 20
+0.420266
+ 30
+0
+ 11
+62.052718
+ 21
+0.370280
+ 31
+0
+  0
+LINE
+  5
+155
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.052718
+ 20
+0.370280
+ 30
+0
+ 11
+61.878312
+ 21
+0.324493
+ 31
+0
+  0
+LINE
+  5
+156
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.878312
+ 20
+0.324493
+ 30
+0
+ 11
+61.692559
+ 21
+0.282703
+ 31
+0
+  0
+LINE
+  5
+157
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.692559
+ 20
+0.282703
+ 30
+0
+ 11
+61.492909
+ 21
+0.244705
+ 31
+0
+  0
+LINE
+  5
+158
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.492909
+ 20
+0.244705
+ 30
+0
+ 11
+61.276816
+ 21
+0.210296
+ 31
+0
+  0
+LINE
+  5
+159
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.276816
+ 20
+0.210296
+ 30
+0
+ 11
+61.041729
+ 21
+0.179274
+ 31
+0
+  0
+LINE
+  5
+15A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.041729
+ 20
+0.179274
+ 30
+0
+ 11
+60.785102
+ 21
+0.151435
+ 31
+0
+  0
+LINE
+  5
+15B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+60.785102
+ 20
+0.151435
+ 30
+0
+ 11
+60.504385
+ 21
+0.126574
+ 31
+0
+  0
+LINE
+  5
+15C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+60.504385
+ 20
+0.126574
+ 30
+0
+ 11
+60.197031
+ 21
+0.104490
+ 31
+0
+  0
+LINE
+  5
+15D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+60.197031
+ 20
+0.104490
+ 30
+0
+ 11
+59.860489
+ 21
+0.084979
+ 31
+0
+  0
+LINE
+  5
+15E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+59.860489
+ 20
+0.084979
+ 30
+0
+ 11
+59.089655
+ 21
+0.052861
+ 31
+0
+  0
+LINE
+  5
+15F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+59.089655
+ 20
+0.052861
+ 30
+0
+ 11
+58.171494
+ 21
+0.028595
+ 31
+0
+  0
+LINE
+  5
+160
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+58.171494
+ 20
+0.028595
+ 30
+0
+ 11
+57.085619
+ 21
+0.010552
+ 31
+0
+  0
+LINE
+  5
+161
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+57.085619
+ 20
+0.010552
+ 30
+0
+ 11
+55.624084
+ 21
+0.000000
+ 31
+0
+  0
+LINE
+  5
+162
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+55.624084
+ 20
+0.000000
+ 30
+0
+ 11
+54.444409
+ 21
+0.011611
+ 31
+0
+  0
+LINE
+  5
+163
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+54.444409
+ 20
+0.011611
+ 30
+0
+ 11
+53.945588
+ 21
+0.026043
+ 31
+0
+  0
+LINE
+  5
+164
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+53.945588
+ 20
+0.026043
+ 30
+0
+ 11
+53.499615
+ 21
+0.046393
+ 31
+0
+  0
+LINE
+  5
+165
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+53.499615
+ 20
+0.046393
+ 30
+0
+ 11
+53.100618
+ 21
+0.072789
+ 31
+0
+  0
+LINE
+  5
+166
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+53.100618
+ 20
+0.072789
+ 30
+0
+ 11
+52.742724
+ 21
+0.105355
+ 31
+0
+  0
+LINE
+  5
+167
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+52.742724
+ 20
+0.105355
+ 30
+0
+ 11
+52.741701
+ 21
+0.105447
+ 31
+0
+  0
+LINE
+  5
+168
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+52.741701
+ 20
+0.105447
+ 30
+0
+ 11
+51.858139
+ 21
+0.202184
+ 31
+0
+  0
+LINE
+  5
+169
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+51.858139
+ 20
+0.202184
+ 30
+0
+ 11
+50.880450
+ 21
+0.322568
+ 31
+0
+  0
+LINE
+  5
+16A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+50.880450
+ 20
+0.322568
+ 30
+0
+ 11
+49.414509
+ 21
+0.517447
+ 31
+0
+  0
+LINE
+  5
+16B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+49.414509
+ 20
+0.517447
+ 30
+0
+ 11
+47.066195
+ 21
+0.837670
+ 31
+0
+  0
+LINE
+  5
+16C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+47.066195
+ 20
+0.837670
+ 30
+0
+ 11
+46.175992
+ 21
+0.955309
+ 31
+0
+  0
+LINE
+  5
+16D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+46.175992
+ 20
+0.955309
+ 30
+0
+ 11
+45.320958
+ 21
+1.060866
+ 31
+0
+  0
+LINE
+  5
+16E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+45.320958
+ 20
+1.060866
+ 30
+0
+ 11
+44.598243
+ 21
+1.142800
+ 31
+0
+  0
+LINE
+  5
+16F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+44.598243
+ 20
+1.142800
+ 30
+0
+ 11
+44.104998
+ 21
+1.189568
+ 31
+0
+  0
+LINE
+  5
+170
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+44.104998
+ 20
+1.189568
+ 30
+0
+ 11
+40.257666
+ 21
+1.490832
+ 31
+0
+  0
+LINE
+  5
+171
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+40.257666
+ 20
+1.490832
+ 30
+0
+ 11
+38.852414
+ 21
+1.623671
+ 31
+0
+  0
+LINE
+  5
+172
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+38.852414
+ 20
+1.623671
+ 30
+0
+ 11
+37.708472
+ 21
+1.755584
+ 31
+0
+  0
+LINE
+  5
+173
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+37.708472
+ 20
+1.755584
+ 30
+0
+ 11
+36.762613
+ 21
+1.894771
+ 31
+0
+  0
+LINE
+  5
+174
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+36.762613
+ 20
+1.894771
+ 30
+0
+ 11
+35.951615
+ 21
+2.049435
+ 31
+0
+  0
+LINE
+  5
+175
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+35.951615
+ 20
+2.049435
+ 30
+0
+ 11
+35.212250
+ 21
+2.227777
+ 31
+0
+  0
+LINE
+  5
+176
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+35.212250
+ 20
+2.227777
+ 30
+0
+ 11
+34.481295
+ 21
+2.437997
+ 31
+0
+  0
+LINE
+  5
+177
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+34.481295
+ 20
+2.437997
+ 30
+0
+ 11
+34.262905
+ 21
+2.509082
+ 31
+0
+  0
+LINE
+  5
+178
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+34.262905
+ 20
+2.509082
+ 30
+0
+ 11
+34.020296
+ 21
+2.595503
+ 31
+0
+  0
+LINE
+  5
+179
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+34.020296
+ 20
+2.595503
+ 30
+0
+ 11
+33.761559
+ 21
+2.693932
+ 31
+0
+  0
+LINE
+  5
+17A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+33.761559
+ 20
+2.693932
+ 30
+0
+ 11
+33.494784
+ 21
+2.801040
+ 31
+0
+  0
+LINE
+  5
+17B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+33.494784
+ 20
+2.801040
+ 30
+0
+ 11
+33.228060
+ 21
+2.913496
+ 31
+0
+  0
+LINE
+  5
+17C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+33.228060
+ 20
+2.913496
+ 30
+0
+ 11
+32.969478
+ 21
+3.027973
+ 31
+0
+  0
+LINE
+  5
+17D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.969478
+ 20
+3.027973
+ 30
+0
+ 11
+32.727126
+ 21
+3.141142
+ 31
+0
+  0
+LINE
+  5
+17E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.727126
+ 20
+3.141142
+ 30
+0
+ 11
+32.509096
+ 21
+3.249673
+ 31
+0
+  0
+LINE
+  5
+17F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.509096
+ 20
+3.249673
+ 30
+0
+ 11
+32.228856
+ 21
+3.398648
+ 31
+0
+  0
+LINE
+  5
+180
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.228856
+ 20
+3.398648
+ 30
+0
+ 11
+32.101386
+ 21
+3.470024
+ 31
+0
+  0
+LINE
+  5
+181
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.101386
+ 20
+3.470024
+ 30
+0
+ 11
+31.980772
+ 21
+3.540493
+ 31
+0
+  0
+LINE
+  5
+182
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.980772
+ 20
+3.540493
+ 30
+0
+ 11
+31.865830
+ 21
+3.610929
+ 31
+0
+  0
+LINE
+  5
+183
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.865830
+ 20
+3.610929
+ 30
+0
+ 11
+31.755376
+ 21
+3.682207
+ 31
+0
+  0
+LINE
+  5
+184
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.755376
+ 20
+3.682207
+ 30
+0
+ 11
+31.648226
+ 21
+3.755203
+ 31
+0
+  0
+LINE
+  5
+185
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.648226
+ 20
+3.755203
+ 30
+0
+ 11
+31.543198
+ 21
+3.830790
+ 31
+0
+  0
+LINE
+  5
+186
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.543198
+ 20
+3.830790
+ 30
+0
+ 11
+31.439107
+ 21
+3.909845
+ 31
+0
+  0
+LINE
+  5
+187
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.439107
+ 20
+3.909845
+ 30
+0
+ 11
+31.334770
+ 21
+3.993242
+ 31
+0
+  0
+LINE
+  5
+188
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.334770
+ 20
+3.993242
+ 30
+0
+ 11
+31.229004
+ 21
+4.081855
+ 31
+0
+  0
+LINE
+  5
+189
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.229004
+ 20
+4.081855
+ 30
+0
+ 11
+31.120624
+ 21
+4.176561
+ 31
+0
+  0
+LINE
+  5
+18A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.120624
+ 20
+4.176561
+ 30
+0
+ 11
+31.008448
+ 21
+4.278233
+ 31
+0
+  0
+LINE
+  5
+18B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.008448
+ 20
+4.278233
+ 30
+0
+ 11
+30.891291
+ 21
+4.387746
+ 31
+0
+  0
+LINE
+  5
+18C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.891291
+ 20
+4.387746
+ 30
+0
+ 11
+30.637301
+ 21
+4.633798
+ 31
+0
+  0
+LINE
+  5
+18D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.637301
+ 20
+4.633798
+ 30
+0
+ 11
+30.458578
+ 21
+4.807743
+ 31
+0
+  0
+LINE
+  5
+18E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.458578
+ 20
+4.807743
+ 30
+0
+ 11
+30.290692
+ 21
+4.966668
+ 31
+0
+  0
+LINE
+  5
+18F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.290692
+ 20
+4.966668
+ 30
+0
+ 11
+30.137401
+ 21
+5.107335
+ 31
+0
+  0
+LINE
+  5
+190
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.137401
+ 20
+5.107335
+ 30
+0
+ 11
+30.002463
+ 21
+5.226504
+ 31
+0
+  0
+LINE
+  5
+191
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.002463
+ 20
+5.226504
+ 30
+0
+ 11
+29.889636
+ 21
+5.320938
+ 31
+0
+  0
+LINE
+  5
+192
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.889636
+ 20
+5.320938
+ 30
+0
+ 11
+29.802679
+ 21
+5.387397
+ 31
+0
+  0
+LINE
+  5
+193
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.802679
+ 20
+5.387397
+ 30
+0
+ 11
+29.770076
+ 21
+5.409125
+ 31
+0
+  0
+LINE
+  5
+194
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.770076
+ 20
+5.409125
+ 30
+0
+ 11
+29.745350
+ 21
+5.422644
+ 31
+0
+  0
+LINE
+  5
+195
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.745350
+ 20
+5.422644
+ 30
+0
+ 11
+29.728970
+ 21
+5.427551
+ 31
+0
+  0
+LINE
+  5
+196
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.728970
+ 20
+5.427551
+ 30
+0
+ 11
+29.724057
+ 21
+5.426648
+ 31
+0
+  0
+LINE
+  5
+197
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.724057
+ 20
+5.426648
+ 30
+0
+ 11
+29.721407
+ 21
+5.423440
+ 31
+0
+  0
+LINE
+  5
+198
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.721407
+ 20
+5.423440
+ 30
+0
+ 11
+29.691337
+ 21
+5.345851
+ 31
+0
+  0
+LINE
+  5
+199
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.691337
+ 20
+5.345851
+ 30
+0
+ 11
+29.652286
+ 21
+5.260501
+ 31
+0
+  0
+LINE
+  5
+19A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.652286
+ 20
+5.260501
+ 30
+0
+ 11
+29.605172
+ 21
+5.168668
+ 31
+0
+  0
+LINE
+  5
+19B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.605172
+ 20
+5.168668
+ 30
+0
+ 11
+29.550913
+ 21
+5.071630
+ 31
+0
+  0
+LINE
+  5
+19C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.550913
+ 20
+5.071630
+ 30
+0
+ 11
+29.490424
+ 21
+4.970667
+ 31
+0
+  0
+LINE
+  5
+19D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.490424
+ 20
+4.970667
+ 30
+0
+ 11
+29.424625
+ 21
+4.867057
+ 31
+0
+  0
+LINE
+  5
+19E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.424625
+ 20
+4.867057
+ 30
+0
+ 11
+29.354431
+ 21
+4.762079
+ 31
+0
+  0
+LINE
+  5
+19F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.354431
+ 20
+4.762079
+ 30
+0
+ 11
+29.280760
+ 21
+4.657010
+ 31
+0
+  0
+LINE
+  5
+1A0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.280760
+ 20
+4.657010
+ 30
+0
+ 11
+29.204530
+ 21
+4.553130
+ 31
+0
+  0
+LINE
+  5
+1A1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.204530
+ 20
+4.553130
+ 30
+0
+ 11
+29.126658
+ 21
+4.451716
+ 31
+0
+  0
+LINE
+  5
+1A2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.126658
+ 20
+4.451716
+ 30
+0
+ 11
+29.048060
+ 21
+4.354048
+ 31
+0
+  0
+LINE
+  5
+1A3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.048060
+ 20
+4.354048
+ 30
+0
+ 11
+28.969655
+ 21
+4.261404
+ 31
+0
+  0
+LINE
+  5
+1A4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.969655
+ 20
+4.261404
+ 30
+0
+ 11
+28.892359
+ 21
+4.175062
+ 31
+0
+  0
+LINE
+  5
+1A5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.892359
+ 20
+4.175062
+ 30
+0
+ 11
+28.817090
+ 21
+4.096302
+ 31
+0
+  0
+LINE
+  5
+1A6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.817090
+ 20
+4.096302
+ 30
+0
+ 11
+28.744766
+ 21
+4.026401
+ 31
+0
+  0
+LINE
+  5
+1A7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.744766
+ 20
+4.026401
+ 30
+0
+ 11
+28.676302
+ 21
+3.966638
+ 31
+0
+  0
+LINE
+  5
+1A8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.676302
+ 20
+3.966638
+ 30
+0
+ 11
+28.564005
+ 21
+3.879508
+ 31
+0
+  0
+LINE
+  5
+1A9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.564005
+ 20
+3.879508
+ 30
+0
+ 11
+28.438815
+ 21
+3.791230
+ 31
+0
+  0
+LINE
+  5
+1AA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.438815
+ 20
+3.791230
+ 30
+0
+ 11
+28.302275
+ 21
+3.702511
+ 31
+0
+  0
+LINE
+  5
+1AB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.302275
+ 20
+3.702511
+ 30
+0
+ 11
+28.155929
+ 21
+3.614057
+ 31
+0
+  0
+LINE
+  5
+1AC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.155929
+ 20
+3.614057
+ 30
+0
+ 11
+28.001320
+ 21
+3.526575
+ 31
+0
+  0
+LINE
+  5
+1AD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.001320
+ 20
+3.526575
+ 30
+0
+ 11
+27.839990
+ 21
+3.440772
+ 31
+0
+  0
+LINE
+  5
+1AE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.839990
+ 20
+3.440772
+ 30
+0
+ 11
+27.673482
+ 21
+3.357355
+ 31
+0
+  0
+LINE
+  5
+1AF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.673482
+ 20
+3.357355
+ 30
+0
+ 11
+27.503340
+ 21
+3.277030
+ 31
+0
+  0
+LINE
+  5
+1B0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.503340
+ 20
+3.277030
+ 30
+0
+ 11
+27.331106
+ 21
+3.200504
+ 31
+0
+  0
+LINE
+  5
+1B1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.331106
+ 20
+3.200504
+ 30
+0
+ 11
+27.158323
+ 21
+3.128485
+ 31
+0
+  0
+LINE
+  5
+1B2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.158323
+ 20
+3.128485
+ 30
+0
+ 11
+26.986534
+ 21
+3.061678
+ 31
+0
+  0
+LINE
+  5
+1B3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.986534
+ 20
+3.061678
+ 30
+0
+ 11
+26.817282
+ 21
+3.000791
+ 31
+0
+  0
+LINE
+  5
+1B4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.817282
+ 20
+3.000791
+ 30
+0
+ 11
+26.652111
+ 21
+2.946531
+ 31
+0
+  0
+LINE
+  5
+1B5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.652111
+ 20
+2.946531
+ 30
+0
+ 11
+26.492562
+ 21
+2.899603
+ 31
+0
+  0
+LINE
+  5
+1B6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.492562
+ 20
+2.899603
+ 30
+0
+ 11
+26.340179
+ 21
+2.860716
+ 31
+0
+  0
+LINE
+  5
+1B7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.340179
+ 20
+2.860716
+ 30
+0
+ 11
+26.196505
+ 21
+2.830575
+ 31
+0
+  0
+LINE
+  5
+1B8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.196505
+ 20
+2.830575
+ 30
+0
+ 11
+25.845770
+ 21
+2.778037
+ 31
+0
+  0
+LINE
+  5
+1B9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.845770
+ 20
+2.778037
+ 30
+0
+ 11
+25.461740
+ 21
+2.742660
+ 31
+0
+  0
+LINE
+  5
+1BA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.461740
+ 20
+2.742660
+ 30
+0
+ 11
+25.047678
+ 21
+2.724032
+ 31
+0
+  0
+LINE
+  5
+1BB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.047678
+ 20
+2.724032
+ 30
+0
+ 11
+24.606846
+ 21
+2.721737
+ 31
+0
+  0
+LINE
+  5
+1BC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.606846
+ 20
+2.721737
+ 30
+0
+ 11
+24.142509
+ 21
+2.735363
+ 31
+0
+  0
+LINE
+  5
+1BD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.142509
+ 20
+2.735363
+ 30
+0
+ 11
+23.657929
+ 21
+2.764494
+ 31
+0
+  0
+LINE
+  5
+1BE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+23.657929
+ 20
+2.764494
+ 30
+0
+ 11
+23.156369
+ 21
+2.808718
+ 31
+0
+  0
+LINE
+  5
+1BF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+23.156369
+ 20
+2.808718
+ 30
+0
+ 11
+22.641091
+ 21
+2.867619
+ 31
+0
+  0
+LINE
+  5
+1C0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.641091
+ 20
+2.867619
+ 30
+0
+ 11
+22.115359
+ 21
+2.940785
+ 31
+0
+  0
+LINE
+  5
+1C1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.115359
+ 20
+2.940785
+ 30
+0
+ 11
+21.582435
+ 21
+3.027800
+ 31
+0
+  0
+LINE
+  5
+1C2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.582435
+ 20
+3.027800
+ 30
+0
+ 11
+21.045583
+ 21
+3.128252
+ 31
+0
+  0
+LINE
+  5
+1C3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.045583
+ 20
+3.128252
+ 30
+0
+ 11
+20.508065
+ 21
+3.241725
+ 31
+0
+  0
+LINE
+  5
+1C4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+20.508065
+ 20
+3.241725
+ 30
+0
+ 11
+19.973145
+ 21
+3.367807
+ 31
+0
+  0
+LINE
+  5
+1C5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+19.973145
+ 20
+3.367807
+ 30
+0
+ 11
+19.444085
+ 21
+3.506082
+ 31
+0
+  0
+LINE
+  5
+1C6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+19.444085
+ 20
+3.506082
+ 30
+0
+ 11
+18.924148
+ 21
+3.656138
+ 31
+0
+  0
+LINE
+  5
+1C7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+18.924148
+ 20
+3.656138
+ 30
+0
+ 11
+18.416598
+ 21
+3.817559
+ 31
+0
+  0
+LINE
+  5
+1C8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+18.416598
+ 20
+3.817559
+ 30
+0
+ 11
+17.851323
+ 21
+4.013693
+ 31
+0
+  0
+LINE
+  5
+1C9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.851323
+ 20
+4.013693
+ 30
+0
+ 11
+17.169724
+ 21
+4.261477
+ 31
+0
+  0
+LINE
+  5
+1CA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.169724
+ 20
+4.261477
+ 30
+0
+ 11
+16.457635
+ 21
+4.529166
+ 31
+0
+  0
+LINE
+  5
+1CB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.457635
+ 20
+4.529166
+ 30
+0
+ 11
+15.800890
+ 21
+4.785012
+ 31
+0
+  0
+LINE
+  5
+1CC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+15.800890
+ 20
+4.785012
+ 30
+0
+ 11
+15.252902
+ 21
+4.998535
+ 31
+0
+  0
+LINE
+  5
+1CD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+15.252902
+ 20
+4.998535
+ 30
+0
+ 11
+14.673530
+ 21
+5.215190
+ 31
+0
+  0
+LINE
+  5
+1CE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.673530
+ 20
+5.215190
+ 30
+0
+ 11
+14.076116
+ 21
+5.430422
+ 31
+0
+  0
+LINE
+  5
+1CF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.076116
+ 20
+5.430422
+ 30
+0
+ 11
+13.474007
+ 21
+5.639680
+ 31
+0
+  0
+LINE
+  5
+1D0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+13.474007
+ 20
+5.639680
+ 30
+0
+ 11
+12.880546
+ 21
+5.838409
+ 31
+0
+  0
+LINE
+  5
+1D1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+12.880546
+ 20
+5.838409
+ 30
+0
+ 11
+12.309077
+ 21
+6.022056
+ 31
+0
+  0
+LINE
+  5
+1D2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+12.309077
+ 20
+6.022056
+ 30
+0
+ 11
+11.772945
+ 21
+6.186067
+ 31
+0
+  0
+LINE
+  5
+1D3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+11.772945
+ 20
+6.186067
+ 30
+0
+ 11
+11.285494
+ 21
+6.325890
+ 31
+0
+  0
+LINE
+  5
+1D4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+11.285494
+ 20
+6.325890
+ 30
+0
+ 11
+11.004875
+ 21
+6.409772
+ 31
+0
+  0
+LINE
+  5
+1D5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+11.004875
+ 20
+6.409772
+ 30
+0
+ 11
+10.728961
+ 21
+6.505521
+ 31
+0
+  0
+LINE
+  5
+1D6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.728961
+ 20
+6.505521
+ 30
+0
+ 11
+10.458311
+ 21
+6.612744
+ 31
+0
+  0
+LINE
+  5
+1D7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.458311
+ 20
+6.612744
+ 30
+0
+ 11
+10.193482
+ 21
+6.731048
+ 31
+0
+  0
+LINE
+  5
+1D8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.193482
+ 20
+6.731048
+ 30
+0
+ 11
+9.935033
+ 21
+6.860041
+ 31
+0
+  0
+LINE
+  5
+1D9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.935033
+ 20
+6.860041
+ 30
+0
+ 11
+9.683519
+ 21
+6.999330
+ 31
+0
+  0
+LINE
+  5
+1DA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.683519
+ 20
+6.999330
+ 30
+0
+ 11
+9.439500
+ 21
+7.148521
+ 31
+0
+  0
+LINE
+  5
+1DB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.439500
+ 20
+7.148521
+ 30
+0
+ 11
+9.203534
+ 21
+7.307221
+ 31
+0
+  0
+LINE
+  5
+1DC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.203534
+ 20
+7.307221
+ 30
+0
+ 11
+8.976176
+ 21
+7.475039
+ 31
+0
+  0
+LINE
+  5
+1DD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.976176
+ 20
+7.475039
+ 30
+0
+ 11
+8.757987
+ 21
+7.651579
+ 31
+0
+  0
+LINE
+  5
+1DE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.757987
+ 20
+7.651579
+ 30
+0
+ 11
+8.549522
+ 21
+7.836451
+ 31
+0
+  0
+LINE
+  5
+1DF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.549522
+ 20
+7.836451
+ 30
+0
+ 11
+8.351340
+ 21
+8.029261
+ 31
+0
+  0
+LINE
+  5
+1E0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.351340
+ 20
+8.029261
+ 30
+0
+ 11
+8.163998
+ 21
+8.229615
+ 31
+0
+  0
+LINE
+  5
+1E1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.163998
+ 20
+8.229615
+ 30
+0
+ 11
+7.988055
+ 21
+8.437121
+ 31
+0
+  0
+LINE
+  5
+1E2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.988055
+ 20
+8.437121
+ 30
+0
+ 11
+7.824068
+ 21
+8.651387
+ 31
+0
+  0
+LINE
+  5
+1E3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.824068
+ 20
+8.651387
+ 30
+0
+ 11
+7.672594
+ 21
+8.872018
+ 31
+0
+  0
+LINE
+  5
+1E4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.672594
+ 20
+8.872018
+ 30
+0
+ 11
+7.559021
+ 21
+9.055468
+ 31
+0
+  0
+LINE
+  5
+1E5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.559021
+ 20
+9.055468
+ 30
+0
+ 11
+7.448616
+ 21
+9.250662
+ 31
+0
+  0
+LINE
+  5
+1E6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.448616
+ 20
+9.250662
+ 30
+0
+ 11
+7.341248
+ 21
+9.457994
+ 31
+0
+  0
+LINE
+  5
+1E7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.341248
+ 20
+9.457994
+ 30
+0
+ 11
+7.236787
+ 21
+9.677857
+ 31
+0
+  0
+LINE
+  5
+1E8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.236787
+ 20
+9.677857
+ 30
+0
+ 11
+7.135104
+ 21
+9.910646
+ 31
+0
+  0
+LINE
+  5
+1E9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.135104
+ 20
+9.910646
+ 30
+0
+ 11
+7.036069
+ 21
+10.156753
+ 31
+0
+  0
+LINE
+  5
+1EA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.036069
+ 20
+10.156753
+ 30
+0
+ 11
+6.939551
+ 21
+10.416574
+ 31
+0
+  0
+LINE
+  5
+1EB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.939551
+ 20
+10.416574
+ 30
+0
+ 11
+6.845419
+ 21
+10.690501
+ 31
+0
+  0
+LINE
+  5
+1EC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.845419
+ 20
+10.690501
+ 30
+0
+ 11
+6.753545
+ 21
+10.978929
+ 31
+0
+  0
+LINE
+  5
+1ED
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.753545
+ 20
+10.978929
+ 30
+0
+ 11
+6.663798
+ 21
+11.282251
+ 31
+0
+  0
+LINE
+  5
+1EE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.663798
+ 20
+11.282251
+ 30
+0
+ 11
+6.576047
+ 21
+11.600862
+ 31
+0
+  0
+LINE
+  5
+1EF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.576047
+ 20
+11.600862
+ 30
+0
+ 11
+6.490163
+ 21
+11.935154
+ 31
+0
+  0
+LINE
+  5
+1F0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.490163
+ 20
+11.935154
+ 30
+0
+ 11
+6.406015
+ 21
+12.285522
+ 31
+0
+  0
+LINE
+  5
+1F1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.406015
+ 20
+12.285522
+ 30
+0
+ 11
+6.323475
+ 21
+12.652360
+ 31
+0
+  0
+LINE
+  5
+1F2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.323475
+ 20
+12.652360
+ 30
+0
+ 11
+6.242410
+ 21
+13.036062
+ 31
+0
+  0
+LINE
+  5
+1F3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.242410
+ 20
+13.036062
+ 30
+0
+ 11
+6.162691
+ 21
+13.437020
+ 31
+0
+  0
+LINE
+  5
+1F4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.162691
+ 20
+13.437020
+ 30
+0
+ 11
+6.001999
+ 21
+14.318265
+ 31
+0
+  0
+LINE
+  5
+1F5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.001999
+ 20
+14.318265
+ 30
+0
+ 11
+5.868440
+ 21
+15.159586
+ 31
+0
+  0
+LINE
+  5
+1F6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.868440
+ 20
+15.159586
+ 30
+0
+ 11
+5.762286
+ 21
+15.964674
+ 31
+0
+  0
+LINE
+  5
+1F7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.762286
+ 20
+15.964674
+ 30
+0
+ 11
+5.683811
+ 21
+16.737218
+ 31
+0
+  0
+LINE
+  5
+1F8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.683811
+ 20
+16.737218
+ 30
+0
+ 11
+5.633286
+ 21
+17.480906
+ 31
+0
+  0
+LINE
+  5
+1F9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.633286
+ 20
+17.480906
+ 30
+0
+ 11
+5.610982
+ 21
+18.199427
+ 31
+0
+  0
+LINE
+  5
+1FA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.610982
+ 20
+18.199427
+ 30
+0
+ 11
+5.617172
+ 21
+18.896471
+ 31
+0
+  0
+LINE
+  5
+1FB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.617172
+ 20
+18.896471
+ 30
+0
+ 11
+5.652129
+ 21
+19.575726
+ 31
+0
+  0
+LINE
+  5
+1FC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.652129
+ 20
+19.575726
+ 30
+0
+ 11
+5.716123
+ 21
+20.240882
+ 31
+0
+  0
+LINE
+  5
+1FD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.716123
+ 20
+20.240882
+ 30
+0
+ 11
+5.809427
+ 21
+20.895628
+ 31
+0
+  0
+LINE
+  5
+1FE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.809427
+ 20
+20.895628
+ 30
+0
+ 11
+5.932313
+ 21
+21.543652
+ 31
+0
+  0
+LINE
+  5
+1FF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.932313
+ 20
+21.543652
+ 30
+0
+ 11
+6.085053
+ 21
+22.188643
+ 31
+0
+  0
+LINE
+  5
+200
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.085053
+ 20
+22.188643
+ 30
+0
+ 11
+6.267919
+ 21
+22.834292
+ 31
+0
+  0
+LINE
+  5
+201
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.267919
+ 20
+22.834292
+ 30
+0
+ 11
+6.481184
+ 21
+23.484285
+ 31
+0
+  0
+LINE
+  5
+202
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.481184
+ 20
+23.484285
+ 30
+0
+ 11
+6.725118
+ 21
+24.142314
+ 31
+0
+  0
+LINE
+  5
+203
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.725118
+ 20
+24.142314
+ 30
+0
+ 11
+6.999995
+ 21
+24.812066
+ 31
+0
+  0
+LINE
+  5
+204
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.999995
+ 20
+24.812066
+ 30
+0
+ 11
+7.188436
+ 21
+25.256570
+ 31
+0
+  0
+LINE
+  5
+205
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.188436
+ 20
+25.256570
+ 30
+0
+ 11
+7.342780
+ 21
+25.630591
+ 31
+0
+  0
+LINE
+  5
+206
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.342780
+ 20
+25.630591
+ 30
+0
+ 11
+7.447081
+ 21
+25.894827
+ 31
+0
+  0
+LINE
+  5
+207
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.447081
+ 20
+25.894827
+ 30
+0
+ 11
+7.475482
+ 21
+25.973492
+ 31
+0
+  0
+LINE
+  5
+208
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.475482
+ 20
+25.973492
+ 30
+0
+ 11
+7.485392
+ 21
+26.009972
+ 31
+0
+  0
+LINE
+  5
+209
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.485392
+ 20
+26.009972
+ 30
+0
+ 11
+7.484492
+ 21
+26.014125
+ 31
+0
+  0
+LINE
+  5
+20A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.484492
+ 20
+26.014125
+ 30
+0
+ 11
+7.481822
+ 21
+26.019690
+ 31
+0
+  0
+LINE
+  5
+20B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.481822
+ 20
+26.019690
+ 30
+0
+ 11
+7.471345
+ 21
+26.034898
+ 31
+0
+  0
+LINE
+  5
+20C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.471345
+ 20
+26.034898
+ 30
+0
+ 11
+7.454317
+ 21
+26.055274
+ 31
+0
+  0
+LINE
+  5
+20D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.454317
+ 20
+26.055274
+ 30
+0
+ 11
+7.431089
+ 21
+26.080491
+ 31
+0
+  0
+LINE
+  5
+20E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.431089
+ 20
+26.080491
+ 30
+0
+ 11
+7.402014
+ 21
+26.110226
+ 31
+0
+  0
+LINE
+  5
+20F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.402014
+ 20
+26.110226
+ 30
+0
+ 11
+7.367446
+ 21
+26.144154
+ 31
+0
+  0
+LINE
+  5
+210
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.367446
+ 20
+26.144154
+ 30
+0
+ 11
+7.327738
+ 21
+26.181950
+ 31
+0
+  0
+LINE
+  5
+211
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.327738
+ 20
+26.181950
+ 30
+0
+ 11
+7.283242
+ 21
+26.223290
+ 31
+0
+  0
+LINE
+  5
+212
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.283242
+ 20
+26.223290
+ 30
+0
+ 11
+7.181299
+ 21
+26.315304
+ 31
+0
+  0
+LINE
+  5
+213
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.181299
+ 20
+26.315304
+ 30
+0
+ 11
+7.064444
+ 21
+26.417600
+ 31
+0
+  0
+LINE
+  5
+214
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.064444
+ 20
+26.417600
+ 30
+0
+ 11
+6.935499
+ 21
+26.527579
+ 31
+0
+  0
+LINE
+  5
+215
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.935499
+ 20
+26.527579
+ 30
+0
+ 11
+6.797289
+ 21
+26.642648
+ 31
+0
+  0
+LINE
+  5
+216
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.797289
+ 20
+26.642648
+ 30
+0
+ 11
+5.938104
+ 21
+27.382377
+ 31
+0
+  0
+LINE
+  5
+217
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.938104
+ 20
+27.382377
+ 30
+0
+ 11
+5.136728
+ 21
+28.140312
+ 31
+0
+  0
+LINE
+  5
+218
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.136728
+ 20
+28.140312
+ 30
+0
+ 11
+4.393207
+ 21
+28.916358
+ 31
+0
+  0
+LINE
+  5
+219
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+4.393207
+ 20
+28.916358
+ 30
+0
+ 11
+3.707584
+ 21
+29.710424
+ 31
+0
+  0
+LINE
+  5
+21A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+3.707584
+ 20
+29.710424
+ 30
+0
+ 11
+3.079906
+ 21
+30.522417
+ 31
+0
+  0
+LINE
+  5
+21B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+3.079906
+ 20
+30.522417
+ 30
+0
+ 11
+2.510218
+ 21
+31.352243
+ 31
+0
+  0
+LINE
+  5
+21C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+2.510218
+ 20
+31.352243
+ 30
+0
+ 11
+1.998564
+ 21
+32.199811
+ 31
+0
+  0
+LINE
+  5
+21D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.998564
+ 20
+32.199811
+ 30
+0
+ 11
+1.544990
+ 21
+33.065028
+ 31
+0
+  0
+LINE
+  5
+21E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.544990
+ 20
+33.065028
+ 30
+0
+ 11
+1.149541
+ 21
+33.947801
+ 31
+0
+  0
+LINE
+  5
+21F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.149541
+ 20
+33.947801
+ 30
+0
+ 11
+0.812262
+ 21
+34.848037
+ 31
+0
+  0
+LINE
+  5
+220
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.812262
+ 20
+34.848037
+ 30
+0
+ 11
+0.533199
+ 21
+35.765645
+ 31
+0
+  0
+LINE
+  5
+221
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.533199
+ 20
+35.765645
+ 30
+0
+ 11
+0.312396
+ 21
+36.700530
+ 31
+0
+  0
+LINE
+  5
+222
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.312396
+ 20
+36.700530
+ 30
+0
+ 11
+0.149898
+ 21
+37.652601
+ 31
+0
+  0
+LINE
+  5
+223
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.149898
+ 20
+37.652601
+ 30
+0
+ 11
+0.045751
+ 21
+38.621765
+ 31
+0
+  0
+LINE
+  5
+224
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.045751
+ 20
+38.621765
+ 30
+0
+ 11
+0.000000
+ 21
+39.607929
+ 31
+0
+  0
+LINE
+  5
+225
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.000000
+ 20
+39.607929
+ 30
+0
+ 11
+0.012690
+ 21
+40.611001
+ 31
+0
+  0
+LINE
+  5
+226
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.012690
+ 20
+40.611001
+ 30
+0
+ 11
+0.045306
+ 21
+41.216751
+ 31
+0
+  0
+LINE
+  5
+227
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.045306
+ 20
+41.216751
+ 30
+0
+ 11
+0.091971
+ 21
+41.780577
+ 31
+0
+  0
+LINE
+  5
+228
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.091971
+ 20
+41.780577
+ 30
+0
+ 11
+0.154657
+ 21
+42.313494
+ 31
+0
+  0
+LINE
+  5
+229
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.154657
+ 20
+42.313494
+ 30
+0
+ 11
+0.235339
+ 21
+42.826516
+ 31
+0
+  0
+LINE
+  5
+22A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.235339
+ 20
+42.826516
+ 30
+0
+ 11
+0.335990
+ 21
+43.330657
+ 31
+0
+  0
+LINE
+  5
+22B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.335990
+ 20
+43.330657
+ 30
+0
+ 11
+0.458584
+ 21
+43.836932
+ 31
+0
+  0
+LINE
+  5
+22C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.458584
+ 20
+43.836932
+ 30
+0
+ 11
+0.605093
+ 21
+44.356356
+ 31
+0
+  0
+LINE
+  5
+22D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.605093
+ 20
+44.356356
+ 30
+0
+ 11
+0.777491
+ 21
+44.899941
+ 31
+0
+  0
+LINE
+  5
+22E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.777491
+ 20
+44.899941
+ 30
+0
+ 11
+0.931419
+ 21
+45.342484
+ 31
+0
+  0
+LINE
+  5
+22F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+0.931419
+ 20
+45.342484
+ 30
+0
+ 11
+1.096195
+ 21
+45.776628
+ 31
+0
+  0
+LINE
+  5
+230
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.096195
+ 20
+45.776628
+ 30
+0
+ 11
+1.272317
+ 21
+46.203173
+ 31
+0
+  0
+LINE
+  5
+231
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.272317
+ 20
+46.203173
+ 30
+0
+ 11
+1.460281
+ 21
+46.622921
+ 31
+0
+  0
+LINE
+  5
+232
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.460281
+ 20
+46.622921
+ 30
+0
+ 11
+1.660584
+ 21
+47.036673
+ 31
+0
+  0
+LINE
+  5
+233
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.660584
+ 20
+47.036673
+ 30
+0
+ 11
+1.873722
+ 21
+47.445229
+ 31
+0
+  0
+LINE
+  5
+234
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+1.873722
+ 20
+47.445229
+ 30
+0
+ 11
+2.100191
+ 21
+47.849390
+ 31
+0
+  0
+LINE
+  5
+235
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+2.100191
+ 20
+47.849390
+ 30
+0
+ 11
+2.340490
+ 21
+48.249957
+ 31
+0
+  0
+LINE
+  5
+236
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+2.340490
+ 20
+48.249957
+ 30
+0
+ 11
+2.595113
+ 21
+48.647731
+ 31
+0
+  0
+LINE
+  5
+237
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+2.595113
+ 20
+48.647731
+ 30
+0
+ 11
+2.864558
+ 21
+49.043512
+ 31
+0
+  0
+LINE
+  5
+238
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+2.864558
+ 20
+49.043512
+ 30
+0
+ 11
+3.149321
+ 21
+49.438102
+ 31
+0
+  0
+LINE
+  5
+239
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+3.149321
+ 20
+49.438102
+ 30
+0
+ 11
+3.449899
+ 21
+49.832301
+ 31
+0
+  0
+LINE
+  5
+23A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+3.449899
+ 20
+49.832301
+ 30
+0
+ 11
+3.766789
+ 21
+50.226910
+ 31
+0
+  0
+LINE
+  5
+23B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+3.766789
+ 20
+50.226910
+ 30
+0
+ 11
+4.100486
+ 21
+50.622729
+ 31
+0
+  0
+LINE
+  5
+23C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+4.100486
+ 20
+50.622729
+ 30
+0
+ 11
+4.451488
+ 21
+51.020561
+ 31
+0
+  0
+LINE
+  5
+23D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+4.451488
+ 20
+51.020561
+ 30
+0
+ 11
+4.820292
+ 21
+51.421204
+ 31
+0
+  0
+LINE
+  5
+23E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+4.820292
+ 20
+51.421204
+ 30
+0
+ 11
+5.122540
+ 21
+51.720864
+ 31
+0
+  0
+LINE
+  5
+23F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.122540
+ 20
+51.720864
+ 30
+0
+ 11
+5.584271
+ 21
+52.151926
+ 31
+0
+  0
+LINE
+  5
+240
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+5.584271
+ 20
+52.151926
+ 30
+0
+ 11
+6.157271
+ 21
+52.671826
+ 31
+0
+  0
+LINE
+  5
+241
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.157271
+ 20
+52.671826
+ 30
+0
+ 11
+6.793329
+ 21
+53.238006
+ 31
+0
+  0
+LINE
+  5
+242
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+6.793329
+ 20
+53.238006
+ 30
+0
+ 11
+7.444232
+ 21
+53.807902
+ 31
+0
+  0
+LINE
+  5
+243
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+7.444232
+ 20
+53.807902
+ 30
+0
+ 11
+8.061768
+ 21
+54.338954
+ 31
+0
+  0
+LINE
+  5
+244
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.061768
+ 20
+54.338954
+ 30
+0
+ 11
+8.597726
+ 21
+54.788601
+ 31
+0
+  0
+LINE
+  5
+245
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+8.597726
+ 20
+54.788601
+ 30
+0
+ 11
+9.003893
+ 21
+55.114282
+ 31
+0
+  0
+LINE
+  5
+246
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.003893
+ 20
+55.114282
+ 30
+0
+ 11
+9.061866
+ 21
+55.156085
+ 31
+0
+  0
+LINE
+  5
+247
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.061866
+ 20
+55.156085
+ 30
+0
+ 11
+9.120351
+ 21
+55.193060
+ 31
+0
+  0
+LINE
+  5
+248
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.120351
+ 20
+55.193060
+ 30
+0
+ 11
+9.179193
+ 21
+55.225285
+ 31
+0
+  0
+LINE
+  5
+249
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.179193
+ 20
+55.225285
+ 30
+0
+ 11
+9.238239
+ 21
+55.252835
+ 31
+0
+  0
+LINE
+  5
+24A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.238239
+ 20
+55.252835
+ 30
+0
+ 11
+9.297334
+ 21
+55.275789
+ 31
+0
+  0
+LINE
+  5
+24B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.297334
+ 20
+55.275789
+ 30
+0
+ 11
+9.356324
+ 21
+55.294224
+ 31
+0
+  0
+LINE
+  5
+24C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.356324
+ 20
+55.294224
+ 30
+0
+ 11
+9.415055
+ 21
+55.308217
+ 31
+0
+  0
+LINE
+  5
+24D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.415055
+ 20
+55.308217
+ 30
+0
+ 11
+9.473372
+ 21
+55.317846
+ 31
+0
+  0
+LINE
+  5
+24E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.473372
+ 20
+55.317846
+ 30
+0
+ 11
+9.531121
+ 21
+55.323188
+ 31
+0
+  0
+LINE
+  5
+24F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.531121
+ 20
+55.323188
+ 30
+0
+ 11
+9.588148
+ 21
+55.324320
+ 31
+0
+  0
+LINE
+  5
+250
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.588148
+ 20
+55.324320
+ 30
+0
+ 11
+9.644299
+ 21
+55.321320
+ 31
+0
+  0
+LINE
+  5
+251
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.644299
+ 20
+55.321320
+ 30
+0
+ 11
+9.699419
+ 21
+55.314264
+ 31
+0
+  0
+LINE
+  5
+252
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.699419
+ 20
+55.314264
+ 30
+0
+ 11
+9.753354
+ 21
+55.303231
+ 31
+0
+  0
+LINE
+  5
+253
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.753354
+ 20
+55.303231
+ 30
+0
+ 11
+9.805949
+ 21
+55.288298
+ 31
+0
+  0
+LINE
+  5
+254
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.805949
+ 20
+55.288298
+ 30
+0
+ 11
+9.857051
+ 21
+55.269541
+ 31
+0
+  0
+LINE
+  5
+255
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.857051
+ 20
+55.269541
+ 30
+0
+ 11
+9.906506
+ 21
+55.247039
+ 31
+0
+  0
+LINE
+  5
+256
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.906506
+ 20
+55.247039
+ 30
+0
+ 11
+9.954158
+ 21
+55.220868
+ 31
+0
+  0
+LINE
+  5
+257
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.954158
+ 20
+55.220868
+ 30
+0
+ 11
+9.999854
+ 21
+55.191106
+ 31
+0
+  0
+LINE
+  5
+258
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+9.999854
+ 20
+55.191106
+ 30
+0
+ 11
+10.043440
+ 21
+55.157831
+ 31
+0
+  0
+LINE
+  5
+259
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.043440
+ 20
+55.157831
+ 30
+0
+ 11
+10.084760
+ 21
+55.121119
+ 31
+0
+  0
+LINE
+  5
+25A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.084760
+ 20
+55.121119
+ 30
+0
+ 11
+10.123662
+ 21
+55.081047
+ 31
+0
+  0
+LINE
+  5
+25B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.123662
+ 20
+55.081047
+ 30
+0
+ 11
+10.159990
+ 21
+55.037695
+ 31
+0
+  0
+LINE
+  5
+25C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.159990
+ 20
+55.037695
+ 30
+0
+ 11
+10.193590
+ 21
+54.991137
+ 31
+0
+  0
+LINE
+  5
+25D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.193590
+ 20
+54.991137
+ 30
+0
+ 11
+10.224309
+ 21
+54.941453
+ 31
+0
+  0
+LINE
+  5
+25E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.224309
+ 20
+54.941453
+ 30
+0
+ 11
+10.251991
+ 21
+54.888719
+ 31
+0
+  0
+LINE
+  5
+25F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.251991
+ 20
+54.888719
+ 30
+0
+ 11
+10.276483
+ 21
+54.833012
+ 31
+0
+  0
+LINE
+  5
+260
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.276483
+ 20
+54.833012
+ 30
+0
+ 11
+10.297630
+ 21
+54.774411
+ 31
+0
+  0
+LINE
+  5
+261
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.297630
+ 20
+54.774411
+ 30
+0
+ 11
+10.315279
+ 21
+54.712991
+ 31
+0
+  0
+LINE
+  5
+262
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.315279
+ 20
+54.712991
+ 30
+0
+ 11
+10.329273
+ 21
+54.648831
+ 31
+0
+  0
+LINE
+  5
+263
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.329273
+ 20
+54.648831
+ 30
+0
+ 11
+10.339461
+ 21
+54.582008
+ 31
+0
+  0
+LINE
+  5
+264
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.339461
+ 20
+54.582008
+ 30
+0
+ 11
+10.345686
+ 21
+54.512600
+ 31
+0
+  0
+LINE
+  5
+265
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.345686
+ 20
+54.512600
+ 30
+0
+ 11
+10.347796
+ 21
+54.440682
+ 31
+0
+  0
+LINE
+  5
+266
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.347796
+ 20
+54.440682
+ 30
+0
+ 11
+10.349294
+ 21
+54.359590
+ 31
+0
+  0
+LINE
+  5
+267
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.349294
+ 20
+54.359590
+ 30
+0
+ 11
+10.353593
+ 21
+54.285426
+ 31
+0
+  0
+LINE
+  5
+268
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.353593
+ 20
+54.285426
+ 30
+0
+ 11
+10.356702
+ 21
+54.251416
+ 31
+0
+  0
+LINE
+  5
+269
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.356702
+ 20
+54.251416
+ 30
+0
+ 11
+10.360401
+ 21
+54.219708
+ 31
+0
+  0
+LINE
+  5
+26A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.360401
+ 20
+54.219708
+ 30
+0
+ 11
+10.364654
+ 21
+54.190490
+ 31
+0
+  0
+LINE
+  5
+26B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.364654
+ 20
+54.190490
+ 30
+0
+ 11
+10.369423
+ 21
+54.163952
+ 31
+0
+  0
+LINE
+  5
+26C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.369423
+ 20
+54.163952
+ 30
+0
+ 11
+10.374673
+ 21
+54.140284
+ 31
+0
+  0
+LINE
+  5
+26D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.374673
+ 20
+54.140284
+ 30
+0
+ 11
+10.380368
+ 21
+54.119676
+ 31
+0
+  0
+LINE
+  5
+26E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.380368
+ 20
+54.119676
+ 30
+0
+ 11
+10.386469
+ 21
+54.102316
+ 31
+0
+  0
+LINE
+  5
+26F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.386469
+ 20
+54.102316
+ 30
+0
+ 11
+10.392941
+ 21
+54.088396
+ 31
+0
+  0
+LINE
+  5
+270
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.392941
+ 20
+54.088396
+ 30
+0
+ 11
+10.399746
+ 21
+54.078103
+ 31
+0
+  0
+LINE
+  5
+271
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.399746
+ 20
+54.078103
+ 30
+0
+ 11
+10.406849
+ 21
+54.071629
+ 31
+0
+  0
+LINE
+  5
+272
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.406849
+ 20
+54.071629
+ 30
+0
+ 11
+10.410501
+ 21
+54.069883
+ 31
+0
+  0
+LINE
+  5
+273
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.410501
+ 20
+54.069883
+ 30
+0
+ 11
+10.414213
+ 21
+54.069163
+ 31
+0
+  0
+LINE
+  5
+274
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.414213
+ 20
+54.069163
+ 30
+0
+ 11
+10.417981
+ 21
+54.069491
+ 31
+0
+  0
+LINE
+  5
+275
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.417981
+ 20
+54.069491
+ 30
+0
+ 11
+10.421801
+ 21
+54.070893
+ 31
+0
+  0
+LINE
+  5
+276
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.421801
+ 20
+54.070893
+ 30
+0
+ 11
+10.844656
+ 21
+54.282883
+ 31
+0
+  0
+LINE
+  5
+277
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+10.844656
+ 20
+54.282883
+ 30
+0
+ 11
+11.250392
+ 21
+54.478943
+ 31
+0
+  0
+LINE
+  5
+278
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+11.250392
+ 20
+54.478943
+ 30
+0
+ 11
+11.637834
+ 21
+54.658567
+ 31
+0
+  0
+LINE
+  5
+279
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+11.637834
+ 20
+54.658567
+ 30
+0
+ 11
+12.005810
+ 21
+54.821250
+ 31
+0
+  0
+LINE
+  5
+27A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+12.005810
+ 20
+54.821250
+ 30
+0
+ 11
+12.353148
+ 21
+54.966487
+ 31
+0
+  0
+LINE
+  5
+27B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+12.353148
+ 20
+54.966487
+ 30
+0
+ 11
+12.678674
+ 21
+55.093774
+ 31
+0
+  0
+LINE
+  5
+27C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+12.678674
+ 20
+55.093774
+ 30
+0
+ 11
+12.981216
+ 21
+55.202604
+ 31
+0
+  0
+LINE
+  5
+27D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+12.981216
+ 20
+55.202604
+ 30
+0
+ 11
+13.259600
+ 21
+55.292474
+ 31
+0
+  0
+LINE
+  5
+27E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+13.259600
+ 20
+55.292474
+ 30
+0
+ 11
+13.538318
+ 21
+55.373341
+ 31
+0
+  0
+LINE
+  5
+27F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+13.538318
+ 20
+55.373341
+ 30
+0
+ 11
+13.666673
+ 21
+55.407234
+ 31
+0
+  0
+LINE
+  5
+280
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+13.666673
+ 20
+55.407234
+ 30
+0
+ 11
+13.791447
+ 21
+55.437189
+ 31
+0
+  0
+LINE
+  5
+281
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+13.791447
+ 20
+55.437189
+ 30
+0
+ 11
+13.915458
+ 21
+55.463524
+ 31
+0
+  0
+LINE
+  5
+282
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+13.915458
+ 20
+55.463524
+ 30
+0
+ 11
+14.041521
+ 21
+55.486555
+ 31
+0
+  0
+LINE
+  5
+283
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.041521
+ 20
+55.486555
+ 30
+0
+ 11
+14.172453
+ 21
+55.506600
+ 31
+0
+  0
+LINE
+  5
+284
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.172453
+ 20
+55.506600
+ 30
+0
+ 11
+14.311072
+ 21
+55.523975
+ 31
+0
+  0
+LINE
+  5
+285
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.311072
+ 20
+55.523975
+ 30
+0
+ 11
+14.460193
+ 21
+55.538999
+ 31
+0
+  0
+LINE
+  5
+286
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.460193
+ 20
+55.538999
+ 30
+0
+ 11
+14.622632
+ 21
+55.551987
+ 31
+0
+  0
+LINE
+  5
+287
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.622632
+ 20
+55.551987
+ 30
+0
+ 11
+14.801208
+ 21
+55.563257
+ 31
+0
+  0
+LINE
+  5
+288
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.801208
+ 20
+55.563257
+ 30
+0
+ 11
+14.998736
+ 21
+55.573126
+ 31
+0
+  0
+LINE
+  5
+289
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+14.998736
+ 20
+55.573126
+ 30
+0
+ 11
+15.461914
+ 21
+55.589930
+ 31
+0
+  0
+LINE
+  5
+28A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+15.461914
+ 20
+55.589930
+ 30
+0
+ 11
+16.034701
+ 21
+55.604936
+ 31
+0
+  0
+LINE
+  5
+28B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.034701
+ 20
+55.604936
+ 30
+0
+ 11
+17.921496
+ 21
+55.649339
+ 31
+0
+  0
+LINE
+  5
+28C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.921496
+ 20
+55.649339
+ 30
+0
+ 11
+17.682390
+ 21
+56.354722
+ 31
+0
+  0
+LINE
+  5
+28D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.682390
+ 20
+56.354722
+ 30
+0
+ 11
+17.438945
+ 21
+57.100786
+ 31
+0
+  0
+LINE
+  5
+28E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.438945
+ 20
+57.100786
+ 30
+0
+ 11
+17.335610
+ 21
+57.443824
+ 31
+0
+  0
+LINE
+  5
+28F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.335610
+ 20
+57.443824
+ 30
+0
+ 11
+17.243723
+ 21
+57.772118
+ 31
+0
+  0
+LINE
+  5
+290
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.243723
+ 20
+57.772118
+ 30
+0
+ 11
+17.162678
+ 21
+58.089607
+ 31
+0
+  0
+LINE
+  5
+291
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.162678
+ 20
+58.089607
+ 30
+0
+ 11
+17.091866
+ 21
+58.400229
+ 31
+0
+  0
+LINE
+  5
+292
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.091866
+ 20
+58.400229
+ 30
+0
+ 11
+17.030680
+ 21
+58.707924
+ 31
+0
+  0
+LINE
+  5
+293
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.030680
+ 20
+58.707924
+ 30
+0
+ 11
+16.978514
+ 21
+59.016631
+ 31
+0
+  0
+LINE
+  5
+294
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.978514
+ 20
+59.016631
+ 30
+0
+ 11
+16.934760
+ 21
+59.330288
+ 31
+0
+  0
+LINE
+  5
+295
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.934760
+ 20
+59.330288
+ 30
+0
+ 11
+16.898809
+ 21
+59.652835
+ 31
+0
+  0
+LINE
+  5
+296
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.898809
+ 20
+59.652835
+ 30
+0
+ 11
+16.870056
+ 21
+59.988209
+ 31
+0
+  0
+LINE
+  5
+297
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.870056
+ 20
+59.988209
+ 30
+0
+ 11
+16.847893
+ 21
+60.340352
+ 31
+0
+  0
+LINE
+  5
+298
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.847893
+ 20
+60.340352
+ 30
+0
+ 11
+16.831712
+ 21
+60.713200
+ 31
+0
+  0
+LINE
+  5
+299
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.831712
+ 20
+60.713200
+ 30
+0
+ 11
+16.820906
+ 21
+61.110693
+ 31
+0
+  0
+LINE
+  5
+29A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.820906
+ 20
+61.110693
+ 30
+0
+ 11
+16.812991
+ 21
+61.995370
+ 31
+0
+  0
+LINE
+  5
+29B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.812991
+ 20
+61.995370
+ 30
+0
+ 11
+16.814699
+ 21
+62.633011
+ 31
+0
+  0
+LINE
+  5
+29C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.814699
+ 20
+62.633011
+ 30
+0
+ 11
+16.820846
+ 21
+63.161042
+ 31
+0
+  0
+LINE
+  5
+29D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.820846
+ 20
+63.161042
+ 30
+0
+ 11
+16.832962
+ 21
+63.601656
+ 31
+0
+  0
+LINE
+  5
+29E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.832962
+ 20
+63.601656
+ 30
+0
+ 11
+16.852579
+ 21
+63.977045
+ 31
+0
+  0
+LINE
+  5
+29F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.852579
+ 20
+63.977045
+ 30
+0
+ 11
+16.881229
+ 21
+64.309402
+ 31
+0
+  0
+LINE
+  5
+2A0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.881229
+ 20
+64.309402
+ 30
+0
+ 11
+16.920442
+ 21
+64.620919
+ 31
+0
+  0
+LINE
+  5
+2A1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.920442
+ 20
+64.620919
+ 30
+0
+ 11
+16.971750
+ 21
+64.933789
+ 31
+0
+  0
+LINE
+  5
+2A2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+16.971750
+ 20
+64.933789
+ 30
+0
+ 11
+17.036684
+ 21
+65.270204
+ 31
+0
+  0
+LINE
+  5
+2A3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.036684
+ 20
+65.270204
+ 30
+0
+ 11
+17.181313
+ 21
+65.945299
+ 31
+0
+  0
+LINE
+  5
+2A4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.181313
+ 20
+65.945299
+ 30
+0
+ 11
+17.337520
+ 21
+66.598868
+ 31
+0
+  0
+LINE
+  5
+2A5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.337520
+ 20
+66.598868
+ 30
+0
+ 11
+17.506503
+ 21
+67.233567
+ 31
+0
+  0
+LINE
+  5
+2A6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.506503
+ 20
+67.233567
+ 30
+0
+ 11
+17.689457
+ 21
+67.852049
+ 31
+0
+  0
+LINE
+  5
+2A7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.689457
+ 20
+67.852049
+ 30
+0
+ 11
+17.887579
+ 21
+68.456968
+ 31
+0
+  0
+LINE
+  5
+2A8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+17.887579
+ 20
+68.456968
+ 30
+0
+ 11
+18.102065
+ 21
+69.050979
+ 31
+0
+  0
+LINE
+  5
+2A9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+18.102065
+ 20
+69.050979
+ 30
+0
+ 11
+18.334110
+ 21
+69.636737
+ 31
+0
+  0
+LINE
+  5
+2AA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+18.334110
+ 20
+69.636737
+ 30
+0
+ 11
+18.584912
+ 21
+70.216896
+ 31
+0
+  0
+LINE
+  5
+2AB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+18.584912
+ 20
+70.216896
+ 30
+0
+ 11
+18.855666
+ 21
+70.794110
+ 31
+0
+  0
+LINE
+  5
+2AC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+18.855666
+ 20
+70.794110
+ 30
+0
+ 11
+19.147568
+ 21
+71.371033
+ 31
+0
+  0
+LINE
+  5
+2AD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+19.147568
+ 20
+71.371033
+ 30
+0
+ 11
+19.461815
+ 21
+71.950321
+ 31
+0
+  0
+LINE
+  5
+2AE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+19.461815
+ 20
+71.950321
+ 30
+0
+ 11
+19.799602
+ 21
+72.534627
+ 31
+0
+  0
+LINE
+  5
+2AF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+19.799602
+ 20
+72.534627
+ 30
+0
+ 11
+20.162126
+ 21
+73.126605
+ 31
+0
+  0
+LINE
+  5
+2B0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+20.162126
+ 20
+73.126605
+ 30
+0
+ 11
+20.550584
+ 21
+73.728911
+ 31
+0
+  0
+LINE
+  5
+2B1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+20.550584
+ 20
+73.728911
+ 30
+0
+ 11
+20.966170
+ 21
+74.344198
+ 31
+0
+  0
+LINE
+  5
+2B2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+20.966170
+ 20
+74.344198
+ 30
+0
+ 11
+21.410082
+ 21
+74.975121
+ 31
+0
+  0
+LINE
+  5
+2B3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.410082
+ 20
+74.975121
+ 30
+0
+ 11
+22.223681
+ 21
+76.110230
+ 31
+0
+  0
+LINE
+  5
+2B4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.223681
+ 20
+76.110230
+ 30
+0
+ 11
+22.053377
+ 21
+77.788217
+ 31
+0
+  0
+LINE
+  5
+2B5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.053377
+ 20
+77.788217
+ 30
+0
+ 11
+21.781573
+ 21
+80.453263
+ 31
+0
+  0
+LINE
+  5
+2B6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.781573
+ 20
+80.453263
+ 30
+0
+ 11
+21.753008
+ 21
+80.866667
+ 31
+0
+  0
+LINE
+  5
+2B7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.753008
+ 20
+80.866667
+ 30
+0
+ 11
+21.736619
+ 21
+81.398731
+ 31
+0
+  0
+LINE
+  5
+2B8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.736619
+ 20
+81.398731
+ 30
+0
+ 11
+21.731739
+ 21
+82.010382
+ 31
+0
+  0
+LINE
+  5
+2B9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.731739
+ 20
+82.010382
+ 30
+0
+ 11
+21.737698
+ 21
+82.662552
+ 31
+0
+  0
+LINE
+  5
+2BA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.737698
+ 20
+82.662552
+ 30
+0
+ 11
+21.753829
+ 21
+83.316169
+ 31
+0
+  0
+LINE
+  5
+2BB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.753829
+ 20
+83.316169
+ 30
+0
+ 11
+21.779463
+ 21
+83.932162
+ 31
+0
+  0
+LINE
+  5
+2BC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.779463
+ 20
+83.932162
+ 30
+0
+ 11
+21.813933
+ 21
+84.471462
+ 31
+0
+  0
+LINE
+  5
+2BD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.813933
+ 20
+84.471462
+ 30
+0
+ 11
+21.856570
+ 21
+84.894997
+ 31
+0
+  0
+LINE
+  5
+2BE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.856570
+ 20
+84.894997
+ 30
+0
+ 11
+21.997044
+ 21
+85.842093
+ 31
+0
+  0
+LINE
+  5
+2BF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+21.997044
+ 20
+85.842093
+ 30
+0
+ 11
+22.162387
+ 21
+86.746838
+ 31
+0
+  0
+LINE
+  5
+2C0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.162387
+ 20
+86.746838
+ 30
+0
+ 11
+22.354236
+ 21
+87.614964
+ 31
+0
+  0
+LINE
+  5
+2C1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.354236
+ 20
+87.614964
+ 30
+0
+ 11
+22.574229
+ 21
+88.452206
+ 31
+0
+  0
+LINE
+  5
+2C2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.574229
+ 20
+88.452206
+ 30
+0
+ 11
+22.824001
+ 21
+89.264294
+ 31
+0
+  0
+LINE
+  5
+2C3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+22.824001
+ 20
+89.264294
+ 30
+0
+ 11
+23.105192
+ 21
+90.056961
+ 31
+0
+  0
+LINE
+  5
+2C4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+23.105192
+ 20
+90.056961
+ 30
+0
+ 11
+23.419437
+ 21
+90.835941
+ 31
+0
+  0
+LINE
+  5
+2C5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+23.419437
+ 20
+90.835941
+ 30
+0
+ 11
+23.768374
+ 21
+91.606965
+ 31
+0
+  0
+LINE
+  5
+2C6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+23.768374
+ 20
+91.606965
+ 30
+0
+ 11
+23.927937
+ 21
+91.933090
+ 31
+0
+  0
+LINE
+  5
+2C7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+23.927937
+ 20
+91.933090
+ 30
+0
+ 11
+24.085758
+ 21
+92.238236
+ 31
+0
+  0
+LINE
+  5
+2C8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.085758
+ 20
+92.238236
+ 30
+0
+ 11
+24.242592
+ 21
+92.523274
+ 31
+0
+  0
+LINE
+  5
+2C9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.242592
+ 20
+92.523274
+ 30
+0
+ 11
+24.399194
+ 21
+92.789076
+ 31
+0
+  0
+LINE
+  5
+2CA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.399194
+ 20
+92.789076
+ 30
+0
+ 11
+24.556321
+ 21
+93.036511
+ 31
+0
+  0
+LINE
+  5
+2CB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.556321
+ 20
+93.036511
+ 30
+0
+ 11
+24.714727
+ 21
+93.266451
+ 31
+0
+  0
+LINE
+  5
+2CC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.714727
+ 20
+93.266451
+ 30
+0
+ 11
+24.875168
+ 21
+93.479766
+ 31
+0
+  0
+LINE
+  5
+2CD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+24.875168
+ 20
+93.479766
+ 30
+0
+ 11
+25.038399
+ 21
+93.677327
+ 31
+0
+  0
+LINE
+  5
+2CE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.038399
+ 20
+93.677327
+ 30
+0
+ 11
+25.205177
+ 21
+93.860005
+ 31
+0
+  0
+LINE
+  5
+2CF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.205177
+ 20
+93.860005
+ 30
+0
+ 11
+25.376256
+ 21
+94.028669
+ 31
+0
+  0
+LINE
+  5
+2D0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.376256
+ 20
+94.028669
+ 30
+0
+ 11
+25.552392
+ 21
+94.184192
+ 31
+0
+  0
+LINE
+  5
+2D1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.552392
+ 20
+94.184192
+ 30
+0
+ 11
+25.734341
+ 21
+94.327444
+ 31
+0
+  0
+LINE
+  5
+2D2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.734341
+ 20
+94.327444
+ 30
+0
+ 11
+25.922858
+ 21
+94.459295
+ 31
+0
+  0
+LINE
+  5
+2D3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+25.922858
+ 20
+94.459295
+ 30
+0
+ 11
+26.118698
+ 21
+94.580616
+ 31
+0
+  0
+LINE
+  5
+2D4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.118698
+ 20
+94.580616
+ 30
+0
+ 11
+26.322618
+ 21
+94.692278
+ 31
+0
+  0
+LINE
+  5
+2D5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.322618
+ 20
+94.692278
+ 30
+0
+ 11
+26.535372
+ 21
+94.795152
+ 31
+0
+  0
+LINE
+  5
+2D6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.535372
+ 20
+94.795152
+ 30
+0
+ 11
+26.667041
+ 21
+94.849545
+ 31
+0
+  0
+LINE
+  5
+2D7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.667041
+ 20
+94.849545
+ 30
+0
+ 11
+26.811008
+ 21
+94.899059
+ 31
+0
+  0
+LINE
+  5
+2D8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.811008
+ 20
+94.899059
+ 30
+0
+ 11
+26.965790
+ 21
+94.943576
+ 31
+0
+  0
+LINE
+  5
+2D9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+26.965790
+ 20
+94.943576
+ 30
+0
+ 11
+27.129902
+ 21
+94.982976
+ 31
+0
+  0
+LINE
+  5
+2DA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.129902
+ 20
+94.982976
+ 30
+0
+ 11
+27.301858
+ 21
+95.017144
+ 31
+0
+  0
+LINE
+  5
+2DB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.301858
+ 20
+95.017144
+ 30
+0
+ 11
+27.480174
+ 21
+95.045959
+ 31
+0
+  0
+LINE
+  5
+2DC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.480174
+ 20
+95.045959
+ 30
+0
+ 11
+27.663366
+ 21
+95.069305
+ 31
+0
+  0
+LINE
+  5
+2DD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.663366
+ 20
+95.069305
+ 30
+0
+ 11
+27.849947
+ 21
+95.087063
+ 31
+0
+  0
+LINE
+  5
+2DE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+27.849947
+ 20
+95.087063
+ 30
+0
+ 11
+28.038434
+ 21
+95.099115
+ 31
+0
+  0
+LINE
+  5
+2DF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.038434
+ 20
+95.099115
+ 30
+0
+ 11
+28.227342
+ 21
+95.105344
+ 31
+0
+  0
+LINE
+  5
+2E0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.227342
+ 20
+95.105344
+ 30
+0
+ 11
+28.415185
+ 21
+95.105631
+ 31
+0
+  0
+LINE
+  5
+2E1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.415185
+ 20
+95.105631
+ 30
+0
+ 11
+28.600480
+ 21
+95.099858
+ 31
+0
+  0
+LINE
+  5
+2E2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.600480
+ 20
+95.099858
+ 30
+0
+ 11
+28.781740
+ 21
+95.087908
+ 31
+0
+  0
+LINE
+  5
+2E3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.781740
+ 20
+95.087908
+ 30
+0
+ 11
+28.957482
+ 21
+95.069662
+ 31
+0
+  0
+LINE
+  5
+2E4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+28.957482
+ 20
+95.069662
+ 30
+0
+ 11
+29.126221
+ 21
+95.045002
+ 31
+0
+  0
+LINE
+  5
+2E5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.126221
+ 20
+95.045002
+ 30
+0
+ 11
+29.286471
+ 21
+95.013810
+ 31
+0
+  0
+LINE
+  5
+2E6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.286471
+ 20
+95.013810
+ 30
+0
+ 11
+29.679035
+ 21
+94.909661
+ 31
+0
+  0
+LINE
+  5
+2E7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+29.679035
+ 20
+94.909661
+ 30
+0
+ 11
+30.084416
+ 21
+94.768643
+ 31
+0
+  0
+LINE
+  5
+2E8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.084416
+ 20
+94.768643
+ 30
+0
+ 11
+30.502221
+ 21
+94.591061
+ 31
+0
+  0
+LINE
+  5
+2E9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.502221
+ 20
+94.591061
+ 30
+0
+ 11
+30.932059
+ 21
+94.377220
+ 31
+0
+  0
+LINE
+  5
+2EA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+30.932059
+ 20
+94.377220
+ 30
+0
+ 11
+31.373540
+ 21
+94.127425
+ 31
+0
+  0
+LINE
+  5
+2EB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.373540
+ 20
+94.127425
+ 30
+0
+ 11
+31.826272
+ 21
+93.841979
+ 31
+0
+  0
+LINE
+  5
+2EC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+31.826272
+ 20
+93.841979
+ 30
+0
+ 11
+32.289865
+ 21
+93.521188
+ 31
+0
+  0
+LINE
+  5
+2ED
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.289865
+ 20
+93.521188
+ 30
+0
+ 11
+32.763926
+ 21
+93.165356
+ 31
+0
+  0
+LINE
+  5
+2EE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+32.763926
+ 20
+93.165356
+ 30
+0
+ 11
+33.248065
+ 21
+92.774787
+ 31
+0
+  0
+LINE
+  5
+2EF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+33.248065
+ 20
+92.774787
+ 30
+0
+ 11
+33.741891
+ 21
+92.349788
+ 31
+0
+  0
+LINE
+  5
+2F0
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+33.741891
+ 20
+92.349788
+ 30
+0
+ 11
+34.245013
+ 21
+91.890661
+ 31
+0
+  0
+LINE
+  5
+2F1
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+34.245013
+ 20
+91.890661
+ 30
+0
+ 11
+34.757040
+ 21
+91.397713
+ 31
+0
+  0
+LINE
+  5
+2F2
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+34.757040
+ 20
+91.397713
+ 30
+0
+ 11
+35.277580
+ 21
+90.871247
+ 31
+0
+  0
+LINE
+  5
+2F3
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+35.277580
+ 20
+90.871247
+ 30
+0
+ 11
+35.806242
+ 21
+90.311567
+ 31
+0
+  0
+LINE
+  5
+2F4
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+35.806242
+ 20
+90.311567
+ 30
+0
+ 11
+36.342636
+ 21
+89.718980
+ 31
+0
+  0
+LINE
+  5
+2F5
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+36.342636
+ 20
+89.718980
+ 30
+0
+ 11
+36.886370
+ 21
+89.093789
+ 31
+0
+  0
+LINE
+  5
+2F6
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+36.886370
+ 20
+89.093789
+ 30
+0
+ 11
+37.309954
+ 21
+88.599451
+ 31
+0
+  0
+LINE
+  5
+2F7
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+37.309954
+ 20
+88.599451
+ 30
+0
+ 11
+37.687491
+ 21
+88.162737
+ 31
+0
+  0
+LINE
+  5
+2F8
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+37.687491
+ 20
+88.162737
+ 30
+0
+ 11
+37.977840
+ 21
+87.830972
+ 31
+0
+  0
+LINE
+  5
+2F9
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+37.977840
+ 20
+87.830972
+ 30
+0
+ 11
+38.139864
+ 21
+87.651482
+ 31
+0
+  0
+LINE
+  5
+2FA
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+38.139864
+ 20
+87.651482
+ 30
+0
+ 11
+38.343859
+ 21
+87.439164
+ 31
+0
+  0
+LINE
+  5
+2FB
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+38.343859
+ 20
+87.439164
+ 30
+0
+ 11
+40.099459
+ 21
+87.770982
+ 31
+0
+  0
+LINE
+  5
+2FC
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+40.099459
+ 20
+87.770982
+ 30
+0
+ 11
+41.093031
+ 21
+87.954474
+ 31
+0
+  0
+LINE
+  5
+2FD
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+41.093031
+ 20
+87.954474
+ 30
+0
+ 11
+41.950757
+ 21
+88.101755
+ 31
+0
+  0
+LINE
+  5
+2FE
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+41.950757
+ 20
+88.101755
+ 30
+0
+ 11
+42.709805
+ 21
+88.216896
+ 31
+0
+  0
+LINE
+  5
+2FF
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+42.709805
+ 20
+88.216896
+ 30
+0
+ 11
+43.407343
+ 21
+88.303968
+ 31
+0
+  0
+LINE
+  5
+300
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+43.407343
+ 20
+88.303968
+ 30
+0
+ 11
+44.080540
+ 21
+88.367045
+ 31
+0
+  0
+LINE
+  5
+301
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+44.080540
+ 20
+88.367045
+ 30
+0
+ 11
+44.766563
+ 21
+88.410196
+ 31
+0
+  0
+LINE
+  5
+302
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+44.766563
+ 20
+88.410196
+ 30
+0
+ 11
+45.502581
+ 21
+88.437494
+ 31
+0
+  0
+LINE
+  5
+303
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+45.502581
+ 20
+88.437494
+ 30
+0
+ 11
+46.325762
+ 21
+88.453011
+ 31
+0
+  0
+LINE
+  5
+304
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+46.325762
+ 20
+88.453011
+ 30
+0
+ 11
+47.152340
+ 21
+88.459630
+ 31
+0
+  0
+LINE
+  5
+305
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+47.152340
+ 20
+88.459630
+ 30
+0
+ 11
+47.864515
+ 21
+88.455006
+ 31
+0
+  0
+LINE
+  5
+306
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+47.864515
+ 20
+88.455006
+ 30
+0
+ 11
+48.502391
+ 21
+88.436060
+ 31
+0
+  0
+LINE
+  5
+307
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+48.502391
+ 20
+88.436060
+ 30
+0
+ 11
+49.106074
+ 21
+88.399712
+ 31
+0
+  0
+LINE
+  5
+308
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+49.106074
+ 20
+88.399712
+ 30
+0
+ 11
+49.715667
+ 21
+88.342881
+ 31
+0
+  0
+LINE
+  5
+309
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+49.715667
+ 20
+88.342881
+ 30
+0
+ 11
+50.371276
+ 21
+88.262488
+ 31
+0
+  0
+LINE
+  5
+30A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+50.371276
+ 20
+88.262488
+ 30
+0
+ 11
+51.113005
+ 21
+88.155452
+ 31
+0
+  0
+LINE
+  5
+30B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+51.113005
+ 20
+88.155452
+ 30
+0
+ 11
+51.980959
+ 21
+88.018693
+ 31
+0
+  0
+LINE
+  5
+30C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+51.980959
+ 20
+88.018693
+ 30
+0
+ 11
+53.684954
+ 21
+87.743287
+ 31
+0
+  0
+LINE
+  5
+30D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+53.684954
+ 20
+87.743287
+ 30
+0
+ 11
+53.992251
+ 21
+88.293244
+ 31
+0
+  0
+LINE
+  5
+30E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+53.992251
+ 20
+88.293244
+ 30
+0
+ 11
+54.790255
+ 21
+89.713258
+ 31
+0
+  0
+LINE
+  5
+30F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+54.790255
+ 20
+89.713258
+ 30
+0
+ 11
+55.053555
+ 21
+90.162783
+ 31
+0
+  0
+LINE
+  5
+310
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+55.053555
+ 20
+90.162783
+ 30
+0
+ 11
+55.330070
+ 21
+90.600698
+ 31
+0
+  0
+LINE
+  5
+311
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+55.330070
+ 20
+90.600698
+ 30
+0
+ 11
+55.619948
+ 21
+91.027149
+ 31
+0
+  0
+LINE
+  5
+312
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+55.619948
+ 20
+91.027149
+ 30
+0
+ 11
+55.923336
+ 21
+91.442286
+ 31
+0
+  0
+LINE
+  5
+313
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+55.923336
+ 20
+91.442286
+ 30
+0
+ 11
+56.240382
+ 21
+91.846255
+ 31
+0
+  0
+LINE
+  5
+314
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+56.240382
+ 20
+91.846255
+ 30
+0
+ 11
+56.571235
+ 21
+92.239205
+ 31
+0
+  0
+LINE
+  5
+315
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+56.571235
+ 20
+92.239205
+ 30
+0
+ 11
+56.916041
+ 21
+92.621285
+ 31
+0
+  0
+LINE
+  5
+316
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+56.916041
+ 20
+92.621285
+ 30
+0
+ 11
+57.274950
+ 21
+92.992642
+ 31
+0
+  0
+LINE
+  5
+317
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+57.274950
+ 20
+92.992642
+ 30
+0
+ 11
+57.648109
+ 21
+93.353425
+ 31
+0
+  0
+LINE
+  5
+318
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+57.648109
+ 20
+93.353425
+ 30
+0
+ 11
+58.035666
+ 21
+93.703780
+ 31
+0
+  0
+LINE
+  5
+319
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+58.035666
+ 20
+93.703780
+ 30
+0
+ 11
+58.437769
+ 21
+94.043857
+ 31
+0
+  0
+LINE
+  5
+31A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+58.437769
+ 20
+94.043857
+ 30
+0
+ 11
+58.854566
+ 21
+94.373804
+ 31
+0
+  0
+LINE
+  5
+31B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+58.854566
+ 20
+94.373804
+ 30
+0
+ 11
+59.286204
+ 21
+94.693768
+ 31
+0
+  0
+LINE
+  5
+31C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+59.286204
+ 20
+94.693768
+ 30
+0
+ 11
+59.732832
+ 21
+95.003898
+ 31
+0
+  0
+LINE
+  5
+31D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+59.732832
+ 20
+95.003898
+ 30
+0
+ 11
+60.194597
+ 21
+95.304341
+ 31
+0
+  0
+LINE
+  5
+31E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+60.194597
+ 20
+95.304341
+ 30
+0
+ 11
+60.671648
+ 21
+95.595246
+ 31
+0
+  0
+LINE
+  5
+31F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+60.671648
+ 20
+95.595246
+ 30
+0
+ 11
+61.128852
+ 21
+95.857697
+ 31
+0
+  0
+LINE
+  5
+320
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.128852
+ 20
+95.857697
+ 30
+0
+ 11
+61.338827
+ 21
+95.971852
+ 31
+0
+  0
+LINE
+  5
+321
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.338827
+ 20
+95.971852
+ 30
+0
+ 11
+61.538226
+ 21
+96.075297
+ 31
+0
+  0
+LINE
+  5
+322
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.538226
+ 20
+96.075297
+ 30
+0
+ 11
+61.728429
+ 21
+96.168534
+ 31
+0
+  0
+LINE
+  5
+323
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.728429
+ 20
+96.168534
+ 30
+0
+ 11
+61.910817
+ 21
+96.252066
+ 31
+0
+  0
+LINE
+  5
+324
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+61.910817
+ 20
+96.252066
+ 30
+0
+ 11
+62.086771
+ 21
+96.326397
+ 31
+0
+  0
+LINE
+  5
+325
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.086771
+ 20
+96.326397
+ 30
+0
+ 11
+62.257672
+ 21
+96.392027
+ 31
+0
+  0
+LINE
+  5
+326
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.257672
+ 20
+96.392027
+ 30
+0
+ 11
+62.424899
+ 21
+96.449460
+ 31
+0
+  0
+LINE
+  5
+327
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.424899
+ 20
+96.449460
+ 30
+0
+ 11
+62.589835
+ 21
+96.499199
+ 31
+0
+  0
+LINE
+  5
+328
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.589835
+ 20
+96.499199
+ 30
+0
+ 11
+62.753860
+ 21
+96.541746
+ 31
+0
+  0
+LINE
+  5
+329
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.753860
+ 20
+96.541746
+ 30
+0
+ 11
+62.918355
+ 21
+96.577603
+ 31
+0
+  0
+LINE
+  5
+32A
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+62.918355
+ 20
+96.577603
+ 30
+0
+ 11
+63.084699
+ 21
+96.607274
+ 31
+0
+  0
+LINE
+  5
+32B
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.084699
+ 20
+96.607274
+ 30
+0
+ 11
+63.254276
+ 21
+96.631261
+ 31
+0
+  0
+LINE
+  5
+32C
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.254276
+ 20
+96.631261
+ 30
+0
+ 11
+63.428464
+ 21
+96.650066
+ 31
+0
+  0
+LINE
+  5
+32D
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.428464
+ 20
+96.650066
+ 30
+0
+ 11
+63.608645
+ 21
+96.664193
+ 31
+0
+  0
+LINE
+  5
+32E
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.608645
+ 20
+96.664193
+ 30
+0
+ 11
+63.834746
+ 21
+96.674136
+ 31
+0
+  0
+LINE
+  5
+32F
+330
+1B
+100
+AcDbEntity
+  8
+Edge.Cuts
+  6
+CONTINUOUS
+100
+AcDbLine
+ 10
+63.834746
+ 20
+96.674136
+ 30
+0
+ 11
+64.053138
+ 21
+96.673877
+ 31
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+21
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_GROUP
+350
+330
+  3
+ACAD_LAYOUT
+350
+22
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  0
+DICTIONARY
+  5
+330
+330
+21
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+21
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+11
+100
+AcDbDictionaryWithDefault
+340
+11
+  0
+ACDBPLACEHOLDER
+  5
+11
+330
+12
+  0
+DICTIONARY
+  5
+22
+330
+21
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1E
+  3
+Layout1
+350
+1F
+  3
+Layout2
+350
+20
+  0
+LAYOUT
+  5
+1E
+330
+22
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+A3
+  6
+
+ 40
+0.0
+ 41
+0.0
+ 42
+0.0
+ 43
+0.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+1B
+  0
+LAYOUT
+  5
+1F
+330
+22
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+A3
+  6
+
+ 40
+0.0
+ 41
+0.0
+ 42
+0.0
+ 43
+0.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+1C
+  0
+LAYOUT
+  5
+20
+330
+22
+100
+AcDbPlotSettings
+  1
+
+  2
+none_device
+  4
+A3
+  6
+
+ 40
+0.0
+ 41
+0.0
+ 42
+0.0
+ 43
+0.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout2
+ 70
+1
+ 71
+2
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+0
+330
+1D
+  0
+ENDSEC
+  0
+EOF
